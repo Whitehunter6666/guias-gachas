@@ -1,6 +1,6 @@
 // ============================================================
 //  WuWa Guía rápida — datos de personajes (Wuthering Waves)
-//  58 Resonadores. Auditado; incluye v3.6 (Qingxiao 20-ago-2026, Jingran 10-sep-2026) y v3.7 (Hsin 30-sep-2026, ficha parcial; Suoming llega el 22-oct-2026).
+//  60 Resonadores. Actualizado 11-dic-2026: v3.7 Suoming y v3.8 Lily (fichas parciales). Hsin (v3.7) sigue parcial.
 // ============================================================
 const CHARACTERS = [
   {
@@ -5085,5 +5085,124 @@ const CHARACTERS = [
       "img": "../assets/wuwa/Hsin_Card-ed9fece8.webp"
     },
     "version": "3.7"
+  },
+  {
+    "id": "suoming",
+    "nombre": "Suoming",
+    "rareza": "5",
+    "elemento": "Electro",
+    "arma": "Espada",
+    "faccion": "Huanglong",
+    "estado": "parcial",
+    "costo4": {
+      "principal": "Prob. Crítico",
+      "alt": "Daño Crítico"
+    },
+    "costo3": {
+      "principal": "Bonificación de Daño Electro",
+      "alt": "ATQ%"
+    },
+    "costo1": {
+      "principal": "ATQ%",
+      "alt": "ATQ%"
+    },
+    "ecoPrincipal": "Por confirmar",
+    "substats": [
+      "Prob. Crítico",
+      "Daño Crítico",
+      "ATQ%",
+      "Regeneración de Energía",
+      "Daño de Ataque Básico"
+    ],
+    "armas": [
+      {
+        "es": "Unspoken Rue (nombre ES por confirmar)",
+        "en": "Unspoken Rue",
+        "nota": "Arma insignia 5★ (Espada, Prob. Crítico; v3.7, 22-oct-2026). A rango 1: ATQ +12%; al obtener Unísono da +30% Bonif. de Daño Electro 30 s y concede el efecto «Mente Vinculante» a todo el equipo.",
+        "best": true
+      }
+    ],
+    "ecos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin comparativa de ecos verificada al 11-dic-2026; candidato razonable: set Electro de la 3.7 (Heart of Sworn Vigil) o Trueno del Vacío, como en Hsin",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Equipos por confirmar",
+        "nota": "Kit lanzado en la v3.7: todavía sin equipos con consenso verificable. Se completará cuando haya guías fiables.",
+        "best": false
+      }
+    ],
+    "consejo": "FICHA PRELIMINAR (v3.7, 22-oct-2026, banner «Nine Deaths, One Unbent Heart»). Resonadora 5★ Electro de Espada de Huanglong (Mengzhou, Ministerio de Asuntos Centinela, Pacto de los Diez Sellos). Roles según la wiki: Eficiencia de Concierto, Daño de Ataque Básico, Unísono y amplificación de Daño Electro y de Habilidad de Resonancia. Forte: «Obsesión Atada, Mente Forjada»; Intro «Dosel Plegado: Grieta Relampagueante»; Outro «Estruendo del Dosel». Estadísticas y sets siguen el estándar de un Electro; por confirmar con guías.",
+    "ficha": {
+      "nombreCompleto": "Suoming",
+      "faccion": "Huanglong",
+      "desc": "Resonadora 5★ Electro con Espada de Huanglong, conocida como «Poder de Diez». Aporta Eficiencia de Concierto, Unísono y amplificación de daño Electro al equipo.",
+      "img": "../assets/wuwa/Suoming_Card.jpg"
+    },
+    "version": "3.7"
+  },
+  {
+    "id": "lily",
+    "nombre": "Lily",
+    "rareza": "5",
+    "elemento": "Espectro",
+    "arma": "Pistolas",
+    "faccion": "Nueva Federación",
+    "estado": "parcial",
+    "costo4": {
+      "principal": "Bonificación de Curación",
+      "alt": "PV%"
+    },
+    "costo3": {
+      "principal": "PV%",
+      "alt": "ATQ%"
+    },
+    "costo1": {
+      "principal": "PV%",
+      "alt": "PV%"
+    },
+    "ecoPrincipal": "Por confirmar",
+    "substats": [
+      "Regeneración de Energía",
+      "PV%",
+      "Bonificación de Curación",
+      "Daño de Habilidad de Eco"
+    ],
+    "armas": [
+      {
+        "es": "Lullaby (nombre ES por confirmar)",
+        "en": "Lullaby",
+        "nota": "Arma insignia 5★ (Pistolas, Regen. de Energía; v3.8, 12-nov-2026). A rango 1: PV máx. +12%; al lanzar la Liberación restaura 8 de Energía de Concierto (1 vez cada 20 s); toda la parada gana «Alma Sosegada» 30 s cuando el portador cura con un Ataque Pesado.",
+        "best": true
+      }
+    ],
+    "ecos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin comparativa de ecos verificada al 11-dic-2026; para una sanadora, busca un set de curación/soporte",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Equipos por confirmar",
+        "nota": "Kit lanzado en la v3.8: todavía sin equipos con consenso verificable. Se completará cuando haya guías fiables.",
+        "best": false
+      }
+    ],
+    "consejo": "FICHA PRELIMINAR (v3.8, 12-nov-2026, banner «Bloom of Yesterday's Dreamsoil»). Resonadora 5★ Espectro de Pistolas de la Nueva Federación, perfumista y psicoterapeuta reclutada como médica de combate en la Guerra de Resonadores. Roles según la wiki: Soporte y Sanadora, Tracción y amplificación de daño. Su Habilidad alterna «Mezcla de Pesadilla» y «Mezcla de Ensueño» (comparten enfriamiento de 13 s y dan 8 de Concierto); su Liberación «Tierra del Sueño» dura 50 s, cura al Resonador activo cada 3 s y comanda a Dreambind, que atrae enemigos. Estadísticas y sets por confirmar.",
+    "ficha": {
+      "nombreCompleto": "Lily",
+      "faccion": "Nueva Federación",
+      "desc": "Perfumista de la Nueva Federación convertida en médica de combate; Resonadora 5★ Espectro de Pistolas, sanadora y de tracción: «Dream Weaving».",
+      "img": "../assets/wuwa/Lily_Card.jpg"
+    },
+    "version": "3.8"
   }
 ];

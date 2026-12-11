@@ -1,6 +1,6 @@
 // ============================================================
-//  HSR Guía rápida — datos de personajes (Honkai: Star Rail 4.5 · preliminar 4.6)
-//  93 personajes. Auditado; terminología ES oficial. Actualizado 17-sep-2026 (v4.4: Himeko Nova, Rin Tohsaka, Gilgamesh; v4.5: Robin Estival, Aventurino Oleaje; v4.6 preliminar: Perla).
+//  HSR Guía rápida — datos de personajes (Honkai: Star Rail 4.7)
+//  94 personajes. Actualizado 11-dic-2026: v4.7 Eón ★ Aha (ficha parcial). Perla (v4.6) sigue parcial; la v4.8 sale el 23-dic.
 // ============================================================
 const CHARACTERS = [
   {
@@ -9207,6 +9207,75 @@ const CHARACTERS = [
       "faccion": "IPC",
       "desc": "La 'Perla de la tasación' (v4.6): Intellitron especialista en inversión artística del Departamento de Inversión Estratégica de la IPC y CEO de Planarcadia; próxima 5★ de Hielo de la Vía de la Exultación. Kit y build por confirmar.",
       "img": "../assets/hsr/Character_Pearl_Splash_Art-6533e482.webp"
+    }
+  },
+  {
+    "id": "aeon-aha",
+    "nombre": "Eón ★ Aha",
+    "rareza": "5",
+    "elemento": "Cuántico",
+    "camino": "Exultación",
+    "version": "4.7",
+    "estado": "parcial",
+    "cuerpo": {
+      "principal": "Por confirmar",
+      "alt": "Prob. Crítico / Daño Crítico (patrón de Exultación)"
+    },
+    "pies": {
+      "principal": "Por confirmar",
+      "alt": "Velocidad (patrón de Exultación)"
+    },
+    "esfera": {
+      "principal": "Por confirmar",
+      "alt": "—"
+    },
+    "cuerda": {
+      "principal": "Por confirmar",
+      "alt": "Regeneración de Energía (patrón de Exultación)"
+    },
+    "substats": [
+      "Por confirmar (sin build verificada)"
+    ],
+    "conos": [
+      {
+        "es": "Cono de firma por confirmar",
+        "en": "Signature Light Cone (TBA)",
+        "nota": "No verificado en la wiki al 11-dic-2026",
+        "best": true
+      },
+      {
+        "es": "La buena suerte de hoy",
+        "en": "Today's Good Luck",
+        "nota": "Provisional: cono de Exultación del pase de batalla"
+      }
+    ],
+    "reliquias": [
+      {
+        "es": "Chica mágica de hazañas gloriosas (4pz)",
+        "en": "Ever-Glorious Magical Girl",
+        "nota": "Provisional: set estándar de Exultación; por confirmar con su kit",
+        "best": true
+      },
+      {
+        "es": "Etapa cero de Punklorde (2pz)",
+        "en": "Punklorde Stage Zero",
+        "nota": "Provisional: planar estándar de Exultación; por confirmar",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Exultación (provisional)",
+        "agentes": "Eón ★ Aha · Sparxie · Yao Guang · Trazacaminos (Exultación)",
+        "best": true
+      }
+    ],
+    "consejo": "Entrada preliminar (v4.7, 11-nov-2026). 5★ Cuántico de la Vía de la Exultación. Según la wiki: su Habilidad convierte a un aliado (no a ella) en «Emisario de la Exultación» —sube su Exultación entre un 10% y un 22%, lanza un ataque adicional a todos los enemigos y le da puntos de «Poder del deseo» al empezar su turno— y su Definitiva «Aha, ¡que haya risa!» activa un Instante Aha en el que las unidades con Habilidad de Exultación la usan una vez; al terminar da el estado «Gran Éxito» según los Remates acumulados. Es más soporte/amplificadora de equipos de Exultación que DPS. Reliquias, conos y equipos son una plantilla genérica por confirmar.",
+    "ficha": {
+      "nombreCompleto": "Eón ★ Aha",
+      "faccion": "Cosmos · Vía de la Exultación",
+      "desc": "«Maestra de la Fantasía» (Nihilux): la Eón de la Exultación pisa el escenario de la Vía y se quita la máscara de dios. 5★ Cuántico que amplifica a los equipos de Exultación con su Instante Aha.",
+      "img": "../assets/hsr/Character_Aeon_Aha_Splash_Art.png"
     }
   }
 ];

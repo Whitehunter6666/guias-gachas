@@ -143,5 +143,17 @@ const FICHAS = {
     "faccion": "Buró de Control de Anomalías (CSU-2)",
     "desc": "Esper Anima rango S de arma Liquid, lanzada el 29-jul-2026 en la versión 1.2 (Fase 2) con el banner «Hilo de vida»; su disco insignia «La puerta equivocada» llegó en el programa de discos Dreamgate Special. Miembro de la Unidad de Contención 2 del Buró junto a Mint y Shinku, voluntaria en la Isla Solardiente; cumple años el 21 de diciembre y su habilidad Esper es «Sueño infantil». Apoyo sanador que invoca corderos (Morpheus, Icelos, Phantasos), acumula Imaginación, transforma en ovejas a los aliados caídos (Regresión) y duplica los Vita Bud del Blossom. Nivel 80: 10 394 PS · 371 ATQ · 549 DEF.",
     "img": "../assets/nte/Iroi_Portrait-3283ec35.webp"
+  },
+  "elyms": {
+    "nombreCompleto": "Elyms",
+    "faccion": "Buró de Control de Anomalías (ETD-6)",
+    "desc": "Teniente de la ETD-6 y Esper de Cosmos rango S. Su kit cambia con el nivel de Conexión y su Definitiva potencia los ataques de seguimiento del equipo.",
+    "img": "../assets/nte/Elyms_Portrait.png"
+  },
+  "exe": {
+    "nombreCompleto": "Exe",
+    "faccion": "Buró de Control de Anomalías (ETD-6)",
+    "desc": "Capitán de la ETD-6 y Esper de Chaos rango S. DPS invocador que genera Ecos Digitales y ejecuta objetivos débiles durante la Compilación de Shaders.",
+    "img": "../assets/nte/Exe_Portrait.png"
   }
 };

@@ -356,5 +356,29 @@ const FICHAS = {
     "rol": "Asistente suprema de Claret",
     "desc": "La asistente «que vale por diez» de Claret Flint: meticulosa, de origen desconocido y con iniciales R.I.P. Aturdidora de atributo Aéreo (Viento) de la 3.2 (fase 2): genera tornados y Ojos del huracán con su martillo, purifica la Contaminación y reparte Daño crít al equipo según su propia Prob. crít.",
     "img": "../assets/zzz/Agent_Roxy_Ifrita_Pryce_Portrait-d87d8fe7.webp"
+  },
+  "phoenix-reffaella": {
+    "nombreCompleto": "Phoenix Reffaella",
+    "faccion": "Autoridad de Cumplimiento Krampus",
+    "desc": "«As secreta de Krampus»: Jueza de la Autoridad de Cumplimiento Krampus (TOPS). Agente S Ígnea de Anomalía que acumula Pira con ataques de Combustión.",
+    "img": "../assets/zzz/Agent_Phoenix_Reffaella_Portrait.png"
+  },
+  "severian-lowell": {
+    "nombreCompleto": "Severian Lowell",
+    "faccion": "División de Orden Metropolitano",
+    "desc": "Comisionado Superior de Seguridad Pública de Nueva Eridu, thiren lince. Agente S Aérea de Ataque, serio y metódico.",
+    "img": "../assets/zzz/Agent_Severian_Lowell_Portrait.png"
+  },
+  "sunbringer": {
+    "nombreCompleto": "Sunbringer (Eldreda, Lindverne y Dracaene)",
+    "faccion": "Roscaelifer",
+    "desc": "Los tres hijos de «Sunbringer» y líderes de Roscaelifer, que juntos llevan el título de «Cazadores del Vacío: Génesis verdadera». Agente S del nuevo atributo Genesis Flare.",
+    "img": "../assets/zzz/Agent_Sunbringer_Portrait.png"
+  },
+  "robin": {
+    "nombreCompleto": "Robin",
+    "faccion": "Reino Desconocido",
+    "desc": "Cantante y agente S Etérea de Defensa, llegada con el crossover de Honkai: Star Rail (v3.4). Protege y potencia a su equipo con escudos armónicos.",
+    "img": "../assets/zzz/Agent_Robin_Portrait.png"
   }
 };

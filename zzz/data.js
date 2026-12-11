@@ -1,6 +1,6 @@
 // ============================================================
-//  ZZZ Guía rápida — datos de agentes (Zenless Zone Zero 3.2)
-//  59 agentes. Auditado (17-sep-2026, v3.2: Claret; Roxy preliminar, fase 2 30-sep). Bangbús por agente.
+//  ZZZ Guía rápida — datos de agentes (Zenless Zone Zero 3.4)
+//  63 agentes. Actualizado 11-dic-2026: v3.3 Phoenix y Severian, v3.4 Sunbringer y Robin (fichas parciales). Roxy (v3.2) sigue parcial; Kafka llega el 1-ene-2027.
 // ============================================================
 const CHARACTERS = [
   {
@@ -5638,5 +5638,237 @@ const CHARACTERS = [
       }
     ],
     "consejo": "<b>Entrada preliminar</b> (datos de la wiki previos al lanzamiento; sale el 30-sep-2026 en el canal «Cindernite Respite», fase 2 de la 3.2, junto a la repetición de Promeia). Aturdidora <b>Aérea</b> de la familia Flint, la segunda agente de Viento tras Velina. Manteniendo el EX entra en <b>Torbellino</b>: un tornado dirigible que consume energía continuamente y le da 1 <b>energía de viento</b> por cada 25 de energía gastada (máx. 3); al soltar dispara el cañón de viento y deja tantos <b>Ojos del huracán</b> como energía de viento tenía. Con 3 Ojos en el campo lanza automáticamente el Especial que los detona y genera una gran tormenta; si golpea a un enemigo con anomalía aérea provoca <b>Purificación</b> (Cleanse), que devuelve la Contaminación a su estado original. Cada Contaminación, Purificación o reaplicación de Ventisca (Windswept) en el equipo da a todos +Daño crít del atributo contaminante y de Viento (escala con su Prob. crít, tope 25%; a los Armeros +11,5% de Laceración) durante 50 s. Habilidad adicional (con Atacante, Disruptivo o Armero): +30% multiplicador de daño de aturdimiento, +2 s de aturdimiento, +8% de daño a enemigos bajo Ventisca, 40 de energía al entrar y Ventisca 20 s más larga. Su núcleo convierte la Regeneración de energía sobre 1,2 en ATQ e Impacto, así que ranura VI de regen. y motores con regen. son la base. Encaja de maravilla con <b>Claret</b> (cada una activa la habilidad adicional de la otra y la Contaminación eléctrica le da 300 decibelios). Prioridad por confirmar; previsiblemente Especial EX &gt; Núcleo &gt; Cadena."
+  },
+  {
+    "id": "phoenix-reffaella",
+    "nombre": "Phoenix",
+    "rango": "S",
+    "atributo": "Ígneo",
+    "especialidad": "Anómalo",
+    "version": "3.3",
+    "estado": "parcial",
+    "ranura4": {
+      "principal": "Prob. de crítico",
+      "alt": "Daño crítico (por confirmar)"
+    },
+    "ranura5": {
+      "principal": "Daño ígneo %",
+      "alt": "ATQ%"
+    },
+    "ranura6": {
+      "principal": "Maestría de anomalía % (por confirmar)",
+      "alt": "ATQ%"
+    },
+    "substats": [
+      "Maestría de anomalía",
+      "Prob. de crítico",
+      "Daño crítico",
+      "ATQ%"
+    ],
+    "motoresW": [
+      {
+        "es": "Plume of Rebirth (nombre ES por confirmar)",
+        "en": "Plume of Rebirth",
+        "nota": "Motor W exclusivo (insignia) de Phoenix; efecto y stats por confirmar",
+        "best": true
+      }
+    ],
+    "discos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin guía de discos verificada al 11-dic-2026; elige según el rol del agente",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Anomalía (preliminar)",
+        "agentes": "Phoenix · Yixuan · Astra Yao",
+        "best": true
+      }
+    ],
+    "bangbus": [
+      {
+        "es": "Por confirmar",
+        "nota": "Sin comparativa de Bangbús verificada",
+        "best": true
+      }
+    ],
+    "consejo": "ENTRADA PRELIMINAR (v3.3, 21-oct-2026). Agente S Ígnea de Anomalía, Jueza de la Autoridad de Cumplimiento Krampus (TOPS). Sus golpes 3º y 4º del Ataque básico y varias habilidades son <b>Ataques de Combustión</b>, que dan <b>Pira</b> (máx. 120). Con 90 de Pira, mantén el básico para lanzar «Llama purificadora»: daño ígneo masivo que, si el enemigo sufre una anomalía, desencadena un <b>Abloom</b> del atributo correspondiente (con +40% Daño crít extra). Build, discos y equipos por confirmar."
+  },
+  {
+    "id": "severian-lowell",
+    "nombre": "Severian",
+    "rango": "S",
+    "atributo": "Aéreo",
+    "especialidad": "Atacante",
+    "version": "3.3",
+    "estado": "parcial",
+    "ranura4": {
+      "principal": "Prob. de crítico",
+      "alt": "Daño crítico"
+    },
+    "ranura5": {
+      "principal": "Daño aéreo %",
+      "alt": "ATQ%"
+    },
+    "ranura6": {
+      "principal": "ATQ%",
+      "alt": "Impacto (por confirmar)"
+    },
+    "substats": [
+      "Prob. de crítico",
+      "Daño crítico",
+      "ATQ%",
+      "PEN"
+    ],
+    "motoresW": [
+      {
+        "es": "Incarcerating Grip (nombre ES por confirmar)",
+        "en": "Incarcerating Grip",
+        "nota": "Motor W exclusivo (insignia) de Severian; efecto y stats por confirmar",
+        "best": true
+      }
+    ],
+    "discos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin guía de discos verificada al 11-dic-2026; elige según el rol del agente",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Ataque Aéreo (preliminar)",
+        "agentes": "Severian · Velina Airgid · Roxy",
+        "best": true
+      }
+    ],
+    "bangbus": [
+      {
+        "es": "Por confirmar",
+        "nota": "Sin comparativa de Bangbús verificada",
+        "best": true
+      }
+    ],
+    "consejo": "ENTRADA PRELIMINAR (v3.3, 11-nov-2026). Agente S Aérea de Ataque, Comisionado Superior de la División de Orden Metropolitano (Seguridad Pública de Nueva Eridu), thiren lince felino. Según la wiki usa <b>Flujo</b> y acumula <b>Windborne</b> con «Ataque básico: Sombra cazadora del viento azul»; sus mindscapes dan PEN y reducción de RES al Aire. Stats principales sencillos de un atacante de crítico; discos y equipos por confirmar."
+  },
+  {
+    "id": "sunbringer",
+    "nombre": "Sunbringer",
+    "rango": "S",
+    "atributo": "Genesis Flare",
+    "especialidad": "Armero",
+    "version": "3.4",
+    "estado": "parcial",
+    "ranura4": {
+      "principal": "Prob. de crítico",
+      "alt": "Daño crítico"
+    },
+    "ranura5": {
+      "principal": "ATQ% (por confirmar)",
+      "alt": "Daño ígneo %"
+    },
+    "ranura6": {
+      "principal": "ATQ%",
+      "alt": "Por confirmar"
+    },
+    "substats": [
+      "Prob. de crítico",
+      "Daño crítico",
+      "ATQ%",
+      "PEN"
+    ],
+    "motoresW": [
+      {
+        "es": "Dragonfire Mirage (nombre ES por confirmar)",
+        "en": "Dragonfire Mirage",
+        "nota": "Motor W exclusivo (insignia) de Sunbringer; efecto y stats por confirmar",
+        "best": true
+      }
+    ],
+    "discos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin guía de discos verificada al 11-dic-2026; elige según el rol del agente",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Por confirmar",
+        "agentes": "Sunbringer · agentes por confirmar",
+        "best": true
+      }
+    ],
+    "bangbus": [
+      {
+        "es": "Por confirmar",
+        "nota": "Sin comparativa de Bangbús verificada",
+        "best": true
+      }
+    ],
+    "consejo": "ENTRADA PRELIMINAR (v3.4, 2-dic-2026). Agente S del nuevo atributo <b>Genesis Flare</b> y especialidad Armero; son tres hermanos (Eldreda, Lindverne y Dracaene) que forman una sola agente y lideran Roscaelifer como «Cazadores del Vacío: Génesis verdadera». Según la wiki acumula <b>Marca de brasa</b> (Embermark) sobre el enemigo con su daño Filo y ayuda a los agentes que infligen Daño de mutilación. Build, discos y equipos por confirmar."
+  },
+  {
+    "id": "robin",
+    "nombre": "Robin",
+    "rango": "S",
+    "atributo": "Etéreo",
+    "especialidad": "Defensivo",
+    "version": "3.4",
+    "estado": "parcial",
+    "ranura4": {
+      "principal": "PV% / ATQ% (por confirmar)",
+      "alt": "Por confirmar"
+    },
+    "ranura5": {
+      "principal": "Daño etéreo %",
+      "alt": "ATQ%"
+    },
+    "ranura6": {
+      "principal": "Regeneración de energía (por confirmar)",
+      "alt": "PV%"
+    },
+    "substats": [
+      "Regeneración de energía",
+      "PV%",
+      "ATQ%",
+      "Daño crítico"
+    ],
+    "motoresW": [
+      {
+        "es": "Iridescent Starsong (nombre ES por confirmar)",
+        "en": "Iridescent Starsong",
+        "nota": "Motor W exclusivo (insignia) de Robin; efecto y stats por confirmar",
+        "best": true
+      }
+    ],
+    "discos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin guía de discos verificada al 11-dic-2026; elige según el rol del agente",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Soporte (preliminar)",
+        "agentes": "Alice Thymefield · Robin · Astra Yao",
+        "best": true
+      }
+    ],
+    "bangbus": [
+      {
+        "es": "Por confirmar",
+        "nota": "Sin comparativa de Bangbús verificada",
+        "best": true
+      }
+    ],
+    "consejo": "ENTRADA PRELIMINAR (v3.4, 2-dic-2026; personaje del crossover con Honkai: Star Rail). Agente S Etérea de Defensa, de la facción Reino Desconocido. Según la wiki da <b>Escudo armónico</b> al equipo (con <b>Protección armónica</b> otorga un escudo especial que bloquea un golpe superior al escudo actual) y, al consumir <b>Accent Beat</b>, todo el equipo ignora un 20% de la DEF del objetivo durante 80 s; sus mindscapes añaden reducción de RES por <b>Aftershock</b>. Perfil de soporte; build y equipos por confirmar."
   }
 ];

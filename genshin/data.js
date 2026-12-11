@@ -1,6 +1,6 @@
 // ============================================================
-//  Genshin Guía rápida — datos de personajes (Genshin Impact 7.0 · preliminar 7.1)
-//  127 personajes (Viajero ×7 variantes). Auditado: nombres ES oficiales. Actualizado 17-sep-2026 (v7.0: Odette, Aliosha, Viajero (Cryo); v7.1 preliminar: Vesna, Vodyanitsa).
+//  Genshin Guía rápida — datos de personajes (Genshin Impact 7.2)
+//  129 personajes (Viajero ×7 variantes). Actualizado 11-dic-2026: v7.2 Mitya y Valeri (fichas parciales). Vesna y Vodyanitsa (v7.1) siguen parciales.
 // ============================================================
 const CHARACTERS = [
   {
@@ -11713,5 +11713,131 @@ const CHARACTERS = [
     "rareza": "5",
     "faccion": "Snezhnaya",
     "version": "7.1"
+  },
+  {
+    "id": "mitya",
+    "estado": "parcial",
+    "arena": {
+      "principal": "Maestría Elemental (por confirmar)",
+      "alt": "ATQ%"
+    },
+    "caliz": {
+      "principal": "Maestría Elemental (por confirmar)",
+      "alt": "Bonificación de Daño Electro"
+    },
+    "tiara": {
+      "principal": "Prob. CRIT / Daño CRIT (por confirmar)",
+      "alt": "Maestría Elemental"
+    },
+    "substats": [
+      "Maestría Elemental",
+      "Recarga de Energía",
+      "Prob. CRIT",
+      "Daño CRIT"
+    ],
+    "setPrincipal": "Por confirmar",
+    "sets": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Kit publicado en la wiki el 4-nov-2026 (v7.2) pero sin guía de build verificada; su Habilidad sube la Maestría Elemental de todo el equipo según sus Balizas de Gradiente, así que la Maestría Elemental parece clave. Set por confirmar",
+        "best": true
+      }
+    ],
+    "armas": [
+      {
+        "es": "Arma insignia por confirmar",
+        "en": "Signature weapon (TBA)",
+        "nota": "Catalizador 5★ de su banner; no verificada en la wiki al 11-dic-2026",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Conducción Estelar (preliminar)",
+        "agentes": [
+          "Mitya",
+          "Nahida",
+          "Sandrone",
+          "Faruzan"
+        ],
+        "best": true
+      }
+    ],
+    "consejo": "ENTRADA PRELIMINAR (v7.2, 4-nov-2026, banner «Myriad Patterns Unfold»). 5★ Electro de Catalizador, científico de la Comisión Energética Real de Snezhnaya. Según la wiki: hace que las reacciones de Superconducción del equipo pasen a ser Conducción Estelar y, en vez de Prismas Estelares, crea Balizas de Gradiente que él recoge para transformar un área mayor en Campo de Polar. Su Habilidad invoca un Núcleo de Estado Estable que da daño Electro continuo y sube la Maestría Elemental del equipo según sus Balizas; con la Habilidad mantenida lanza un Ataque Cargado especial consumiendo Balizas. Stats, sets y equipos por confirmar con guías verificadas.",
+    "ficha": {
+      "nombreCompleto": "Mitya",
+      "faccion": "Comisión Energética Real de Snezhnaya",
+      "desc": "«Reglas Establecidas en la Nada»: científico experto en investigación energética de la Comisión Energética Real de Snezhnaya. Brillante y muy sociable, suele escaquearse del trabajo y a veces su propia bufanda sintiente le pone freno cuando se pasa de conversador.",
+      "img": "../assets/genshin/Mitya_Card.png"
+    },
+    "elemento": "Electro",
+    "arma": "Catalizador",
+    "nombre": "Mitya",
+    "rareza": "5",
+    "faccion": "Snezhnaya",
+    "version": "7.2"
+  },
+  {
+    "id": "valeri",
+    "estado": "parcial",
+    "arena": {
+      "principal": "ATQ% (por confirmar)",
+      "alt": "Recarga de Energía"
+    },
+    "caliz": {
+      "principal": "ATQ% / PV% (por confirmar)",
+      "alt": "Bonificación de Daño Electro"
+    },
+    "tiara": {
+      "principal": "Prob. CRIT (por confirmar)",
+      "alt": "ATQ%"
+    },
+    "substats": [
+      "Recarga de Energía",
+      "ATQ%",
+      "Prob. CRIT",
+      "Daño CRIT"
+    ],
+    "setPrincipal": "Por confirmar",
+    "sets": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Soporte Electro con escudo; la wiki no publica aún guía de build. Set por confirmar",
+        "best": true
+      }
+    ],
+    "armas": [
+      {
+        "es": "Por confirmar",
+        "en": "TBA",
+        "nota": "Espada 4★; arma recomendada por confirmar",
+        "best": true
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Soporte Electro (preliminar)",
+        "agentes": [
+          "Valeri",
+          "Mitya"
+        ],
+        "best": true
+      }
+    ],
+    "consejo": "ENTRADA PRELIMINAR (v7.2, 4-nov-2026). 4★ Electro de Espada, comandante del Batallón de Asignaciones Especiales (Fatui) encargado de cuidar a Mitya. Según la wiki es soporte: su Habilidad lo lanza hacia delante, despliega un Escudo Supercargado y le da Impulso de Impacto; con él lanza un Ataque Cargado especial que da bonificaciones relacionadas con Electro al equipo, consumibles para subir el daño del personaje activo. Build por confirmar.",
+    "ficha": {
+      "nombreCompleto": "Valeriy Ivanovich Denisov",
+      "faccion": "Fatui · Batallón de Asignaciones Especiales",
+      "desc": "«Fuerte Fulguración»: comandante del Batallón de Asignaciones Especiales, responsable de cuidar a figuras importantes como Mitya. Soporte Electro de Espada que crea escudos y refuerza al equipo.",
+      "img": "../assets/genshin/Valeriy_Card.png"
+    },
+    "elemento": "Electro",
+    "arma": "Espada",
+    "nombre": "Valeri",
+    "rareza": "4",
+    "faccion": "Snezhnaya",
+    "version": "7.2"
   }
 ];

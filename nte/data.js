@@ -1,6 +1,6 @@
 // ============================================================
-//  NTE Guía rápida — datos de Espers (Neverness to Everness 1.3 · preliminar 1.4)
-//  24 Espers. Auditado (17-sep-2026: v1.2 Iroi; v1.3 Zankou, Linko; v1.4 preliminar Blackbird, Akane Rin).
+//  NTE Guía rápida — datos de Espers (Neverness to Everness 1.5)
+//  26 Espers. Actualizado 11-dic-2026: v1.5 Elyms y Exe (fichas parciales). Blackbird y Akane Rin (v1.4) siguen parciales; la v1.6 sale el 23-dic.
 // ============================================================
 const CHARACTERS = [
   {
@@ -1473,5 +1473,79 @@ const CHARACTERS = [
       }
     ],
     "consejo": "Sanadora y buffer de Anima (arma Liquid) del Buró de Control de Anomalías (CSU-2), salida 29-jul-2026 en la v1.2 Fase 2 (banner «The Lifeline» = ES «Hilo de vida»). Poco tiempo en campo: entra, lanza la Habilidad (Extensión de identidad propia: cura al equipo, +ATQ según su ATQ base y agrupa enemigos) y la Definitiva Espejismo de 3800 millones de años (cura continua; con la Imaginación llena abre la Puerta de marfil, que además pulsa daño de Anima y permite revivir temporalmente a 1 aliado caído en Regresión) y sal. Su pasiva Nervios simpáticos da 5% de ignorar DEF al equipo con cada cura, y Imagen espejo duplica el Vita Bud del Blossom (≈1,5× el daño de un Blossom base durante 13 s): monta Blossom primero y luego el DPS principal. Su Definitiva NO cuenta como DoT para la pasiva de Sakiri. Con la Habilidad mantenida convierte a 3 aliados en ovejas para jugarla como Main DPS (meme a A0; viable con A4/A6). Prioridad de subida: Habilidad &gt; Definitiva &gt; Básico &gt; Apoyo (Prydwen antepone Pasiva 1 y 2). Despertares: A5 Transparente (buff de ATQ de equipo) &gt; A1 (Imaginación fuera de campo) &gt; resto."
+  },
+  {
+    "id": "elyms",
+    "nombre": "Elyms",
+    "rango": "S",
+    "elemento": "Cosmos",
+    "rol": "Apoyo",
+    "version": "1.5",
+    "estado": "parcial",
+    "statPriority": [
+      "Por confirmar (kit publicado, sin guía de build verificada)"
+    ],
+    "discos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin guía de discos verificada al 11-dic-2026",
+        "best": true
+      }
+    ],
+    "cartuchos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin guía de cartuchos verificada al 11-dic-2026",
+        "best": true
+      }
+    ],
+    "consola": "Por confirmar: rasgo de consola sin verificar.",
+    "equipos": [
+      {
+        "nombre": "Por confirmar",
+        "agentes": "Elyms · Espers por confirmar",
+        "best": true
+      }
+    ],
+    "consejo": "ENTRADA PRELIMINAR (v1.5, 11-nov-2026, banner «Android Dreams»). Esper S de Cosmos (arma Sólido), teniente de la ETD-6 del Buró de Control de Anomalías. Según la wiki su kit depende del nivel de <b>Conexión</b> (Débil, Media y Fuerte): sube de nivel al lanzar «Existencia Intermitente» y «Adiós a ti»; su Definitiva «¿Tienes Déjà vu?» cambia entre objetivo único y área, y da a todo el equipo un bono de ATQ (según su ATQ base) que aumenta el daño de ataques de seguimiento. Equipos, discos y cartuchos por confirmar."
+  },
+  {
+    "id": "exe",
+    "nombre": "Exe",
+    "rango": "S",
+    "elemento": "Chaos",
+    "rol": "Daño",
+    "version": "1.5",
+    "estado": "parcial",
+    "statPriority": [
+      "Por confirmar (kit publicado, sin guía de build verificada)"
+    ],
+    "discos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin guía de discos verificada al 11-dic-2026",
+        "best": true
+      }
+    ],
+    "cartuchos": [
+      {
+        "es": "Por confirmar",
+        "en": "TBD",
+        "nota": "Sin guía de cartuchos verificada al 11-dic-2026",
+        "best": true
+      }
+    ],
+    "consola": "Por confirmar: rasgo de consola sin verificar.",
+    "equipos": [
+      {
+        "nombre": "Por confirmar",
+        "agentes": "Exe · Espers por confirmar",
+        "best": true
+      }
+    ],
+    "consejo": "ENTRADA PRELIMINAR (v1.5, 2-dic-2026, banner «Offline Equations»). Esper S de Chaos (arma Plasma), capitán de la ETD-6 del Buró de Control de Anomalías. Según la wiki es DPS principal e invocador: acumula <b>Fotogramas</b> para generar <b>Ecos Digitales</b> (hasta 10 durante «Compilación de Shaders») y su Definitiva «Colisión de Mallas» activa esa Compilación durante 15 s, donde su Penetración de Red ejecuta a enemigos no jefe con menos del 15% de PV. Discos, cartuchos y equipos por confirmar."
   }
 ];
