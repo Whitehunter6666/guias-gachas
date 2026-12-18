@@ -128,14 +128,14 @@ const FICHAS = {
   },
   "blackbird": {
     "nombreCompleto": "Blackbird, «La Bruja»",
-    "faccion": "Corte de Yggash (Yggash Court; nombre ES por confirmar)",
-    "desc": "PRELIMINAR. Esper Psyche rango S de arma Gas, anunciada para el 30-sep-2026 (versión 1.4, banner «Foretold Finale»). Hoy es la bruja de la Casa de la Bruja en Bridge Crossings, donde lee la fortuna y atiende las Piedras oráculo. Kit no publicado.",
+    "faccion": "Corte de Yggash (Yggash Court)",
+    "desc": "Esper Psyche rango S de arma Gas, salida el 30-sep-2026 (versión 1.4, banner «Foretold Finale»). Es la bruja de la Casa de la Bruja en Bridge Crossings, donde lee la fortuna y atiende las Piedras oráculo.",
     "img": "../assets/nte/Blackbird_Portrait-483eb1f2.webp"
   },
   "akane-rin": {
     "nombreCompleto": "Akane Rin",
     "faccion": "StarSign (Señal Estelar); antes LINES / The Whoots!!!!",
-    "desc": "PRELIMINAR. Esper Lakshana rango S de arma Liquid, anunciada para la versión 1.4 (según la wiki, 21-oct-2026, banner «Dazzling Star»). Camarera de StarSign; formó parte de LINES, banda musical y grupo de cazadoras de Anomalías junto a Aurelia y Suzuha. Kit no publicado.",
+    "desc": "Esper Lakshana rango S de arma Liquid, salida en la versión 1.4 (según la wiki, 21-oct-2026, banner «Dazzling Star»). Camarera de StarSign; formó parte de LINES, banda musical y grupo de cazadoras de Anomalías junto a Aurelia y Suzuha.",
     "img": "../assets/nte/Akane_Rin_Portrait-9aeda745.webp"
   },
   "iroi": {

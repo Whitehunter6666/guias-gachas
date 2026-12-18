@@ -76,6 +76,7 @@
       <a href="./zzz/">ZZZ</a>
       <a href="./wuwa/">WuWa</a>
       <a href="./nte/">NTE</a>
+      <a href="./silverpalace/">Silver Palace</a>
     </nav>
   </div>
 
@@ -88,7 +89,7 @@
     <div class="hero-veil"></div>
     <div class="hero-content">
       <h1>Guías de <span>Builds</span></h1>
-      <p><b id="total">—</b> personajes en <b>5</b> juegos · artefactos, armas y equipos, con los nombres oficiales en español.</p>
+      <p><b id="total">—</b> personajes en <b>6</b> juegos · artefactos, armas y equipos, con los nombres oficiales en español.</p>
       <a class="hero-cta" href="#juegos">Elige tu juego ↓</a>
     </div>
     <div class="hero-dots" id="dots"></div>
@@ -102,7 +103,7 @@
         <div class="band-inner">
           <img class="band-logo" src="assets/genshin/Genshin-Impact-Logo-4473a7b1.webp" alt="Genshin Impact" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
           <span class="band-word" style="display:none">Genshin Impact</span>
-          <div class="band-meta">HoYoverse · v7.2</div>
+          <div class="band-meta">HoYoverse · v7.3</div>
           <div class="band-desc">Artefactos por ranura, sets, armas y equipos. Incluye al Viajero en sus 7 variantes elementales.</div>
           <div class="band-foot"><span class="band-count" id="c-genshin">—</span><span class="band-go">Abrir guía <span class="ar">→</span></span></div>
         </div>
@@ -148,19 +149,28 @@
         </div>
       </a>
 
+      <a class="band" href="./silverpalace/" style="--gc:#b9c8e8"><img class="band-art" src="assets/silverpalace/bg.webp" referrerpolicy="no-referrer" alt="">
+        <div class="band-inner">
+          <span class="band-word">Silver Palace<small>ELEMENTA · SILVER STUDIO</small></span>
+          <div class="band-meta">v1.0 · lanzado el 14-dic-2026</div>
+          <div class="band-desc">Motives, Implements, Epiphany y equipos de cada personaje de Silvernia. Builds de lanzamiento: algunas fichas aún son parciales.</div>
+          <div class="band-foot"><span class="band-count" id="c-silverpalace">—</span><span class="band-go">Abrir guía <span class="ar">→</span></span></div>
+        </div>
+      </a>
+
     </div>
   </section>
 
   <footer>
     Portal de consulta rápida · Datos verificados contra wikis oficiales.<br>
-    Guías no oficiales, sin ánimo de lucro. Todas las marcas, personajes e imágenes pertenecen a sus respectivos estudios (HoYoverse, Kuro Games, Hotta Studio).
+    Guías no oficiales, sin ánimo de lucro. Todas las marcas, personajes e imágenes pertenecen a sus respectivos estudios (HoYoverse, Kuro Games, Hotta Studio, Elementa).
   </footer>
 
 <script>
 // Conteo de personajes por juego
-const JUEGOS = ["genshin","hsr","zzz","wuwa","nte"];
+const JUEGOS = ["genshin","hsr","zzz","wuwa","nte","silverpalace"];
 let total = 0, faltan = JUEGOS.length;
-const labels = { genshin:"personajes", hsr:"personajes", zzz:"agentes", wuwa:"resonadores", nte:"espers" };
+const labels = { genshin:"personajes", hsr:"personajes", zzz:"agentes", wuwa:"resonadores", nte:"espers", silverpalace:"personajes" };
 JUEGOS.forEach(j => {
   fetch(`./${j}/data.js`).then(r => r.text()).then(txt => {
     const m = txt.match(/const\s+CHARACTERS\s*=\s*(\[[\s\S]*\]);?\s*$/);

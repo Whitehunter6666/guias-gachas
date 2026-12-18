@@ -1,6 +1,6 @@
 // ============================================================
 //  HSR Guía rápida — datos de personajes (Honkai: Star Rail 4.7)
-//  94 personajes. Actualizado 11-dic-2026: v4.7 Eón ★ Aha (ficha parcial). Perla (v4.6) sigue parcial; la v4.8 sale el 23-dic.
+//  94 personajes. Actualizado 11-dic-2026: Perla y Eón ★ Aha con build completa (genshin-builds, genshin.gg y wiki); la v4.8 sale el 23-dic.
 // ============================================================
 const CHARACTERS = [
   {
@@ -9138,77 +9138,126 @@ const CHARACTERS = [
     "elemento": "Hielo",
     "camino": "Exultación",
     "version": "4.6",
-    "estado": "parcial",
+    "estado": "completo",
     "cuerpo": {
-      "principal": "Por confirmar",
-      "alt": "Prob. Crítico / Daño Crítico (patrón de los DPS de Exultación)"
+      "principal": "Terapia",
+      "alt": "DEF%"
     },
     "pies": {
-      "principal": "Por confirmar",
-      "alt": "Velocidad (patrón de Exultación)"
+      "principal": "Velocidad",
+      "alt": "—"
     },
     "esfera": {
-      "principal": "Por confirmar",
+      "principal": "DEF%",
       "alt": "—"
     },
     "cuerda": {
-      "principal": "Por confirmar",
-      "alt": "Regeneración de Energía (patrón de Exultación)"
+      "principal": "Regeneración de Energía",
+      "alt": "—"
     },
     "substats": [
-      "Por confirmar (kit no publicado)"
+      "DEF%",
+      "Velocidad",
+      "Resistencia a Efectos",
+      "DEF plana"
     ],
     "conos": [
       {
-        "es": "Cono de firma por confirmar",
-        "en": "Signature Light Cone (TBA)",
-        "nota": "La wiki (Version/4.6) aún no lista el nombre de su cono de firma; se actualizará al publicarse el kit",
+        "es": "Colores para el mañana",
+        "en": "Colors for Tomorrow",
+        "nota": "Cono de firma (5★), la primera opción de las dos fuentes: +48% de DEF a S1; cuando usa su Habilidad de Exultación sobre todos los aliados, los enemigos reciben +22% de daño 3 turnos, ella recupera 10 de Energía y todos curan el 10% de su DEF",
         "best": true
       },
       {
-        "es": "La buena suerte de hoy",
-        "en": "Today's Good Luck",
-        "nota": "Provisional: cono de Exultación del pase de batalla, alternativa habitual de los DPS de Exultación"
+        "es": "Encuentro en la próxima primavera",
+        "en": "Until the Flowers Bloom Again",
+        "nota": "5★ (firma de Evanescia): segunda opción de genshin-builds si ya lo tienes",
+        "best": false
+      },
+      {
+        "es": "Cuando se decidió a ver",
+        "en": "When She Decided to See",
+        "nota": "5★ (firma de Yao Guang): +18% de Velocidad y, al entrar en combate o usar la Definitiva sobre un aliado, activa «Great Fortune» 3 turnos: +10% de Prob. Crítico y +30% de Daño Crítico a todo el equipo. Segunda opción de genshin.gg",
+        "best": false
+      },
+      {
+        "es": "Exultación desbordante de bendiciones",
+        "en": "Elation Brimming With Blessings",
+        "nota": "5★ F2P (tienda de Herta): +20% de ATQ y, tras usar Habilidad o Definitiva sobre un aliado, +12% de Exultación a ese aliado 2 turnos",
+        "best": false
       },
       {
         "es": "Las aventuras de Champigaga",
         "en": "Mushy Shroomy's Adventures",
-        "nota": "Provisional: cono F2P de Exultación, acumulable con varios portadores"
+        "nota": "4★: +12% de Exultación y +6% de daño de Exultación recibido por los enemigos 2 turnos; la opción barata",
+        "best": false
       }
     ],
     "reliquias": [
       {
-        "es": "Chica mágica de hazañas gloriosas (4pz)",
-        "en": "Ever-Glorious Magical Girl",
-        "nota": "Provisional: set estándar de los DPS de Exultación (Daño Crítico y DEF ignorada al Daño de Exultación); por confirmar con su kit",
+        "es": "Plañidera iluminaestrellas (4pz)",
+        "en": "Dreamlit Actor",
+        "nota": "Mejor set (las dos fuentes): al usar Habilidad o Definitiva sobre otro aliado le da +16% de Exultación 3 turnos y, con 10 o más Certified Banger, +12% de Daño Crítico a todo el equipo. Su Definitiva cae sobre un aliado y ella suma Certified Banger con la Habilidad (15) y la Definitiva (20), así que el 4pz se activa siempre",
         "best": true
       },
       {
-        "es": "Etapa cero de Punklorde (2pz)",
-        "en": "Punklorde Stage Zero",
-        "nota": "Provisional: planar estándar de Exultación (requiere 80% de Exultación); por confirmar con su kit",
+        "es": "Águila del crepúsculo (4pz)",
+        "en": "Eagle of Twilight Line",
+        "nota": "Alternativa de genshin-builds: adelanta su acción 25% tras usar la Definitiva",
+        "best": false
+      },
+      {
+        "es": "Adivino de alcance remoto (4pz)",
+        "en": "Diviner of Distant Reach",
+        "nota": "Alternativa en las dos fuentes: con Velocidad 120/160 al entrar en combate da +10%/+18% de Prob. Crítico a ella, y su primera Habilidad de Exultación de cada combate da +10% de Exultación a todo el equipo",
+        "best": false
+      },
+      {
+        "es": "Suplicio Revivido del Sacerdote (4pz)",
+        "en": "Sacerdos' Relived Ordeal",
+        "nota": "Alternativa de genshin.gg: +18% de Daño Crítico al aliado que reciba su Habilidad o Definitiva, con hasta 2 acumulaciones",
+        "best": false
+      },
+      {
+        "es": "Vonwacq el vivaz (2pz)",
+        "en": "Sprightly Vonwacq",
+        "nota": "Ornamento planar principal (las dos fuentes): +5% de Regeneración de Energía y adelanta su acción cuando su Velocidad llega a 120",
         "best": true
+      },
+      {
+        "es": "Quilla Rota (2pz)",
+        "en": "Broken Keel",
+        "nota": "Segundo ornamento de genshin-builds: +10% de RES a Efectos y, con 30% o más, +10% de Daño Crítico a todo el equipo",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Exultación (provisional)",
-        "agentes": "Perla · Yao Guang · Trazacaminos (Exultación) · Huohuo",
+        "nombre": "Exultación completo (la mejor)",
+        "agentes": "Perla · Silver Wolf Niv. 999 · Eón ★ Aha · Yao Guang",
         "best": true
       },
       {
-        "nombre": "Con Aventurino Oleaje (provisional)",
-        "agentes": "Perla · Aventurino Oleaje · Yao Guang · Hyacine"
+        "nombre": "Sin cuentas premium (F2P)",
+        "agentes": "Perla · Silver Wolf Niv. 999 · Trazacaminos (Exultación) · Asta"
+      },
+      {
+        "nombre": "Con Chispa",
+        "agentes": "Perla · Silver Wolf Niv. 999 · Chispa · Eón ★ Aha"
+      },
+      {
+        "nombre": "Con Evanescia",
+        "agentes": "Perla · Evanescia · Eón ★ Aha · Yao Guang"
       }
     ],
-    "consejo": "Entrada preliminar (v4.6, 28-sep-2026): 5★ de Hielo y Exultación confirmada por la wiki (Intellitron del Departamento de Inversión Estratégica de la IPC, Diez Corazones de Piedra, actual CEO de Planarcadia; su Vía de trasfondo es la Conservación). Prydwen aún no publica kit, rasgos ni build; todo lo anterior es una plantilla genérica de Exultación por confirmar cuando se libere el kit.",
+    "consejo": "Soporte de Hielo y Exultación que escala con DEF, no es DPS. Su Habilidad cura a todo el equipo (y más al de menos PV) y le da Certified Banger (Gran Éxito); con la Definitiva marca a otro aliado como «Aesthetic Archetype» con «Deep Learning» (3 cargas): le adelanta la acción 10/15/30% con 1/2/3 o más personajes de Exultación y, con 4 o más, le da un turno extra. Mientras dura, su ataque básico golpea a todos los enemigos, cura al equipo y, tras atacar, suma daño de Exultación de Hielo calculado con los stats del aliado marcado (con una versión mejorada si ese aliado es de Exultación). Cada Certified Banger funciona también como «Repellency» (200 puntos): absorbe 60% del daño que reciben los aliados, y los que tengan 50% de PV o menos reciben 38% menos daño. Su Habilidad de Exultación suma daño de Exultación al siguiente ataque de cada aliado (5%/7,5%/10%/20% a nivel 1 con 1/2/3/4+ personajes de Exultación), por eso rinde más en equipos de Exultación completos. Con Eidolon 1 da +10%/+20%/+60% de Exultación a todo el equipo con 2/3/4+ unidades de Exultación. Builds de genshin-builds y genshin.gg (v4.7); las dos coinciden en Terapia o DEF% al cuerpo, Velocidad, DEF% y Regeneración de Energía.",
     "ficha": {
       "nombreCompleto": "Perla",
       "faccion": "IPC",
-      "desc": "La 'Perla de la tasación' (v4.6): Intellitron especialista en inversión artística del Departamento de Inversión Estratégica de la IPC y CEO de Planarcadia; próxima 5★ de Hielo de la Vía de la Exultación. Kit y build por confirmar.",
+      "desc": "La «Perla de la tasación» (v4.6): Intellitron especialista en inversión artística del Departamento de Inversión Estratégica de la IPC y CEO de Planarcadia. 5★ de Hielo de la Vía de la Exultación que juega de soporte: cura, absorbe daño y adelanta el turno de su aliado con la Definitiva.",
       "img": "../assets/hsr/Character_Pearl_Splash_Art-6533e482.webp"
     }
-  },
+  },
   {
     "id": "aeon-aha",
     "nombre": "Eón ★ Aha",
@@ -9216,65 +9265,102 @@ const CHARACTERS = [
     "elemento": "Cuántico",
     "camino": "Exultación",
     "version": "4.7",
-    "estado": "parcial",
+    "estado": "completo",
     "cuerpo": {
-      "principal": "Por confirmar",
-      "alt": "Prob. Crítico / Daño Crítico (patrón de Exultación)"
-    },
-    "pies": {
-      "principal": "Por confirmar",
-      "alt": "Velocidad (patrón de Exultación)"
-    },
-    "esfera": {
-      "principal": "Por confirmar",
+      "principal": "Prob. Crítico / Daño Crítico",
       "alt": "—"
     },
+    "pies": {
+      "principal": "Velocidad",
+      "alt": "—"
+    },
+    "esfera": {
+      "principal": "PV%",
+      "alt": "DEF%"
+    },
     "cuerda": {
-      "principal": "Por confirmar",
-      "alt": "Regeneración de Energía (patrón de Exultación)"
+      "principal": "PV%",
+      "alt": "DEF%"
     },
     "substats": [
-      "Por confirmar (sin build verificada)"
+      "Velocidad",
+      "Prob. Crítico",
+      "Daño Crítico",
+      "DEF%",
+      "PV%"
     ],
     "conos": [
       {
-        "es": "Cono de firma por confirmar",
-        "en": "Signature Light Cone (TBA)",
-        "nota": "No verificado en la wiki al 11-dic-2026",
+        "es": "Al primer eco de Aha",
+        "en": "Upon the First Echo of \"Aha\"",
+        "nota": "Cono de firma (5★): +12 de Velocidad base y, al usar la Habilidad sobre otro aliado, gana 10 Punchline (una vez por turno) y todo el equipo ignora 16% de la DEF enemiga a S1 (no se acumula)",
         "best": true
       },
       {
-        "es": "La buena suerte de hoy",
-        "en": "Today's Good Luck",
-        "nota": "Provisional: cono de Exultación del pase de batalla"
+        "es": "Exultación desbordante de bendiciones",
+        "en": "Elation Brimming With Blessings",
+        "nota": "5★ F2P (tienda de Herta): +20% de ATQ y +12% de Exultación al aliado que reciba su Habilidad o Definitiva durante 2 turnos",
+        "best": false
+      },
+      {
+        "es": "Las aventuras de Champigaga",
+        "en": "Mushy Shroomy's Adventures",
+        "nota": "4★: +12% de Exultación y +6% de daño de Exultación recibido por los enemigos 2 turnos; la alternativa barata",
+        "best": false
+      },
+      {
+        "es": "Juntos hacia el futuro",
+        "en": "Tomorrow, Together",
+        "nota": "4★: +12% de Daño Crítico y, tras la Definitiva, +8% de Exultación a todos los aliados 1 turno",
+        "best": false
       }
     ],
     "reliquias": [
       {
-        "es": "Chica mágica de hazañas gloriosas (4pz)",
-        "en": "Ever-Glorious Magical Girl",
-        "nota": "Provisional: set estándar de Exultación; por confirmar con su kit",
+        "es": "Plañidera iluminaestrellas (4pz)",
+        "en": "Dreamlit Actor",
+        "nota": "Mejor set: +16% de Exultación al aliado que reciba su Habilidad o Definitiva y, con 10 o más Certified Banger, +12% de Daño Crítico a todo el equipo",
         "best": true
       },
       {
-        "es": "Etapa cero de Punklorde (2pz)",
-        "en": "Punklorde Stage Zero",
-        "nota": "Provisional: planar estándar de Exultación; por confirmar",
+        "es": "Adivino de alcance remoto (4pz)",
+        "en": "Diviner of Distant Reach",
+        "nota": "Alternativa: con Velocidad 120/160 al entrar en combate da +10%/+18% de Prob. Crítico y su primera Habilidad de Exultación da +10% de Exultación al equipo",
+        "best": false
+      },
+      {
+        "es": "Alegría efímera divina (2pz)",
+        "en": "God's Moment of Joy",
+        "nota": "Ornamento planar principal (primera opción de genshin.gg): +6% de Velocidad y, con 40% o más de Exultación, adelanta su acción",
         "best": true
+      },
+      {
+        "es": "Vonwacq el vivaz (2pz)",
+        "en": "Sprightly Vonwacq",
+        "nota": "Ornamento alternativo: +5% de Regeneración de Energía y adelanto de acción con Velocidad 120 o más",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Exultación (provisional)",
-        "agentes": "Eón ★ Aha · Sparxie · Yao Guang · Trazacaminos (Exultación)",
+        "nombre": "Exultación completo",
+        "agentes": "Perla · Silver Wolf Niv. 999 · Eón ★ Aha · Yao Guang",
         "best": true
+      },
+      {
+        "nombre": "Con Chispa",
+        "agentes": "Silver Wolf Niv. 999 · Eón ★ Aha · Chispa · Perla"
+      },
+      {
+        "nombre": "Con Evanescia",
+        "agentes": "Evanescia · Eón ★ Aha · Yao Guang · Perla"
       }
     ],
-    "consejo": "Entrada preliminar (v4.7, 11-nov-2026). 5★ Cuántico de la Vía de la Exultación. Según la wiki: su Habilidad convierte a un aliado (no a ella) en «Emisario de la Exultación» —sube su Exultación entre un 10% y un 22%, lanza un ataque adicional a todos los enemigos y le da puntos de «Poder del deseo» al empezar su turno— y su Definitiva «Aha, ¡que haya risa!» activa un Instante Aha en el que las unidades con Habilidad de Exultación la usan una vez; al terminar da el estado «Gran Éxito» según los Remates acumulados. Es más soporte/amplificadora de equipos de Exultación que DPS. Reliquias, conos y equipos son una plantilla genérica por confirmar.",
+    "consejo": "Amplificadora de equipos de Exultación, no es una DPS. Su Habilidad convierte a otro aliado en «Emanator of Elation» (a nivel 10, +25% de Exultación para él) y lanza un ataque de seguimiento; al empezar el turno de ese aliado, ella suma 1 punto de «Wishpower» y con 8 puede lanzar la Definitiva, que provoca un Instante Aha donde todas las unidades con Habilidad de Exultación la usan una vez. Ponle el Emanator a tu carry de Exultación: es quien recibe el bono y quien le da Wishpower en su turno. Su rasgo «Box of Everything» da +120% de Exultación con 125 de Velocidad y +150% con 150, así que el objetivo es 150 de Velocidad. Cuando los Punchline (Remate) del equipo llegan a 40 por primera vez, todo el equipo gana +50% de Daño Crítico 3 turnos y puede repetirse al terminar otro turno suyo. Con Eidolon 1 entra al combate con 5 de Wishpower y todo el equipo hace +15% de daño de Exultación. Los stats salen de una sola fuente (genshin.gg) y genshin-builds todavía no publica su build, así que conviene revisarla de nuevo cuando salgan más guías.",
     "ficha": {
       "nombreCompleto": "Eón ★ Aha",
       "faccion": "Cosmos · Vía de la Exultación",
-      "desc": "«Maestra de la Fantasía» (Nihilux): la Eón de la Exultación pisa el escenario de la Vía y se quita la máscara de dios. 5★ Cuántico que amplifica a los equipos de Exultación con su Instante Aha.",
+      "desc": "«Maestra de la Fantasía» (Nihilux): la Eón de la Exultación pisa el escenario de la Vía y se quita la máscara de dios. 5★ Cuántico que amplifica a los equipos de Exultación: convierte a un aliado en su Emanator y, con su Definitiva, desata el Instante Aha.",
       "img": "../assets/hsr/Character_Aeon_Aha_Splash_Art.png"
     }
   }

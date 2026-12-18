@@ -1,6 +1,6 @@
 // ============================================================
 //  NTE Guía rápida — datos de Espers (Neverness to Everness 1.5)
-//  26 Espers. Actualizado 11-dic-2026: v1.5 Elyms y Exe (fichas parciales). Blackbird y Akane Rin (v1.4) siguen parciales; la v1.6 sale el 23-dic.
+//  26 Espers. Actualizado 18-dic-2026: Shinku, Linko, Blackbird, Akane Rin, Elyms y Exe con build completa (genshin-builds, Beebom, Kaiden). La v1.6 sale el 23-dic.
 // ============================================================
 const CHARACTERS = [
   {
@@ -1103,13 +1103,13 @@ const CHARACTERS = [
     "elemento": "Cosmos",
     "rol": "Daño",
     "version": "1.2",
-    "estado": "parcial",
+    "estado": "ok",
     "statPriority": [
       "Prob. CRÍ",
       "Daño CRÍ",
       "Daño de Cosmos %",
-      "ATQ%",
-      "Bono de Daño Universal"
+      "Bono de Daño Universal",
+      "ATQ%"
     ],
     "discos": [
       {
@@ -1119,47 +1119,55 @@ const CHARACTERS = [
         "best": true
       },
       {
-        "es": "Pelusa feroz",
-        "en": "Pelusa feroz",
-        "nota": "Pase de Batalla (serie Pelusa): +4% Daño CRÍ por golpe crítico, hasta 10 cargas (+40% Daño CRÍ)"
-      },
-      {
         "es": "Sociedad de la camelia",
-        "en": "Sociedad de la camelia",
-        "nota": "Alternativa S F2P: cae del jefe Serenetti; ATQ base altísimo (666) y Daño CRÍ"
+        "en": "Camellia Society",
+        "nota": "Mejor alternativa (Beebom) y S F2P: cae del jefe Serenetti; ATQ base altísimo (666) y Daño CRÍ"
       },
       {
-        "es": "Llegará la hora",
-        "en": "Llegará la hora",
-        "nota": "Opción gratis rango A citada por las primeras guías; su efecto exacto en Shinku varía según la fuente (por confirmar)"
+        "es": "Lo que todos buscan",
+        "en": "What's Desired",
+        "nota": "Segunda alternativa (Beebom): +40% Daño CRÍ durante 20 s al lanzar Redirección o la Definitiva (su bono de Daño Lakshana no le sirve a una Esper de Cosmos)"
+      },
+      {
+        "es": "Pelusa feroz",
+        "en": "Fluff of Ferocity",
+        "nota": "Mejor opción de rango A (Beebom) y del Pase de Batalla (serie Pelusa): +4% Daño CRÍ por golpe crítico, hasta 10 cargas (+40% Daño CRÍ)"
       }
     ],
     "cartuchos": [
       {
         "es": "Resplandor perdido ×4",
-        "en": "Resplandor perdido",
-        "nota": "4 piezas (Leyenda): ignora 25% de DEF enemiga durante 20 s tras la Definitiva — sinergia total con su kit centrado en la Definitiva",
+        "en": "Lost Radiance",
+        "nota": "4 piezas (Leyenda): ignora 25% de DEF enemiga durante 20 s tras la Definitiva; se suma al DEF ignorado de la Insignia. Es la única opción viable (Beebom, Kaiden)",
         "best": true
       },
       {
         "es": "Resplandor perdido ×2",
-        "en": "Resplandor perdido",
+        "en": "Lost Radiance",
         "nota": "2 piezas (Épico): +10% Daño Cosmos"
       }
     ],
-    "consola": "Main del cartucho: Prob. CRÍ (o Daño CRÍ si ya vas sobrada de crítico con su Insignia). Consola con 4× módulos Tipo III: +16% Daño CRÍ por módulo (hasta +64%). Subs: Prob. CRÍ &gt; Daño CRÍ &gt; Daño de Cosmos % &gt; ATQ%.",
+    "consola": "Rasgo de consola (Tipo III): +16% Daño CRÍ por cada módulo Tipo III (hasta +64% con 4). Main del cartucho: Prob. CRÍ, o Daño de Cosmos % cuando ya llegas al tope de crítico (Beebom); Kaiden pone Daño CRÍ primero. Subs: Prob. CRÍ = Daño CRÍ &gt; Bono de Daño Universal &gt; Intensidad de ciclo &gt; ATQ%. Metas de Beebom: 70% Prob. CRÍ y 150% Daño CRÍ.",
     "equipos": [
       {
-        "nombre": "Premium",
+        "nombre": "Premium (Carga: Blossom + Remora)",
         "agentes": "Shinku · Hathor · Esper Zero · Nanally",
         "best": true
       },
       {
-        "nombre": "F2P / principiantes",
-        "agentes": "Shinku · Esper Zero · Mint · Skia"
+        "nombre": "Con Jiuyuan (Beebom)",
+        "agentes": "Shinku · Hathor · Esper Zero · Jiuyuan"
+      },
+      {
+        "nombre": "Con Elyms (v1.5)",
+        "agentes": "Shinku · Akane Rin · Elyms · Iroi (Hathor puede sustituir a Akane Rin)"
+      },
+      {
+        "nombre": "Techo de fin de juego (A6)",
+        "agentes": "Shinku · Hotori · Sakiri · Haniel"
       }
     ],
-    "consejo": "Main DPS Cosmos (Condensate, salida 8-jul-2026, banner 'Before the Dawn'). Doble postura y Definitiva 'Boiling Crimson Blood' que activa el estado Rising Crimson (~13 s) de ráfaga: abre con básicos/Habilidad para cargar, lanza la Definitiva y aprovecha la ventana de 20 s ignorando DEF de disco + Resplandor perdido ×4. Prioridad de subida (guías día 1): Pasiva &gt; Definitiva &gt; Básico &gt; Habilidad. Build recién salida: números y equipos aún en consenso."
+    "consejo": "Main DPS Cosmos (Condensate, salida 8-jul-2026, banner «Before the Dawn»). Junta Defiant Spirit con básicos y Habilidad, lanza la Definitiva «Crimson Fury» para entrar en Surging Crimson (~13 s) y aprovecha los 20 s de DEF ignorada del disco y de Resplandor perdido ×4. Juega el ciclo de Carga: hace falta una reacción Blossom (Anima + Cosmos), una Remora (Lakshana + Cosmos) y un ciclo instantáneo; su pasiva fuera de campo rellena el ciclo de los aliados con cada reacción de Carga. Hathor es el mejor habilitador de Lakshana (alarga Remora de 5 a 12 s y da +10% Prob. CRÍ sobre objetivos con Remora: entra, lanza Definitiva y Habilidad y sal); Skia y Chaos bajan el techo. Esper Zero da el ciclo instantáneo y dispara Blossom con Nanally. Según Beebom, Jiuyuan y Esper Zero van en todos sus equipos y el cuarto hueco puede ser Hathor (el favorito), Sakiri, Hotori o Haniel. Prioridad de subida (Kaiden): Definitiva &gt; Habilidad &gt; Básico; despertares A2 &gt; A1 &gt; A6 (A4 primero en modos que empiezan con el ciclo vacío). Sin su build el daño cae más que el de otros DPS. Datos de Beebom, Kaiden, mobi.gg y la wiki."
   },
   {
     "id": "zankou",
@@ -1238,30 +1246,30 @@ const CHARACTERS = [
     "elemento": "Anima",
     "rol": "Daño",
     "version": "1.3",
-    "estado": "parcial",
+    "estado": "ok",
     "statPriority": [
+      "Daño de Anima %",
       "Prob. CRÍ",
       "Daño CRÍ",
-      "Daño de Anima %",
-      "ATQ%",
-      "Bono de Daño Universal"
+      "Bono de Daño Universal",
+      "ATQ%"
     ],
     "discos": [
       {
         "es": "Voice of the Voyager",
         "en": "Voice of the Voyager",
-        "nota": "Insignia · el mejor (Plasma, S): 570 ATQ base y 24% Prob. CRÍ; +24% ATQ, +66% Daño CRÍ de la Habilidad de apoyo y +22% Daño CRÍ de la Definitiva por cada apoyo activado (3 cargas): escrita para sus Golpes sincronizados. La wiki ES lo lista como «Voz del viajero»/«La voz del viajero» sin página propia: nombre ES por confirmar",
+        "nota": "Insignia · el mejor (Plasma, S): 570 ATQ base y 24% Prob. CRÍ; +24% ATQ, +66% Daño CRÍ de la Habilidad de apoyo y +22% Daño CRÍ de la Definitiva por cada apoyo activado (3 cargas): escrita para sus Golpes sincronizados",
         "best": true
-      },
-      {
-        "es": "Llamas furiosas",
-        "en": "Raging Flames",
-        "nota": "Mejor opción GRATIS (jefe Jinete sin cabeza): 666 ATQ base y 24% Daño CRÍ, más +10% daño de Redirección/Definitiva tras la Definitiva (~90%). Alternativa S de gacha: Listo, listo (570 ATQ, 24% Prob. CRÍ, ~92%)"
       },
       {
         "es": "Pelusa de la fortaleza",
         "en": "Fluff of Fortitude",
-        "nota": "Pase de Batalla (serie Pelusa, tipo Plasma): 512 ATQ base y +27,5% ATQ; +22% daño (28% bajo 50% de PS). Buena si la juegas más en campo (~90–95%)"
+        "nota": "Segunda de genshin-builds, del Pase de Batalla (serie Pelusa, Plasma): 512 ATQ base y +27,5% ATQ; +22% daño (28% bajo 50% de PS). Buena si la juegas más en campo (~90–95%)"
+      },
+      {
+        "es": "Llamas furiosas",
+        "en": "Raging Flames",
+        "nota": "Tercera de genshin-builds y mejor opción GRATIS (jefe Jinete sin cabeza): 666 ATQ base y 24% Daño CRÍ, más +10% daño de Redirección/Definitiva tras la Definitiva (~90%). Alternativa S de gacha: Listo, listo (570 ATQ, 24% Prob. CRÍ, ~92%)"
       },
       {
         "es": "¡Oraora!",
@@ -1287,19 +1295,19 @@ const CHARACTERS = [
         "nota": "Alternativa de apoyo si nadie más lo lleva: +12% Eficiencia de carga y +15% ATQ de equipo tras la Definitiva; solo pide módulos Tipo III, así que llega a 6× Tipo III (+48% Prob. CRÍ de consola). Resplandor perdido ×4 rinde ~96%"
       }
     ],
-    "consola": "Rasgo de consola: +8% Prob. CRÍ por cada módulo Tipo III (4× Tipo III = +32% con Las luciérnagas y el bosque, rejilla Tipo 3, piezas II/III/III/IV; 6× Tipo III = +48% con Erizo veloz). Main del cartucho: Prob. CRÍ hasta rozar el 100% (con la Insignia + consola casi no hace falta) &gt; Daño CRÍ &gt; Daño de Anima % &gt; ATQ%. Subs: Prob. CRÍ &gt; Daño CRÍ &gt; Bono de Daño Universal = ATQ% &gt; Intensidad de ciclo. Meta endgame: ATQ 2000+, Prob. CRÍ 90%+, Daño CRÍ 90%+ (antes del set).",
+    "consola": "Rasgo de consola: +8% Prob. CRÍ por cada módulo Tipo III (4× Tipo III = +32% con Las luciérnagas y el bosque, rejilla Tipo 3, piezas II/III/III/IV; 6× Tipo III = +48% con Erizo veloz). Main del cartucho: Daño de Anima % (genshin-builds); otras guías ponen Prob. CRÍ hasta rozar el 100%, algo que con la Insignia + consola casi no hace falta. Subs: Prob. CRÍ &gt; Daño CRÍ &gt; Bono de Daño Universal = ATQ% &gt; Intensidad de ciclo. Meta endgame: ATQ 2000+, Prob. CRÍ 90%+, Daño CRÍ 90%+ (antes del set).",
     "equipos": [
       {
         "nombre": "Hexed Premium (Anima + Encantamiento)",
-        "agentes": "Linko · Zankou · Sakiri · Adler (Icy Veins usa a Iroi, aún fuera de la guía, en lugar de Adler)",
+        "agentes": "Linko · Zankou · Sakiri · Iroi (Adler sirve de alternativa)",
         "best": true
       },
       {
-        "nombre": "Hexed con Nanally",
-        "agentes": "Linko · Nanally · Sakiri · Adler"
+        "nombre": "Seguimiento (Follow-up)",
+        "agentes": "Linko · Nanally · Esper Zero · Adler (Sakiri puede sustituir a Adler)"
       }
     ],
-    "consejo": "Sub-DPS de ráfaga de Anima (arma Plasma) del Buró de Control de Anomalías (ETD-6), salida 9-sep-2026 en la v1.3 Fase 2 (banner «Surfing All Channels!»); combate junto a su Anomalía Xiaozhen. Poco tiempo en campo: entra, usa la Habilidad Full-Frequency Pulse (pausa el combate y abre una rueda para elegir al aliado que hará un Golpe sincronizado, que cuenta como ataque de seguimiento y escala con su Habilidad de apoyo) y sal. Cada Golpe sincronizado reduce 8% la resistencia del enemigo al elemento del aliado elegido durante 12 s (se acumulan elementos distintos): elige siempre al DPS principal. La Definitiva Oversync despliega un campo que convierte las Habilidades de apoyo de hasta 3 aliados en Golpes sincronizados y explota al terminar con daño que crece con el número de debuffs (hasta 5) sobre el objetivo. Su pasiva potencia Hexed (Anima + Encantamiento): 30% de daño base y +10% de daño de seguimiento recibido. Cada 8 s fuera de campo Xiaozhen marca al enemigo y responde a la Redirección de cualquier aliado. Prioridad de subida: Apoyo &gt; Definitiva &gt; Básico &gt; Habilidad (Prydwen antepone las pasivas: Apoyo &gt; Pasiva 2 &gt; Pasiva 1 &gt; Definitiva). Recién salida: números y equipos aún en consenso."
+    "consejo": "Sub-DPS de ráfaga de Anima (arma Plasma) del Buró de Control de Anomalías (ETD-6), salida 9-sep-2026 en la v1.3 Fase 2 (banner «Surfing All Channels!»); combate junto a su Anomalía Xiaozhen. Poco tiempo en campo: acumula Modulación con básicos, entra, usa la Habilidad Full-Frequency Pulse (pausa el combate y abre una rueda para elegir al aliado que hará un Golpe sincronizado, que cuenta como ataque de seguimiento y escala con su Habilidad de apoyo) y sal. Cada Golpe sincronizado reduce 8% la resistencia del enemigo al elemento del aliado elegido durante 12 s (se acumulan elementos distintos): elige siempre al DPS principal. La Definitiva Oversync despliega un campo que convierte las Habilidades de apoyo de hasta 3 aliados en Golpes sincronizados y explota al terminar con daño que crece con el número de debuffs (hasta 5) sobre el objetivo; lánzala con los buffs del equipo ya activos. Su pasiva potencia Hexed (Anima + Encantamiento): 30% de daño base y +10% de daño de seguimiento recibido. Cada 8 s fuera de campo Xiaozhen marca al enemigo y responde a la Redirección de cualquier aliado. Prioridad de subida (genshin-builds): Apoyo = Definitiva &gt; Básico &gt; Habilidad (Prydwen antepone las pasivas: Apoyo &gt; Pasiva 2 &gt; Pasiva 1 &gt; Definitiva). Despertares: «The World Answers» (+25% Prob. CRÍ a sus Golpes sincronizados y los de sus aliados dan Carga) &gt; «Starlit Whispers» &gt; «Friendly Haunting»."
   },
   {
     "id": "blackbird",
@@ -1308,47 +1316,67 @@ const CHARACTERS = [
     "elemento": "Psyche",
     "rol": "Daño",
     "version": "1.4",
-    "estado": "parcial",
+    "estado": "ok",
     "statPriority": [
-      "Por confirmar (PRELIMINAR: kit no publicado)"
+      "Daño de Psyche %",
+      "Prob. CRÍ",
+      "Daño CRÍ",
+      "Bono de Daño Universal",
+      "ATQ%"
     ],
     "discos": [
       {
-        "es": "Gato contemplativo",
-        "en": "Contemplative Cat",
-        "nota": "PRELIMINAR: disco S de tipo Gas compatible (verificado en la wiki); recomendación por confirmar"
+        "es": "Crime and Punishment",
+        "en": "Crime and Punishment",
+        "nota": "Insignia · el mejor (Gas, S): +72 de Intensidad de ciclo y +20% Daño de Psyche; tras la Definitiva, +16% Daño CRÍ al equipo y +32% más a ella durante 15 s (se reinicia al repetirla)",
+        "best": true
       },
       {
         "es": "Gran aventura del buen chico",
         "en": "Good Boy's Grand Adventure",
-        "nota": "PRELIMINAR: disco S de tipo Gas compatible; recomendación por confirmar"
+        "nota": "Segunda (Gas, S): +18% Eficiencia de carga; tras la Definitiva, +10% ATQ al equipo 20 s (+6% más si la Definitiva controla enemigos). Los efectos con el mismo nombre no se acumulan"
       },
       {
-        "es": "Pelusa fina",
-        "en": "Fluff of Finesse",
-        "nota": "PRELIMINAR: disco Gas del Pase de Batalla; recomendación por confirmar"
+        "es": "Ensueño de Cosmos, fantasía salvaje",
+        "en": "Cosmos Daze, Wild Reverie",
+        "nota": "Tercera (Gas, rango A): +18% de daño infligido durante 10 s tras la Habilidad de apoyo (una vez cada 20 s como máximo)"
       }
     ],
     "cartuchos": [
       {
         "es": "Sangre demoniacal: Maldición ×4",
         "en": "Demon Blood: Curse",
-        "nota": "PRELIMINAR: único set de Psyche de la guía (+daño base, más contra Nova/Mancha); por confirmar hasta ver el kit"
+        "nota": "4 piezas (Leyenda): +18% de daño; sube a +36% contra enemigos con Nova o Mancha",
+        "best": true
       },
       {
         "es": "Sangre demoniacal: Maldición ×2",
         "en": "Demon Blood: Curse",
-        "nota": "PRELIMINAR: 2 piezas Daño/Daño de Psyche; por confirmar"
+        "nota": "2 piezas (Épico): +10% Daño de Psyche"
+      },
+      {
+        "es": "Erizo veloz ×4",
+        "en": "Speedy Hedgehog",
+        "nota": "Segunda opción (genshin-builds): +12% Eficiencia de carga y +15% ATQ de equipo tras la Definitiva; úsalo si nadie más del equipo lo lleva"
       }
     ],
-    "consola": "Por confirmar: el rasgo de consola no se ha publicado (wiki y Prydwen sin kit a 17-sep-2026).",
+    "consola": "Rasgo de consola: +8% Prob. CRÍ por cada módulo Tipo III (+32% en total con Sangre demoniacal: Maldición, piezas II/III/IV/III). Main del cartucho: Daño de Psyche %. Subs: Daño de Psyche % &gt; Prob. CRÍ &gt; Daño CRÍ &gt; Bono de Daño Universal &gt; ATQ% &gt; Intensidad de ciclo (esta última si la juegas de apoyo de reacciones).",
     "equipos": [
       {
-        "nombre": "Por confirmar",
-        "agentes": "Blackbird · Espers de Psyche/Chaos por confirmar (Aurelia · Haniel · Fadia como referencia de Psyche)"
+        "nombre": "Mancha (Stain)",
+        "agentes": "Blackbird · Chaos · Hathor · Esper Zero",
+        "best": true
+      },
+      {
+        "nombre": "Nova (con Lacrimosa)",
+        "agentes": "Lacrimosa · Blackbird · Daffodill · Sakiri (Linko puede sustituir a Sakiri)"
+      },
+      {
+        "nombre": "Como apoyo de Akane Rin",
+        "agentes": "Akane Rin · Blackbird · Esper Zero · Iroi"
       }
     ],
-    "consejo": "PRELIMINAR. Esper S de Psyche con arma Gas, «La Bruja» de la Corte de Yggash, hoy NPC en la Casa de la Bruja de Bridge Crossings. Llega el 30-sep-2026 en la v1.4 Fase 1 (banner «Foretold Finale», junto al rerun de Lacrimosa). Kit, despertares y rol exactos no publicados: no subir ni tirar hasta ver el kit oficial."
+    "consejo": "Esper S de Psyche con arma Gas, «La Bruja» de la Corte de Yggash, salida 30-sep-2026 en la v1.4 Fase 1 (banner «Foretold Finale»). Muy flexible: DPS en campo o sub-DPS/apoyo fuera de campo. Con Netherplume Rite aplica Forsaken Feather, rellena el ciclo al instante y hace que los aliados lancen ataques coordinados «Forsaken Bird» cuando ella sale; con la Definitiva Requies Animarum entra en Witch of Deliverance (gran parte de su daño personal), da ATQ al equipo y, al repetirla, lanza Flammae in Unum. Acumula Malice con básicos antes de transformarte y monta primero las reacciones y buffs del equipo. En equipos de Mancha lidera con Chaos y Hathor aplicando Lakshana; en Nova entra a hacer daño fuera de campo mientras Lacrimosa lleva la reacción y vuelve cuando tiene la Definitiva. Prioridad de subida (genshin-builds): Definitiva = Netherplume Rite &gt; Básico &gt; Judgment Upon Me. Despertares: «Renegade» &gt; «Mortal Coil» (+25% Daño de Psyche tras la Definitiva) &gt; «Blind Spot» &gt; «Revenant»."
   },
   {
     "id": "akane-rin",
@@ -1357,47 +1385,67 @@ const CHARACTERS = [
     "elemento": "Lakshana",
     "rol": "Daño",
     "version": "1.4",
-    "estado": "parcial",
+    "estado": "ok",
     "statPriority": [
-      "Por confirmar (PRELIMINAR: kit no publicado)"
+      "Prob. CRÍ",
+      "Daño CRÍ",
+      "Daño de Lakshana %",
+      "Bono de Daño Universal",
+      "ATQ%"
     ],
     "discos": [
       {
+        "es": "Far Side of the Moon",
+        "en": "Far Side of the Moon",
+        "nota": "Insignia · el mejor (Liquid, S): +15% Prob. CRÍ y +28% daño de Redirección; tras lanzar Redirección, +28% daño de Básico y +20% Daño de Lakshana durante 15 s",
+        "best": true
+      },
+      {
         "es": "Pelusa ágil",
         "en": "Fluff of Fleetness",
-        "nota": "PRELIMINAR: disco S de tipo Liquid del Pase de Batalla, compatible (verificado en la wiki); recomendación por confirmar"
+        "nota": "Segunda, del Pase de Batalla (Liquid, S): +5% ATQ por segundo en campo, hasta 5 cargas; se reinicia al salir de campo, lo que encaja con una DPS que se queda en pantalla"
       },
       {
-        "es": "Fantasía juvenil",
-        "en": "Youthful Fantasy",
-        "nota": "PRELIMINAR: disco S Liquid gratis (New Herland); recomendación por confirmar"
-      },
-      {
-        "es": "Cielos despejados",
-        "en": "Clear Skies",
-        "nota": "PRELIMINAR: disco A de tipo Liquid; recomendación por confirmar"
+        "es": "La última rosa",
+        "en": "The Last Rose",
+        "nota": "Tercera (Liquid, S): +14 ATQ; cada DoT da una carga de Espina del Caos (+6% Daño CRÍ por carga, hasta 10) y la Redirección da 10 de golpe; alarga 3 s el estado Roto"
       }
     ],
     "cartuchos": [
       {
         "es": "Combatiente de calle ×4",
-        "en": "Street Fighter",
-        "nota": "PRELIMINAR: set de Lakshana de la guía (Prob. CRÍ con Remora/Mancha); por confirmar hasta ver el kit"
+        "en": "Street Boxer",
+        "nota": "4 piezas (Leyenda): +14% Prob. CRÍ, sube a 28% durante 20 s al activar Remora o Mancha",
+        "best": true
       },
       {
         "es": "Combatiente de calle ×2",
-        "en": "Street Fighter",
-        "nota": "PRELIMINAR: 2 piezas Daño de Lakshana/Prob. CRÍ; por confirmar"
+        "en": "Street Boxer",
+        "nota": "2 piezas (Épico): +10% Daño de Lakshana"
+      },
+      {
+        "es": "Credo de sombra ×2",
+        "en": "Shadow Creed",
+        "nota": "Alternativa (genshin-builds): hasta +35% ATQ tras usar la Habilidad"
       }
     ],
-    "consola": "Por confirmar: el rasgo de consola no se ha publicado (wiki y Prydwen sin kit a 17-sep-2026).",
+    "consola": "Rasgo de consola: +10% ATQ por cada módulo Tipo III (+40% en total con Combatiente de calle, piezas II/III/III/IV). Main del cartucho: Daño de Lakshana %. Subs: Prob. CRÍ &gt; Daño CRÍ &gt; Bono de Daño Universal &gt; ATQ% &gt; ATQ plano.",
     "equipos": [
       {
-        "nombre": "Por confirmar",
-        "agentes": "Akane Rin · Espers de Lakshana por confirmar (Hathor · Skia · Esper Zero como referencia)"
+        "nombre": "Mancha (Stain)",
+        "agentes": "Akane Rin · Blackbird · Esper Zero · Iroi (Sakiri puede sustituir a Iroi)",
+        "best": true
+      },
+      {
+        "nombre": "Remora",
+        "agentes": "Akane Rin · Esper Zero · Fadia · Haniel (Sakiri puede sustituir a Haniel)"
+      },
+      {
+        "nombre": "Con Elyms (v1.5)",
+        "agentes": "Akane Rin · Blackbird · Elyms · Iroi (Haniel puede sustituir a Blackbird)"
       }
     ],
-    "consejo": "PRELIMINAR. Esper S de Lakshana con arma Liquid; camarera de StarSign y exmiembro de LINES, banda y grupo de cazadoras de Anomalías junto a Aurelia y Suzuha. Según la wiki llega el 21-oct-2026 en la v1.4 Fase 2 (banner «Dazzling Star»), no el 30-sep. Kit y rol exactos no publicados: no subir ni tirar hasta ver el kit oficial."
+    "consejo": "Esper S de Lakshana con arma Liquid; camarera de StarSign y exmiembro de LINES, banda y grupo de cazadoras de Anomalías junto a Aurelia y Suzuha. Según la wiki llegó el 21-oct-2026 en la v1.4 Fase 2 (banner «Dazzling Star»). DPS principal en campo: con básicos acumula String Energy y, al llegar a 30 con Overtone (un objetivo) o Reverb Field (área) activo, dispara Synced Resonance. Abre con Remora o Mancha ya puestas por el equipo, usa Redirección (Rhythm Wave) para elegir Overtone o Reverb Field al entrar, lanza pronto la Definitiva Sonic Boom y entra en el bucle de básicos. Prioridad de subida (genshin-builds): Redirección = Básico &gt; Definitiva &gt; Habilidad de apoyo. Despertares: «Capo On» &gt; «Rehearsal Click» &gt; «Shade Capsules» (sube antes si juegas contenido de grupos)."
   },
   {
     "id": "iroi",
@@ -1473,7 +1521,7 @@ const CHARACTERS = [
       }
     ],
     "consejo": "Sanadora y buffer de Anima (arma Liquid) del Buró de Control de Anomalías (CSU-2), salida 29-jul-2026 en la v1.2 Fase 2 (banner «The Lifeline» = ES «Hilo de vida»). Poco tiempo en campo: entra, lanza la Habilidad (Extensión de identidad propia: cura al equipo, +ATQ según su ATQ base y agrupa enemigos) y la Definitiva Espejismo de 3800 millones de años (cura continua; con la Imaginación llena abre la Puerta de marfil, que además pulsa daño de Anima y permite revivir temporalmente a 1 aliado caído en Regresión) y sal. Su pasiva Nervios simpáticos da 5% de ignorar DEF al equipo con cada cura, y Imagen espejo duplica el Vita Bud del Blossom (≈1,5× el daño de un Blossom base durante 13 s): monta Blossom primero y luego el DPS principal. Su Definitiva NO cuenta como DoT para la pasiva de Sakiri. Con la Habilidad mantenida convierte a 3 aliados en ovejas para jugarla como Main DPS (meme a A0; viable con A4/A6). Prioridad de subida: Habilidad &gt; Definitiva &gt; Básico &gt; Apoyo (Prydwen antepone Pasiva 1 y 2). Despertares: A5 Transparente (buff de ATQ de equipo) &gt; A1 (Imaginación fuera de campo) &gt; resto."
-  },
+  },
   {
     "id": "elyms",
     "nombre": "Elyms",
@@ -1481,35 +1529,63 @@ const CHARACTERS = [
     "elemento": "Cosmos",
     "rol": "Apoyo",
     "version": "1.5",
-    "estado": "parcial",
+    "estado": "ok",
     "statPriority": [
-      "Por confirmar (kit publicado, sin guía de build verificada)"
+      "Prob. CRÍ",
+      "Daño CRÍ",
+      "Bono de Daño Universal",
+      "ATQ%",
+      "Daño de Cosmos %"
     ],
     "discos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin guía de discos verificada al 11-dic-2026",
+        "es": "Echoes on Hold",
+        "en": "Echoes on Hold",
+        "nota": "Insignia · el mejor (Solid, S): +15% ATQ; tras la Definitiva, 3 ataques de seguimiento dan al equipo +12% DEF ignorada (+10% extra a ella) 20 s, y su Redirección da al equipo +8% de penetración de RES Cosmos 20 s. Efectos únicos por equipo",
         "best": true
+      },
+      {
+        "es": "Blow up the Crowd",
+        "en": "Blow up the Crowd",
+        "nota": "Segunda (Solid, S): +10% ATQ al personaje activo mientras ella está fuera de campo y +2% por daño (hasta 4 cargas); +12% Daño de Psyche en campo"
+      },
+      {
+        "es": "La lluvia que sacudió al mundo",
+        "en": "The Rain That Shook the World",
+        "nota": "Tercera (Solid, S): +30% Daño Cosmos de Redirección y Definitiva y +36 de Intensidad de ciclo 15 s tras la Redirección"
       }
     ],
     "cartuchos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin guía de cartuchos verificada al 11-dic-2026",
+        "es": "Resplandor perdido ×4",
+        "en": "Lost Radiance",
+        "nota": "4 piezas (Leyenda): ignora 25% de DEF enemiga durante 20 s tras la Definitiva; encaja con su ventana de ráfaga",
         "best": true
+      },
+      {
+        "es": "Resplandor perdido ×2",
+        "en": "Lost Radiance",
+        "nota": "2 piezas (Épico): +10% Daño Cosmos"
+      },
+      {
+        "es": "Erizo veloz ×4",
+        "en": "Speedy Hedgehog",
+        "nota": "Segunda opción (genshin-builds): +12% Eficiencia de carga y +15% ATQ de equipo tras la Definitiva si nadie más lo lleva"
       }
     ],
-    "consola": "Por confirmar: rasgo de consola sin verificar.",
+    "consola": "Rasgo de consola: +8% Prob. CRÍ por cada módulo Tipo III (+32% en total con 4× Tipo III, piezas II/III/IV/III). Main del cartucho: Daño CRÍ para equipos de Carga con Echoes on Hold (que ya aporta crítico); Daño de Cosmos % si sale con mejores subs. Subs: Prob. CRÍ = Daño CRÍ &gt; Bono de Daño Universal = ATQ% &gt; ATQ plano; prefiere crítico y daño directo antes que Intensidad de ciclo.",
     "equipos": [
       {
-        "nombre": "Por confirmar",
-        "agentes": "Elyms · Espers por confirmar",
+        "nombre": "Carga (Charge)",
+        "agentes": "Shinku · Akane Rin · Elyms · Iroi (Hathor puede sustituir a Akane Rin)",
         "best": true
+      },
+      {
+        "nombre": "Remora",
+        "agentes": "Akane Rin · Blackbird · Elyms · Iroi (Haniel puede sustituir a Blackbird)"
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR (v1.5, 11-nov-2026, banner «Android Dreams»). Esper S de Cosmos (arma Sólido), teniente de la ETD-6 del Buró de Control de Anomalías. Según la wiki su kit depende del nivel de <b>Conexión</b> (Débil, Media y Fuerte): sube de nivel al lanzar «Existencia Intermitente» y «Adiós a ti»; su Definitiva «¿Tienes Déjà vu?» cambia entre objetivo único y área, y da a todo el equipo un bono de ATQ (según su ATQ base) que aumenta el daño de ataques de seguimiento. Equipos, discos y cartuchos por confirmar."
+    "consejo": "Esper S de Cosmos (arma Sólido), teniente de la ETD-6 del Buró de Control de Anomalías (v1.5, 11-nov-2026, banner «Android Dreams»). Apoyo/sub-DPS de ciclo instantáneo, buffs de equipo y daño de seguimiento fuera de campo. Su kit depende del nivel de <b>Conexión</b> (Débil, Media y Fuerte): sube de nivel al lanzar «Existencia Intermitente» y «Adiós a ti», y su Definitiva «¿Tienes Déjà vu?» escala con la Conexión que tenga al lanzarla: llévala a Fuerte antes. Da a todo el equipo un bono de ATQ y de daño de ataques de seguimiento que sigue activo cuando sale de campo (On-the-Line mantiene los seguimientos). Su Redirección rellena al instante el medidor de ciclo. Prepara antes Lakshana (Akane Rin/Hathor) y Anima (Iroi), entra, lanza la Definitiva y cambia al DPS. Prioridad de subida (genshin-builds): Definitiva = Redirección &gt; Básico &gt; Habilidad de apoyo. Despertares: «Wish Redirected» (+20% Daño CRÍ permanente al equipo) &gt; «Island Out of Reach» &gt; «Moved Permanently»."
   },
   {
     "id": "exe",
@@ -1518,34 +1594,75 @@ const CHARACTERS = [
     "elemento": "Chaos",
     "rol": "Daño",
     "version": "1.5",
-    "estado": "parcial",
+    "estado": "ok",
     "statPriority": [
-      "Por confirmar (kit publicado, sin guía de build verificada)"
+      "Prob. CRÍ",
+      "Daño CRÍ",
+      "Daño de Chaos %",
+      "Bono de Daño Universal",
+      "ATQ%"
     ],
     "discos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin guía de discos verificada al 11-dic-2026",
+        "es": "Dotted Horizon",
+        "en": "Dotted Horizon",
+        "nota": "Insignia · el mejor (Plasma, S): sube mucho el Daño CRÍ y el ATQ% de él y aumenta el daño de sus invocaciones; gana valor según salgan más invocadores (Beebom)",
         "best": true
+      },
+      {
+        "es": "Listo, listo",
+        "en": "Ready-Ready",
+        "nota": "Mejor alternativa (Plasma, S): la Insignia de Nanally"
+      },
+      {
+        "es": "Pelusa de la fortaleza",
+        "en": "Fluff of Fortitude",
+        "nota": "Pase de Batalla (serie Pelusa, Plasma): 512 ATQ base y +27,5% ATQ; +22% daño (28% bajo 50% de PS)"
+      },
+      {
+        "es": "Llamas furiosas",
+        "en": "Raging Flames",
+        "nota": "Opción GRATIS (jefe Jinete sin cabeza): 666 ATQ base y 24% Daño CRÍ"
+      },
+      {
+        "es": "¡Oraora!",
+        "en": "Oraora!",
+        "nota": "Rango A y GRATIS (jefe Party Boxer): 37,5% ATQ y daño de Básico apilable"
       }
     ],
     "cartuchos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin guía de cartuchos verificada al 11-dic-2026",
+        "es": "Diabolos ×4",
+        "en": "Diabolos",
+        "nota": "4 piezas (Leyenda): +10% Daño Chaos e ignora RES Chaos (12% + 24% tras Nova/Scorch). Es su única opción real (Beebom)",
         "best": true
+      },
+      {
+        "es": "Diabolos ×2",
+        "en": "Diabolos",
+        "nota": "2 piezas (Épico): +Daño de Chaos %"
       }
     ],
-    "consola": "Por confirmar: rasgo de consola sin verificar.",
+    "consola": "Rasgo de consola (Tipo III): Prob. CRÍ, salvo que ya estés en el tope. Main del cartucho: Prob. CRÍ o Daño CRÍ, según lo que le falte; cuidado con pasarte del 100% de crítico. Subs: Prob. CRÍ = Daño CRÍ &gt; Bono de Daño Universal &gt; ATQ%, por encima de Intensidad de ciclo.",
     "equipos": [
       {
-        "nombre": "Por confirmar",
-        "agentes": "Exe · Espers por confirmar",
+        "nombre": "Premium",
+        "agentes": "Exe · Linko · Blackbird · Sakiri",
         "best": true
+      },
+      {
+        "nombre": "Con Iroi",
+        "agentes": "Exe · Blackbird · Sakiri · Iroi"
+      },
+      {
+        "nombre": "Con Haniel y Fadia",
+        "agentes": "Exe · Blackbird · Haniel · Fadia"
+      },
+      {
+        "nombre": "Scorch",
+        "agentes": "Exe · Zankou · Daffodill · Iroi"
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR (v1.5, 2-dic-2026, banner «Offline Equations»). Esper S de Chaos (arma Plasma), capitán de la ETD-6 del Buró de Control de Anomalías. Según la wiki es DPS principal e invocador: acumula <b>Fotogramas</b> para generar <b>Ecos Digitales</b> (hasta 10 durante «Compilación de Shaders») y su Definitiva «Colisión de Mallas» activa esa Compilación durante 15 s, donde su Penetración de Red ejecuta a enemigos no jefe con menos del 15% de PV. Discos, cartuchos y equipos por confirmar."
+    "consejo": "Esper S de Chaos (arma Plasma), capitán de la ETD-6 del Buró de Control de Anomalías (v1.5, 2-dic-2026, banner «Offline Equations»). Primer invocador del juego y DPS principal, de los más fáciles de jugar: acumula <b>Fotogramas</b> para generar <b>Ecos Digitales</b> (hasta 10 durante «Compilación de Shaders») y su Definitiva «Colisión de Mallas» activa esa Compilación durante 15 s, donde su Penetración de Red ejecuta a enemigos no jefe con menos del 15% de PV. Su pasiva sube su Rating a SS cuando activa Nova, y cada invocación aliada que hace daño le suma bono de daño. Buffea su daño, repite sus habilidades y busca el máximo de Prob. CRÍ y Daño CRÍ sin pasarte del tope. Build de una sola fuente (Beebom, 4-dic-2026) más el kit de genshin-builds: aún no hay guía de prioridad de habilidades."
   }
 ];

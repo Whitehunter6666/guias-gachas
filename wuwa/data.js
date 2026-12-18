@@ -1,6 +1,6 @@
 // ============================================================
 //  WuWa Guía rápida — datos de personajes (Wuthering Waves)
-//  60 Resonadores. Actualizado 11-dic-2026: v3.7 Suoming y v3.8 Lily (fichas parciales). Hsin (v3.7) sigue parcial.
+//  60 Resonadores. Actualizado 11-dic-2026: Errante (Electro), Yangyang: Xuanling, Hsin, Suoming y Lily con build completa (genshin-builds y wiki).
 // ============================================================
 const CHARACTERS = [
   {
@@ -4622,82 +4622,118 @@ const CHARACTERS = [
   },
   {
     "id": "errante-electro",
-    "estado": "parcial",
+    "estado": "completo",
     "costo4": {
       "principal": "Prob. Crítico",
       "alt": "Daño Crítico"
     },
     "costo3": {
       "principal": "Bonificación de Daño Electro",
-      "alt": "ATQ%"
+      "alt": "—"
     },
     "costo1": {
       "principal": "ATQ%",
-      "alt": "PV%"
+      "alt": "—"
     },
-    "ecoPrincipal": "Garza de la Impermanencia (Impermanence Heron)",
+    "ecoPrincipal": "Desgarralmas (Soulfrayer) con el set de Electro Flare; Garza de la Impermanencia (Impermanence Heron) con Nubes a la Luz de la Luna",
     "substats": [
       "Prob. Crítico",
       "Daño Crítico",
-      "ATQ%",
       "Regeneración de Energía",
-      "Daño de Habilidad de Resonancia"
+      "Daño de Habilidad de Resonancia",
+      "ATQ%",
+      "ATQ plano"
     ],
     "armas": [
       {
         "es": "Fulgor Ardiente",
         "en": "Blazing Brilliance",
-        "nota": "5★ de Changli; Daño Crítico y daño de Habilidad de Resonancia, encaja con su rol de habilidad (recomendación preliminar de guías pre-lanzamiento)",
+        "nota": "5★ de Changli · Daño Crítico de stat secundaria; +12% de ATQ y cada acumulación de «Searing Feather» da +4% de Daño de Habilidad de Resonancia (hasta 14; la Habilidad suma 5 de golpe). La mejor según genshin-builds",
         "best": true
       },
       {
         "es": "Esmeralda del Génesis",
         "en": "Emerald of Genesis",
-        "nota": "5★ estándar; Prob. Crítico + Regeneración de Energía, opción segura",
+        "nota": "5★ estándar · la mejor opción económica y se consigue gratis con selector: Prob. Crítico de stat secundaria, +12,8% de Regeneración de Energía y +6% de ATQ al lanzar la Habilidad (hasta 2 acumulaciones)",
         "best": false
       },
       {
-        "es": "Brillo Lumínico",
-        "en": "Lumingloss",
-        "nota": "5★ del Pase de Batalla; alternativa accesible de ATQ y crítico",
+        "es": "Primavera Roja",
+        "en": "Red Spring",
+        "nota": "5★ · Prob. Crítico de stat secundaria; sus bonos son de Ataque Básico, por eso genshin-builds la deja de tercera",
+        "best": false
+      },
+      {
+        "es": "Ancla de Somnolencia",
+        "en": "Somnoire Anchor",
+        "nota": "4★ · ATQ de stat secundaria; +2% de ATQ por acumulación de «Hiss» (hasta 10) y +6% de Prob. Crítico con 10",
+        "best": false
+      },
+      {
+        "es": "Comando de Convicción",
+        "en": "Commando of Conviction",
+        "nota": "4★ · +15% de ATQ durante 15 s al lanzar el Intro",
+        "best": false
+      },
+      {
+        "es": "Abrazo del Estimado",
+        "en": "Endless Collapse",
+        "nota": "4★ · al lanzar la Habilidad, +6 de Energía de Resonancia y +10% de ATQ 16 s (una vez cada 20 s)",
+        "best": false
+      },
+      {
+        "es": "Fábulas de sabiduría",
+        "en": "Fables of Wisdom",
+        "nota": "4★ · +4% de ATQ por cada daño a enemigos con estados negativos (hasta 4 acumulaciones); encaja con Electro Flare",
         "best": false
       }
     ],
     "ecos": [
       {
-        "es": "Trueno del Vacío",
-        "en": "Void Thunder",
-        "nota": "Set de 5 piezas Electro para el build de daño; no tiene set dedicado en la 3.5 (con eco Pesadilla: Mefis Tronante como alternativa de eco principal)",
+        "es": "Destello de reflexión eléctrica (5 pzs)",
+        "en": "Flash of Electric Reflection (5pc)",
+        "nota": "Mejor set de genshin-builds para el equipo de Electro Flare (con Desgarralmas): 2 pzs +10% de Daño Electro; 5 pzs, al infligir Electro Flare, +10% de Daño Electro 15 s y, mientras dura, su Outro da +25% de Daño Electro al siguiente Resonador 15 s",
         "best": true
       },
       {
-        "es": "Nubes a la Luz de la Luna",
-        "en": "Moonlit Clouds",
-        "nota": "Para el rol de soporte/amplificador: +22,5% de ATQ al siguiente personaje tras el Outro",
+        "es": "Nubes a la Luz de la Luna (5 pzs)",
+        "en": "Moonlit Clouds (5pc)",
+        "nota": "Mejor para un sub-DPS general de estados negativos (con Garza de la Impermanencia): tras el Outro, +22,5% de ATQ al siguiente Resonador 15 s",
+        "best": false
+      },
+      {
+        "es": "Trueno del Vacío (2 pzs)",
+        "en": "Void Thunder (2pc)",
+        "nota": "Doble de 2 pzs viable porque Errante inflige varios tipos de daño; +10% de Daño Electro. Funciona mejor con Polilla de Vacío (Voidwing Moth), que da ATQ al Resonador entrante tras el Outro",
+        "best": false
+      },
+      {
+        "es": "Carrete de Memorias Empalmadas (2 pzs)",
+        "en": "Reel of Spliced Memories (2pc)",
+        "nota": "Pareja del doble de 2 pzs con Trueno del Vacío: +10% de ATQ",
         "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Amplificador de estados negativos (preliminar)",
-        "agentes": [
-          "DPS principal (p. ej. Hiyuki o Aemeath)",
-          "Errante (Electro)",
-          "Chisa"
-        ],
+        "nombre": "Electro Flare (la mejor)",
+        "agentes": "Hsin, Errante (Electro), Suisui",
         "best": true
       },
       {
-        "nombre": "DPS de habilidad (preliminar)",
-        "agentes": [
-          "Errante (Electro)",
-          "Cantarella",
-          "Chisa"
-        ],
-        "best": false
+        "nombre": "Con Buling",
+        "agentes": "Hsin, Errante (Electro), Buling"
+      },
+      {
+        "nombre": "Estados negativos general",
+        "agentes": "Yangyang: Xuanling, Errante (Electro), Chisa"
+      },
+      {
+        "nombre": "F2P con Yangyang",
+        "agentes": "Yangyang: Xuanling, Errante (Electro), Verina"
       }
     ],
-    "consejo": "Sale el 10-jul-2026 con la v3.5 (despertar Electro del protagonista, se obtiene gratis por la historia en Mengzhou). Sub-DPS/amplificador: acumula Sobrecarga Eléctrica para mejorar su habilidad a Overshock — con toque da +10% de ATQ al equipo 20 s y aplica Aflicción Eléctrica (Electro Flare); manteniéndola entra en Resonancia Cúspide y encadena Thrum of All Sounds con sus otros elementos. Build preliminar: aún sin guías definitivas ni set dedicado.",
+    "consejo": "Despertar Electro del protagonista (v3.5), se obtiene gratis por la historia en Mengzhou. Sub-DPS y amplificador: acumula Sobrecarga Eléctrica para mejorar su habilidad a Overshock — con toque da +10% de ATQ al equipo 20 s y aplica Aflicción Eléctrica (Electro Flare); manteniéndola entra en Resonancia Cúspide y encadena Thrum of All Sounds con sus otros elementos. Su Outro da al siguiente Resonador «Electro Core» 20 s: al consumirlo mientras inflige estados negativos suma +25% de amplificación de todo el daño 14 s. La habilidad innata «Decipher» hace que la última fase de Overshock aplique 10 acumulaciones de Electro Flare y «Regression» da +20% de Daño de Habilidad de Resonancia 20 s si lanzas Overshock manteniendo el botón. Con Hsin tiene una interacción propia: las dos ganan Bonificación de Daño Electro 30 s. Sube primero Circuito de Forte y Liberación de Resonancia, luego Ataques Normales, Habilidad y al final el Intro, y apunta a unos 120% de Regeneración de Energía. Para un Errante de daño, el mejor eco es Pesadilla: Mefis Tempestad (Nightmare: Tempest Mephis). No sirve para DPS de estado negativo como Zani o Cartethyia (genshin-builds). Datos de genshin-builds (v3.7) y de la wiki.",
     "ficha": {
       "nombreCompleto": "Errante (Electro)",
       "faccion": "Protagonista",
@@ -4713,88 +4749,140 @@ const CHARACTERS = [
   },
   {
     "id": "yangyang-xuanling",
-    "estado": "parcial",
+    "estado": "completo",
     "costo4": {
       "principal": "Prob. Crítico",
       "alt": "Daño Crítico"
     },
     "costo3": {
       "principal": "Bonificación de Daño Estrago",
-      "alt": "ATQ%"
+      "alt": "—"
     },
     "costo1": {
       "principal": "ATQ%",
-      "alt": "ATQ%"
+      "alt": "—"
     },
-    "ecoPrincipal": "Pabellón de las Mil Marionetas (Thousand-Puppet Pavilion, jefe nuevo de la 3.5)",
+    "ecoPrincipal": "Pabellón de los Mil Títeres (Thousand-Puppet Pavilion)",
     "substats": [
       "Prob. Crítico",
       "Daño Crítico",
-      "ATQ%",
+      "Regeneración de Energía",
       "Daño de Ataque Pesado",
-      "Regeneración de Energía"
+      "ATQ%",
+      "ATQ plano"
     ],
     "armas": [
       {
         "es": "Juramento Azur",
         "en": "Azure Oath",
-        "nota": "5★ insignia (banner Pulsación Absoluta de la v3.5); amplifica el Daño de Ataque Pesado al infligir Perdición de Estrago (nombre en español pendiente de confirmación)",
+        "nota": "Arma insignia (5★ de espada, Prob. Crítico de stat secundaria): +12% de Bonificación de Daño de todos los atributos y, tras infligir Perdición de Estrago (Havoc Bane), +36% de amplificación de Daño de Ataque Pesado y su Ataque Pesado ignora 12% de DEF 8 s (a R1) · la mejor con mucha diferencia",
         "best": true
       },
       {
         "es": "Sentencia Esmeralda",
         "en": "Emerald Sentence",
-        "nota": "5★ alternativa de crítico para espada",
+        "nota": "5★ · Prob. Crítico de stat secundaria; +12% de ATQ y, al usar la Habilidad de Eco justo tras el Intro o un Ataque Básico, «Bamboo Cleaver»: +30% de Bonificación de Daño de Ataque Pesado (hasta 2 acumulaciones, 12 s)",
+        "best": false
+      },
+      {
+        "es": "Esmeralda del Génesis",
+        "en": "Emerald of Genesis",
+        "nota": "5★ estándar · alternativa gratuita con selector: Prob. Crítico de stat secundaria, +12,8% de Regeneración de Energía y +6% de ATQ al lanzar la Habilidad (2 acumulaciones)",
         "best": false
       },
       {
         "es": "Primavera Roja",
         "en": "Red Spring",
-        "nota": "5★ de Camellya; buena opción crítica para DPS Estrago",
+        "nota": "5★ · Prob. Crítico de stat secundaria; +12% de ATQ y bonos de Ataque Básico",
+        "best": false
+      },
+      {
+        "es": "Ancla de Somnolencia",
+        "en": "Somnoire Anchor",
+        "nota": "4★ · +2% de ATQ por acumulación de «Hiss» (hasta 10) y +6% de Prob. Crítico con 10",
         "best": false
       },
       {
         "es": "Brillo Lumínico",
         "en": "Lumingloss",
-        "nota": "5★ del Pase de Batalla; opción accesible",
+        "nota": "4★ · ATQ de stat secundaria; al usar la Habilidad, +20% de Bonificación de Daño de Ataque Básico y Pesado 10 s",
+        "best": false
+      },
+      {
+        "es": "Espada n.º 18",
+        "en": "Sword#18",
+        "nota": "F2P/3★ gratuito, ATQ% base",
+        "best": false
+      },
+      {
+        "es": "Comando de Convicción",
+        "en": "Commando of Conviction",
+        "nota": "4★ · +15% de ATQ durante 15 s al lanzar el Intro",
+        "best": false
+      },
+      {
+        "es": "Abrazo del Estimado",
+        "en": "Endless Collapse",
+        "nota": "4★ · al lanzar la Habilidad, +6 de Energía de Resonancia y +10% de ATQ 16 s (una vez cada 20 s)",
+        "best": false
+      },
+      {
+        "es": "Fábulas de sabiduría",
+        "en": "Fables of Wisdom",
+        "nota": "4★ · +4% de ATQ por cada daño a enemigos con estados negativos (hasta 4 acumulaciones); encaja con Perdición de Estrago",
         "best": false
       }
     ],
     "ecos": [
       {
-        "es": "Canción del Rastro Emplumado",
-        "en": "Song of Feathered Trace",
-        "nota": "Sonata NUEVA de la 3.5 (confirmada en la wiki): 2 piezas Regeneración de Energía; 5 piezas: al infligir Perdición de Estrago gana Prob. Crítico y Bonif. de Daño de Ataque Pesado; al infligir Glacio Chafe da ATQ al equipo",
+        "es": "Canción del Rastro Emplumado (5 pzs)",
+        "en": "Song of Feathered Trace (5pc)",
+        "nota": "Mejor set de genshin-builds: encaja con su mecánica de Perdición de Estrago. 2 pzs +10% de Regeneración de Energía; 5 pzs, al infligir Perdición de Estrago, «Xuanling’s Feather»: +20% de Prob. Crítico y +35% de Bonificación de Daño de Ataque Pesado 15 s; al infligir Glacio Chafe, «Chongming’s Feather»: +0,1% de ATQ al equipo por cada 1% de Regeneración de Energía (hasta 25%) 10 s",
         "best": true
       },
       {
-        "es": "Eclipse del Ocaso",
-        "en": "Sun-sinking Eclipse",
-        "nota": "Alternativa clásica de Bonificación de Daño Estrago mientras se farmea el set nuevo",
+        "es": "Hilo del destino cercenado (3 pzs)",
+        "en": "Thread of Severed Fate (3pc)",
+        "nota": "Alternativa 3-2 (con Eclipse del Ocaso ×2 y Reminiscencia: Trenodiano: Leviatán de eco principal): al infligir Perdición de Estrago, +20% de ATQ y +30% de Bonificación de Daño de Liberación de Resonancia 5 s",
+        "best": false
+      },
+      {
+        "es": "Eclipse del Ocaso (2 pzs)",
+        "en": "Sun-sinking Eclipse (2pc)",
+        "nota": "Completa el 3-2 con +10% de Daño Estrago (la wiki ya lo llama Havoc Eclipse)",
+        "best": false
+      },
+      {
+        "es": "Eclipse del Ocaso (5 pzs)",
+        "en": "Sun-sinking Eclipse (5pc)",
+        "nota": "Alternativa temprana mientras farmeas el set mejor, con Pesadilla: Sin Corona (Nightmare: Crownless): 5 pzs +7,5% de Daño Estrago tras un Ataque Básico o Pesado, hasta 4 acumulaciones de 15 s",
         "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Núcleo Perdición de Estrago (preliminar)",
-        "agentes": [
-          "Yangyang: Xuanling",
-          "Suisui",
-          "Chisa"
-        ],
+        "nombre": "Perdición de Estrago premium",
+        "agentes": "Yangyang: Xuanling, Chisa, Suisui",
         "best": true
       },
       {
-        "nombre": "F2P clásico (preliminar)",
-        "agentes": [
-          "Yangyang: Xuanling",
-          "Mortefi",
-          "Verina"
-        ],
-        "best": false
+        "nombre": "Doble DPS de Estrago",
+        "agentes": "Yangyang: Xuanling, Phrolova, Guardacostas"
+      },
+      {
+        "nombre": "Hipercarry de Ataque Pesado",
+        "agentes": "Yangyang: Xuanling, Rebecca, Chisa"
+      },
+      {
+        "nombre": "Tune Break",
+        "agentes": "Yangyang: Xuanling, Lynae, Mornye"
+      },
+      {
+        "nombre": "F2P",
+        "agentes": "Yangyang: Xuanling, Errante (Electro), Verina"
       }
     ],
-    "consejo": "Sale el 10-jul-2026 con la v3.5, fase 1, en el banner \"Voices on Azure Feathers\". Ascensión 5★ de Yangyang: DPS principal Estrago de Ataque Pesado que alterna dos posturas de espada (Azur y Pluma) sostenidas por el recurso Melodía y aplica Perdición de Estrago (Havoc Bane) al final de cada combo. Suisui (su hermana menor, fase 2 del 30-jul) es su compañera natural. Datos preliminares: kit y números finales pendientes del lanzamiento.",
+    "consejo": "DPS principal Estrago de Ataque Pesado (v3.5, 10-jul-2026, banner «Voices on Azure Feathers»): alterna dos posturas de espada (Azur y Pluma) sostenidas por el recurso Melodía y aplica Perdición de Estrago (Havoc Bane) al final de cada combo. Aunque gira en torno a esa mecánica, es una DPS estándar: su daño sale del Ataque Pesado y no del estado negativo en sí, así que se arma como Jiyan o Augusta: crítico, ATQ y Daño Estrago, con al menos 115% de Regeneración de Energía para las rotaciones. Empareja con aliados que apliquen Perdición de Estrago para activar su pasiva «Feathered Oath» y maximizar sus bonos de Daño Crítico; con Chisa el tope de acumulaciones sube en 3. Su Outro da «Tonal Switch» 20 s: +20% de amplificación de Daño Estrago al siguiente Resonador, así que también sirve de apoyo en equipos de Estrago. Sube primero Circuito de Forte y Liberación de Resonancia, luego Ataques Normales, Habilidad e Intro. Datos de genshin-builds y de la wiki.",
     "ficha": {
       "nombreCompleto": "Yangyang: Xuanling",
       "faccion": "Huanglong",
@@ -5015,69 +5103,116 @@ const CHARACTERS = [
     "elemento": "Electro",
     "arma": "Rectificador",
     "faccion": "Huanglong",
-    "estado": "parcial",
+    "estado": "completo",
     "costo4": {
-      "principal": "Prob. Crítico",
-      "alt": "Daño Crítico"
+      "principal": "Daño Crítico",
+      "alt": "Prob. Crítico (con su arma insignia va Daño Crítico en el coste 4; equilibra la proporción de crítico)"
     },
     "costo3": {
       "principal": "Bonificación de Daño Electro",
-      "alt": "ATQ%"
+      "alt": "ATQ% (uno de cada, porque ya recibe muchos bonos de daño del set y del equipo)"
     },
     "costo1": {
       "principal": "ATQ%",
-      "alt": "ATQ%"
+      "alt": "—"
     },
-    "ecoPrincipal": "Por confirmar (la 3.7 añade el eco Fantasma Skywatch Lancer)",
+    "ecoPrincipal": "Reminiscencia: Suhsin, la Inevitable (Reminiscence: Suhsin the Inevitable)",
     "substats": [
-      "Prob. Crítico",
       "Daño Crítico",
-      "ATQ%",
+      "Prob. Crítico",
       "Regeneración de Energía",
-      "Daño de Habilidad de Resonancia"
+      "Daño de Habilidad de Resonancia",
+      "ATQ%",
+      "ATQ plano"
     ],
     "armas": [
       {
-        "es": "Blooming Jadehaven (nombre ES por confirmar)",
+        "es": "Refugio de jade floreciente",
         "en": "Blooming Jadehaven",
-        "nota": "Arma insignia 5★ (banner Pulsación Absoluta de la v3.7; subestadística Prob. Crítico). A rango 1: +12% Bonif. de Daño de todos los atributos; tras infligir Electro Flare o activar Respuesta de Unísono, el Daño de Habilidad de Resonancia se amplifica un 36% e ignora el 10% de RES Electro; además, el daño de Electro Flare que reciben los enemigos cercanos se amplifica un 30% durante 30s.",
+        "nota": "Arma insignia 5★ (banner Pulsación Absoluta de la v3.7; Prob. Crítico de stat secundaria). A rango 1: +12% de Bonificación de Daño de todos los atributos; tras infligir Electro Flare o activar Respuesta de Unísono, el Daño de Habilidad de Resonancia se amplifica 36% e ignora 10% de la RES Electro; además, el daño de Electro Flare que reciben los enemigos cercanos se amplifica 30% durante 30 s",
         "best": true
+      },
+      {
+        "es": "Elegía del Leteo",
+        "en": "Lethean Elegy",
+        "nota": "5★ de Rectificador (insignia de Phrolova) · Prob. Crítico de stat secundaria; +12% de ATQ y, tras dar daño de Habilidad de Eco, +32% de Daño de Habilidad de Resonancia y +32% de amplificación de Daño de Eco, e ignora 8% de DEF 12 s (a R1) · segunda opción de genshin-builds",
+        "best": false
       },
       {
         "es": "Maestro de Cuerdas",
         "en": "Stringmaster",
-        "nota": "5★ estándar de Rectificador; alternativa permanente mientras no se tenga el arma insignia (sin comparativa verificada para Hsin).",
+        "nota": "5★ estándar · Prob. Crítico de stat secundaria; +12% de Bonificación de Daño del atributo y, al dar daño de Habilidad de Resonancia, +12% de ATQ (2 acumulaciones, 5 s), con otro +12% si no está en el campo",
         "best": false
       },
       {
         "es": "Ondas Cósmicas",
         "en": "Cosmic Ripples",
-        "nota": "5★ estándar de Rectificador; segunda alternativa permanente (sin comparativa verificada para Hsin).",
+        "nota": "5★ estándar · ATQ de stat secundaria; +12,8% de Regeneración de Energía y +3,2% de Daño de Ataque Básico por golpe (hasta 5 acumulaciones)",
+        "best": false
+      },
+      {
+        "es": "Cadencia Furtiva",
+        "en": "Augment",
+        "nota": "4★ · Prob. Crítico de stat secundaria; +15% de ATQ 15 s al lanzar la Liberación de Resonancia",
+        "best": false
+      },
+      {
+        "es": "Vals enmascarado",
+        "en": "Waltz in Masquerade",
+        "nota": "4★ · ATQ de stat secundaria; +4% de ATQ por cada daño a enemigos con estados negativos (hasta 4 acumulaciones), y Electro Flare cuenta como estado negativo",
+        "best": false
+      },
+      {
+        "es": "Acreción de fusión",
+        "en": "Fusion Accretion",
+        "nota": "4★ · ATQ de stat secundaria; al lanzar la Habilidad, +6 de Energía de Resonancia y +10% de ATQ 16 s (una vez cada 20 s)",
+        "best": false
+      },
+      {
+        "es": "Guardián de Jinzhou",
+        "en": "Jinzhou Keeper",
+        "nota": "4★ · ATQ de stat secundaria; +8% de ATQ y +10% de PV 15 s al lanzar el Intro",
         "best": false
       }
     ],
     "ecos": [
       {
-        "es": "Heart of Sworn Vigil (nombre ES por confirmar)",
-        "en": "Heart of Sworn Vigil",
-        "nota": "Set Sonata NUEVO de la 3.7 (confirmado en la wiki): 2 piezas +10% Daño Electro; 5 piezas: al infligir Electro Flare, obtener Unísono o activar Respuesta de Unísono, +15% Prob. Crítico y +22,5% Daño Electro durante 30s. Encaja con su kit basado en Electro Flare; elección preliminar.",
+        "es": "Corazón de vigilancia jurada (5 pzs)",
+        "en": "Heart of Sworn Vigil (5pc)",
+        "nota": "Mejor set (genshin-builds): hecho a medida para sus dos modos, Electro Flare y Unísono. 2 pzs +10% de Daño Electro; 5 pzs, al infligir Electro Flare, obtener Unísono o activar Respuesta de Unísono, +15% de Prob. Crítico y +22,5% de Daño Electro 30 s. Además, el eco principal Suhsin suma 20% de Daño Electro en cualquiera de los dos modos",
         "best": true
       },
       {
-        "es": "Trueno del Vacío",
-        "en": "Void Thunder",
-        "nota": "Set Electro anterior (2 piezas: +10% Daño Electro) como alternativa mientras se farmea el set nuevo.",
+        "es": "Destello de reflexión eléctrica (5 pzs)",
+        "en": "Flash of Electric Reflection (5pc)",
+        "nota": "Alternativa para su build de sub-DPS con Electro Flare (con Desgarralmas): +10% de Daño Electro 15 s al infligir Electro Flare y +25% de Daño Electro al siguiente Resonador tras el Outro. Ella es sobre todo DPS, así que el set de arriba rinde bastante más",
         "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Equipos por confirmar",
-        "nota": "Kit recién lanzado (v3.7, 30-sep-2026): todavía no hay equipos con consenso verificable. Se completará cuando haya guías fiables.",
-        "best": false
+        "nombre": "Electro Flare (la mejor al lanzamiento)",
+        "agentes": "Hsin, Errante (Electro), Suisui",
+        "best": true
+      },
+      {
+        "nombre": "Unísono premium",
+        "agentes": "Hsin, Suoming, Lily"
+      },
+      {
+        "nombre": "Doble DPS con Jinhsi",
+        "agentes": "Hsin, Jinhsi, Verina"
+      },
+      {
+        "nombre": "Sub-DPS Electro",
+        "agentes": "Augusta, Hsin, Guardacostas"
+      },
+      {
+        "nombre": "F2P",
+        "agentes": "Hsin, Errante (Electro), Buling"
       }
     ],
-    "consejo": "DPS principal Electro de daño de Habilidad de Resonancia basado en Electro Flare; salió en la v3.7 fase 1 (30-sep-2026). Alterna dos formas: Forma de Respuesta (Answering Form) y Forma de Iluminación (Illumining Form). En la Forma de Iluminación puede entrar en Dominio Mecánico (Mechanism Dominion, 13s), donde los Mecanismos de Xuanfang atacan por ella; su Ataque Básico coloca un Candado Modular (Modular Heartlock) que colapsa con el siguiente ataque o habilidad. Su arma insignia amplifica el Daño de Habilidad de Resonancia tras infligir Electro Flare o activar Respuesta de Unísono, así que prioriza mantener Electro Flare activo. FICHA PRELIMINAR: la 3.7 es muy reciente; las estadísticas principales siguen el estándar de un DPS Electro de habilidad y el set y las armas salen del kit y de lo publicado en la wiki. Se actualizará cuando haya guías verificadas.",
+    "consejo": "DPS principal Electro de daño de Habilidad de Resonancia (v3.7, 30-sep-2026). Según genshin-builds cambia entre dos modos, Electro Flare y Unísono, y en los dos usa la misma build; según la wiki alterna la Forma de Respuesta (Answering Form) y la Forma de Iluminación (Illumining Form): en la segunda puede entrar en Dominio Mecánico (Mechanism Dominion, 13 s), donde los Mecanismos de Xuanfang atacan por ella, y su Ataque Básico coloca un Candado Modular (Modular Heartlock) que colapsa con el siguiente ataque o habilidad. Su build es la estándar 4-3-3-1-1: Daño Crítico en el coste 4 si tienes su arma insignia, un coste 3 de Daño Electro y otro de ATQ%, y ATQ% en los costes 1. Apunta a 115-120% de Regeneración de Energía para tener la Liberación en cada rotación. Sube primero Circuito de Forte y Liberación de Resonancia (casi todo su daño); después el Intro si juegas en modo Unísono, o los Ataques Normales, y por último la Habilidad. Como sub-DPS de Electro Flare usa la build 3-4-3-1-1 con Desgarralmas, que da bonos al DPS; en ese modo su Outro amplifica 20% el daño Electro de Augusta durante 20 s. Con Errante (Electro) tiene una interacción propia: las dos ganan Bonificación de Daño Electro 30 s. Datos de genshin-builds (v3.7) y de la wiki.",
     "ficha": {
       "nombreCompleto": "Hsin",
       "faccion": "Huanglong",
@@ -5085,7 +5220,7 @@ const CHARACTERS = [
       "img": "../assets/wuwa/Hsin_Card-ed9fece8.webp"
     },
     "version": "3.7"
-  },
+  },
   {
     "id": "suoming",
     "nombre": "Suoming",
@@ -5093,51 +5228,90 @@ const CHARACTERS = [
     "elemento": "Electro",
     "arma": "Espada",
     "faccion": "Huanglong",
-    "estado": "parcial",
+    "estado": "completo",
     "costo4": {
-      "principal": "Prob. Crítico",
-      "alt": "Daño Crítico"
+      "principal": "Daño Crítico",
+      "alt": "Prob. Crítico (equilibra según el arma)"
     },
     "costo3": {
       "principal": "Bonificación de Daño Electro",
-      "alt": "ATQ%"
+      "alt": "—"
     },
     "costo1": {
       "principal": "ATQ%",
-      "alt": "ATQ%"
+      "alt": "—"
     },
-    "ecoPrincipal": "Por confirmar",
+    "ecoPrincipal": "Reminiscencia: Suhsin, la Inevitable (DPS principal) o Desgarralmas (Soulfrayer, versión híbrida/sub-DPS)",
     "substats": [
-      "Prob. Crítico",
       "Daño Crítico",
-      "ATQ%",
+      "Prob. Crítico",
       "Regeneración de Energía",
-      "Daño de Ataque Básico"
+      "Daño de Ataque Básico",
+      "ATQ%",
+      "ATQ plano"
     ],
     "armas": [
       {
-        "es": "Unspoken Rue (nombre ES por confirmar)",
+        "es": "Remordimiento no expresado",
         "en": "Unspoken Rue",
-        "nota": "Arma insignia 5★ (Espada, Prob. Crítico; v3.7, 22-oct-2026). A rango 1: ATQ +12%; al obtener Unísono da +30% Bonif. de Daño Electro 30 s y concede el efecto «Mente Vinculante» a todo el equipo.",
+        "nota": "Arma insignia (5★ de espada, Prob. Crítico de stat secundaria), la mejor según genshin-builds: +12% de ATQ y, al ganar Unísono, +30% de Daño Electro 30 s para ella y +24% para todo el equipo; al consumir Energía de Concierto gana otro +40% de Daño Electro 14 s (a R1)",
         "best": true
+      },
+      {
+        "es": "Primavera Roja",
+        "en": "Red Spring",
+        "nota": "5★ · Prob. Crítico de stat secundaria; +12% de ATQ y +10% de Bonificación de Daño de Ataque Básico (hasta 3 acumulaciones), que encaja con su Daño de Ataque Básico",
+        "best": false
+      },
+      {
+        "es": "Esmeralda del Génesis",
+        "en": "Emerald of Genesis",
+        "nota": "5★ estándar · alternativa gratuita con selector: Prob. Crítico, +12,8% de Regeneración de Energía y +6% de ATQ al lanzar la Habilidad (2 acumulaciones)",
+        "best": false
+      },
+      {
+        "es": "Brillo Lumínico",
+        "en": "Lumingloss",
+        "nota": "4★ · ATQ de stat secundaria; al usar la Habilidad, +20% de Bonificación de Daño de Ataque Básico y Pesado 10 s",
+        "best": false
       }
     ],
     "ecos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin comparativa de ecos verificada al 11-dic-2026; candidato razonable: set Electro de la 3.7 (Heart of Sworn Vigil) o Trueno del Vacío, como en Hsin",
+        "es": "Corazón de vigilancia jurada (5 pzs)",
+        "en": "Heart of Sworn Vigil (5pc)",
+        "nota": "Set de Unísono para su build de DPS principal, con Reminiscencia: Suhsin (hasta 20% de Daño Electro con Unísono): 2 pzs +10% de Daño Electro; 5 pzs, al obtener Unísono o activar Respuesta de Unísono, +15% de Prob. Crítico y +22,5% de Daño Electro 30 s. genshin-builds muestra aquí solo los ecos, así que el set se deduce de ellos y de las guías de Hsin",
         "best": true
+      },
+      {
+        "es": "Destello de reflexión eléctrica (5 pzs)",
+        "en": "Flash of Electric Reflection (5pc)",
+        "nota": "Para la versión híbrida o sub-DPS en equipos de Unísono, con Desgarralmas: conserva buen daño propio y da bonos de Daño Electro al siguiente Resonador (+25% tras su Outro)",
+        "best": false
+      },
+      {
+        "es": "Nubes a la Luz de la Luna (5 pzs)",
+        "en": "Moonlit Clouds (5pc)",
+        "nota": "Opción de principio de juego con Garza de la Impermanencia: pasa +22,5% de ATQ y daño al siguiente Resonador, pero pierde daño propio",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Equipos por confirmar",
-        "nota": "Kit lanzado en la v3.7: todavía sin equipos con consenso verificable. Se completará cuando haya guías fiables.",
-        "best": false
+        "nombre": "Unísono premium",
+        "agentes": "Hsin, Suoming, Lily",
+        "best": true
+      },
+      {
+        "nombre": "DPS principal con Tune Break",
+        "agentes": "Suoming, Lynae, Mornye"
+      },
+      {
+        "nombre": "F2P de Ataque Básico",
+        "agentes": "Suoming, Sanhua, Verina"
       }
     ],
-    "consejo": "FICHA PRELIMINAR (v3.7, 22-oct-2026, banner «Nine Deaths, One Unbent Heart»). Resonadora 5★ Electro de Espada de Huanglong (Mengzhou, Ministerio de Asuntos Centinela, Pacto de los Diez Sellos). Roles según la wiki: Eficiencia de Concierto, Daño de Ataque Básico, Unísono y amplificación de Daño Electro y de Habilidad de Resonancia. Forte: «Obsesión Atada, Mente Forjada»; Intro «Dosel Plegado: Grieta Relampagueante»; Outro «Estruendo del Dosel». Estadísticas y sets siguen el estándar de un Electro; por confirmar con guías.",
+    "consejo": "Resonadora 5★ Electro de Espada de Huanglong (Mengzhou, Ministerio de Asuntos Centinela, Pacto de los Diez Sellos), v3.7, 22-oct-2026, banner «Nine Deaths, One Unbent Heart». Roles según la wiki: Eficiencia de Concierto, Daño de Ataque Básico, Unísono y amplificación de Daño Electro y de Habilidad de Resonancia. Forte: «Obsesión Atada, Mente Forjada»; Intro «Dosel Plegado: Grieta Relampagueante»; Outro «Estruendo del Dosel». Con Hsin se complementan: las dos giran en torno a Unísono (cada acumulación de «Unison Boon» suma 3% de daño total), su Outro da al siguiente Resonador 20% de amplificación de Daño Electro y 25% de Daño de Habilidad de Resonancia durante 8 s —justo lo que aprovecha Hsin— y Hsin devuelve 20% de amplificación de todo el daño a quien use Unísono. En el equipo de Tune Break se queda más tiempo en el campo y aprovecha «Seal Master», que sube su Daño de Ataque Básico y su Daño Crítico. Prioriza Circuito de Forte y Liberación de Resonancia, y lanza el Intro seguido en equipos de Unísono para más daño y generación de «Delusion». Con Soulfrayer compensa daño propio y buff; con Suhsin maximiza su propio daño. Datos de genshin-builds y de la wiki.",
     "ficha": {
       "nombreCompleto": "Suoming",
       "faccion": "Huanglong",
@@ -5153,50 +5327,75 @@ const CHARACTERS = [
     "elemento": "Espectro",
     "arma": "Pistolas",
     "faccion": "Nueva Federación",
-    "estado": "parcial",
+    "estado": "completo",
     "costo4": {
       "principal": "Bonificación de Curación",
       "alt": "PV%"
     },
     "costo3": {
-      "principal": "PV%",
-      "alt": "ATQ%"
+      "principal": "Regeneración de Energía",
+      "alt": "PV%"
     },
     "costo1": {
       "principal": "PV%",
-      "alt": "PV%"
+      "alt": "—"
     },
-    "ecoPrincipal": "Por confirmar",
+    "ecoPrincipal": "Desgajador (Formrender) con Flor de anhelo teñido; Falacia sin Retorno (Fallacy of No Return) con Resplandor Rejuvenecedor",
     "substats": [
       "Regeneración de Energía",
       "PV%",
-      "Bonificación de Curación",
-      "Daño de Habilidad de Eco"
+      "PV plano",
+      "Daño Crítico",
+      "Prob. Crítico"
     ],
     "armas": [
       {
-        "es": "Lullaby (nombre ES por confirmar)",
+        "es": "Canción de cuna",
         "en": "Lullaby",
-        "nota": "Arma insignia 5★ (Pistolas, Regen. de Energía; v3.8, 12-nov-2026). A rango 1: PV máx. +12%; al lanzar la Liberación restaura 8 de Energía de Concierto (1 vez cada 20 s); toda la parada gana «Alma Sosegada» 30 s cuando el portador cura con un Ataque Pesado.",
+        "nota": "5★ de Pistolas · Regeneración de Energía de stat secundaria; +12% de PV máx., la Liberación restaura 8 de Energía de Concierto (una vez cada 20 s) y, tras curar con un Ataque Pesado, «Soothed Soul» da +16% de ATQ 30 s a quien gane Unísono o active Respuesta de Unísono (a R1) · la mejor para Regeneración de Energía y buffs",
         "best": true
+      },
+      {
+        "es": "Cadencia",
+        "en": "Cadenza",
+        "nota": "4★ · Regeneración de Energía de stat secundaria; al lanzar la Habilidad restaura 8 de Energía de Concierto (cada 20 s) · la opción económica que recomienda genshin-builds",
+        "best": false
+      },
+      {
+        "es": "Niebla Estática",
+        "en": "Static Mist",
+        "nota": "5★ · Prob. Crítico de stat secundaria; +12,8% de Regeneración de Energía y +10% de ATQ al siguiente Resonador 14 s tras su Outro",
+        "best": false
+      },
+      {
+        "es": "Chorro relativista",
+        "en": "Relativistic Jet",
+        "nota": "4★ · ATQ de stat secundaria; la Habilidad da 6 de Energía de Resonancia y +10% de ATQ 16 s (una vez cada 20 s)",
+        "best": false
       }
     ],
     "ecos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin comparativa de ecos verificada al 11-dic-2026; para una sanadora, busca un set de curación/soporte",
+        "es": "Flor de anhelo teñido (5 pzs)",
+        "en": "Flower of Tinged Yearning (5pc)",
+        "nota": "Mejor set para equipos de Unísono: 2 pzs +10% de Bonificación de Curación; 5 pzs, al curar a un Resonador, +10% de ATQ a todo el equipo 30 s (no se acumula) y +15% más si ese Resonador gana Unísono o activa Respuesta de Unísono (hasta 25%). Dura 30 s, más que Resplandor Rejuvenecedor con Falacia",
         "best": true
+      },
+      {
+        "es": "Resplandor Rejuvenecedor (5 pzs)",
+        "en": "Rejuvenating Glow (5pc)",
+        "nota": "Para equipos generales: 5 pzs, al curar, +15% de ATQ a todo el equipo 30 s; con Falacia sin Retorno de eco principal da un buff de ATQ de 25% parecido pero con menos duración (20 s). No lo uses en equipos que no escalan con ATQ, como el de Erosión Aérea de Cartethyia",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Equipos por confirmar",
-        "nota": "Kit lanzado en la v3.8: todavía sin equipos con consenso verificable. Se completará cuando haya guías fiables.",
-        "best": false
+        "nombre": "Unísono (la mejor)",
+        "agentes": "Hsin, Suoming, Lily",
+        "best": true
       }
     ],
-    "consejo": "FICHA PRELIMINAR (v3.8, 12-nov-2026, banner «Bloom of Yesterday's Dreamsoil»). Resonadora 5★ Espectro de Pistolas de la Nueva Federación, perfumista y psicoterapeuta reclutada como médica de combate en la Guerra de Resonadores. Roles según la wiki: Soporte y Sanadora, Tracción y amplificación de daño. Su Habilidad alterna «Mezcla de Pesadilla» y «Mezcla de Ensueño» (comparten enfriamiento de 13 s y dan 8 de Concierto); su Liberación «Tierra del Sueño» dura 50 s, cura al Resonador activo cada 3 s y comanda a Dreambind, que atrae enemigos. Estadísticas y sets por confirmar.",
+    "consejo": "Resonadora 5★ Espectro de Pistolas de la Nueva Federación, perfumista y psicoterapeuta reclutada como médica de combate en la Guerra de Resonadores (v3.8, 12-nov-2026, banner «Bloom of Yesterday’s Dreamsoil»). Soporte y sanadora de tracción y amplificación de daño. Su Habilidad alterna «Mezcla de Pesadilla» y «Mezcla de Ensueño» (comparten enfriamiento de 13 s y dan 8 de Concierto); su Liberación «Tierra del Sueño» dura 50 s, cura al Resonador activo cada 3 s y comanda a Dreambind, que atrae enemigos. Su curación escala con PV: pon PV% en las ranuras principales y, tras Regeneración de Energía, también en las subestadísticas. En la rotación usa Ataques Pesados (Circuito de Forte) para curar y generar Energía de Concierto, y cambia de personaje para que su Outro dé 25% de amplificación de todo el daño. Sus buffs de ATQ (hasta 56% según genshin-builds) requieren Respuesta de Unísono, así que rinden en Hsin y Suoming y mucho menos en personajes sin ella, como Jinhsi. genshin-builds sugiere unos 20% de Prob. Crítico para asegurar críticos en su Ataque Pesado y su Intro. Datos de genshin-builds (v3.8) y de la wiki.",
     "ficha": {
       "nombreCompleto": "Lily",
       "faccion": "Nueva Federación",

@@ -1,6 +1,6 @@
 // ============================================================
 //  ZZZ Guía rápida — datos de agentes (Zenless Zone Zero 3.4)
-//  63 agentes. Actualizado 11-dic-2026: v3.3 Phoenix y Severian, v3.4 Sunbringer y Robin (fichas parciales). Roxy (v3.2) sigue parcial; Kafka llega el 1-ene-2027.
+//  63 agentes. Actualizado 11-dic-2026: Roxy, Phoenix, Severian, Sunbringer y Robin con build completa (genshin-builds, genshin.gg, buffbuff y wiki). Kafka llega el 1-ene-2027.
 // ============================================================
 const CHARACTERS = [
   {
@@ -5536,85 +5536,93 @@ const CHARACTERS = [
     "atributo": "Aéreo",
     "especialidad": "Aturdidor",
     "version": "3.2",
-    "estado": "parcial",
+    "estado": "ok",
     "ranura4": {
       "principal": "Prob. de crítico",
-      "alt": "Su buff de equipo escala con su Prob. crít (+0,4% Daño crít por cada 1%, tope 25% ≈ 62,5% de Prob. crít). Datos de prelanzamiento: pendiente de confirmar con las calculadoras"
+      "alt": "Daño crítico (genshin.gg acepta cualquiera de los dos). Su buff de equipo escala con su Prob. crít (+0,4% Daño crít por cada 1%, tope 25% ≈ 62,5% de Prob. crít) y Nocturno de ala carmesí pide 50% o más para activar su bono"
     },
     "ranura5": {
-      "principal": "Daño aéreo %",
-      "alt": "ATQ% con mejores substats (su núcleo ya le suma hasta +560 de ATQ)"
+      "principal": "Tasa de perforación",
+      "alt": "Daño aéreo % o ATQ% (genshin-builds los acepta); su núcleo ya le suma hasta +560 de ATQ"
     },
     "ranura6": {
       "principal": "Regeneración de energía",
-      "alt": "Impacto si ya superas con creces 1,2 de regen.: su núcleo convierte cada 0,01 sobre 1,2 en +5 ATQ (tope 560) y +0,4 Impacto (tope 46)"
+      "alt": "Sin alternativa: su núcleo convierte cada 0,01 sobre 1,2 de regen. en +5 ATQ (tope 560) y +0,4 Impacto (tope 46)"
     },
     "substats": [
       "Prob. de crítico",
-      "ATQ%",
       "Daño crítico",
+      "ATQ%",
       "PEN"
     ],
     "motoresW": [
       {
-        "es": "Crimson Moon Casket (nombre ES por confirmar)",
+        "es": "Féretro de la luna carmesí",
         "en": "Crimson Moon Casket",
-        "nota": "Insignia · efecto y stats aún sin publicar en la wiki (canal propio desde el 30-sep-2026)",
+        "nota": "Insignia (S) · Regeneración de energía de stat secundaria. A P1: +24% Prob. crít, ignora 15% de la RES aérea y, al usar un EX con daño aéreo, +16% de aturdimiento y +20% de daño al resto del escuadrón durante 50 s (una sola instancia por escuadrón) · primera opción de las dos fuentes",
         "best": true
       },
       {
         "es": "Engranaje infernal",
         "en": "Hellfire Gears",
-        "nota": "Alternativa S: regen. de energía fuera de campo (alimenta su núcleo) e Impacto acumulable con el EX"
-      },
-      {
-        "es": "Subalterno jefe",
-        "en": "Chief Sidekick",
-        "nota": "Alternativa S (insignia de Norma): Prob. crít en stat secundaria, +Impacto y regen. fuera de campo; su buff de daño al equipo exige daño ígneo, así que no lo aprovecha"
-      },
-      {
-        "es": "Tetera esmeraldina",
-        "en": "Ice-Jade Teapot",
-        "nota": "Alternativa S: Impacto acumulable con básicos y +daño al equipo con 15 cargas"
+        "nota": "S · Impacto de stat secundaria; fuera de campo suma +0,6/s de regen. de energía (alimenta su núcleo) y cada EX da +10% de Impacto 10 s, con 2 acumulaciones · segunda opción de genshin-builds",
+        "best": false
       },
       {
         "es": "Última cena",
         "en": "Steam Oven",
-        "nota": "Rango A · F2P: Regeneración de energía en stat secundaria (+Impacto según la energía acumulada)"
+        "nota": "Rango A · gratis · Regeneración de energía de stat secundaria (20%-50%) y +2% de Impacto por cada 10 de energía acumulada, hasta 8 acumulaciones · segunda opción de genshin.gg",
+        "best": false
+      },
+      {
+        "es": "El sometido",
+        "en": "The Restrained",
+        "nota": "Alternativa de genshin.gg · Impacto de stat secundaria y +6% de daño y aturdimiento de los ataques básicos (hasta 5 acumulaciones); Roxy casi no usa el básico, así que rinde poco",
+        "best": false
+      },
+      {
+        "es": "Caldero ardiente",
+        "en": "The Simmering Pot",
+        "nota": "Alternativa de genshin.gg · tras una Asistencia de seguimiento, +7,2% de aturdimiento y +7,2% de daño durante 30 s",
+        "best": false
       }
     ],
     "discos": [
       {
-        "es": "Disco sacudestrellas ×4",
-        "en": "Shockstar Disco",
-        "nota": "+6% Impacto y +20% de aturdimiento con básicos, ataques de carrera y contraataques",
+        "es": "Nocturno de ala carmesí ×4",
+        "en": "Bloodwing Nocturne",
+        "nota": "Mejor set de genshin-builds (v3.4): 2pz +20% Regen. de energía; 4pz +30% Daño crít y +5% de aturdimiento, y si es Aturdidora y usa un EX o Ataque en cadena con 50% o más de Prob. crít, todo el escuadrón suma +8% de daño de Filo 25 s",
         "best": true
-      },
-      {
-        "es": "Salón huracanado ×2",
-        "en": "Wuthering Salon",
-        "nota": "+10% de daño aéreo (único set con daño aéreo)"
-      },
-      {
-        "es": "Jazz oscilante ×2",
-        "en": "Swing Jazz",
-        "nota": "+20% Regeneración de energía: alimenta su núcleo"
       },
       {
         "es": "Nana a la luz cenicienta ×2",
         "en": "Moonlight Lullaby",
-        "nota": "+20% regen. de energía (equivalente)"
+        "nota": "Pareja del 4pz anterior: +20% Regen. de energía, que alimenta su núcleo",
+        "best": false
+      },
+      {
+        "es": "Monarca del Pináculo ×2",
+        "en": "King of the Summit",
+        "nota": "Opción de genshin.gg: +6% de aturdimiento (2pz). Su 4pz da +15% Daño crít al equipo, +15% más con 50% o más de Prob. crít, tras un EX o Ataque en cadena",
+        "best": false
+      },
+      {
+        "es": "Jazz oscilante ×2",
+        "en": "Swing Jazz",
+        "nota": "Otra pareja de genshin.gg junto a Monarca del Pináculo ×2: +20% Regen. de energía",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Premium",
-        "agentes": "Claret · Roxy · Rina",
+        "nombre": "Premium con Sunbringer",
+        "agentes": "Sunbringer · Roxy · Robin",
         "best": true
       },
       {
-        "nombre": "Alternativo",
-        "agentes": "Evelyn · Roxy · Astra Yao"
+        "nombre": "Premium con Claret",
+        "agentes": "Claret · Roxy · Rina",
+        "best": true
       },
       {
         "nombre": "F2P",
@@ -5624,21 +5632,35 @@ const CHARACTERS = [
     "bangbus": [
       {
         "es": "Ultra Jake",
-        "nota": "Con 1+ agente de Roscaelifer (Roxy cuenta): energía al equipo al provocar Vórtice o usar un Ataque en cadena, justo lo que escala su núcleo",
+        "nota": "Con 1+ agente de Roscaelifer (Roxy cuenta): energía al equipo al provocar Vórtice o usar un Ataque en cadena, justo lo que escala su núcleo · lista premium de genshin-builds",
         "best": true
       },
       {
-        "es": "Snap",
-        "nota": "Buff de daño genérico vía asistencias rápidas"
+        "es": "Sonambulabú",
+        "en": "Sleepwalkerboo",
+        "nota": "Primera opción de genshin-builds para el equipo premium",
+        "best": false
       },
       {
         "es": "Sumobú",
         "en": "Sumoboo",
-        "nota": "Opción A (gratis) · con 1+ Aturdidor: más aturdimiento sobre enemigos que ya superan el 50%"
+        "nota": "Opción A (gratis) · con 1+ Aturdidor: más aturdimiento sobre enemigos que ya superan el 50% · lista premium de genshin-builds",
+        "best": false
+      },
+      {
+        "es": "Pom-Pom",
+        "nota": "En la lista del equipo premium de genshin-builds",
+        "best": false
+      },
+      {
+        "es": "Valvulabú",
+        "en": "Booressure",
+        "nota": "Opción A · regenera energía · lista del equipo F2P de genshin-builds",
+        "best": false
       }
     ],
-    "consejo": "<b>Entrada preliminar</b> (datos de la wiki previos al lanzamiento; sale el 30-sep-2026 en el canal «Cindernite Respite», fase 2 de la 3.2, junto a la repetición de Promeia). Aturdidora <b>Aérea</b> de la familia Flint, la segunda agente de Viento tras Velina. Manteniendo el EX entra en <b>Torbellino</b>: un tornado dirigible que consume energía continuamente y le da 1 <b>energía de viento</b> por cada 25 de energía gastada (máx. 3); al soltar dispara el cañón de viento y deja tantos <b>Ojos del huracán</b> como energía de viento tenía. Con 3 Ojos en el campo lanza automáticamente el Especial que los detona y genera una gran tormenta; si golpea a un enemigo con anomalía aérea provoca <b>Purificación</b> (Cleanse), que devuelve la Contaminación a su estado original. Cada Contaminación, Purificación o reaplicación de Ventisca (Windswept) en el equipo da a todos +Daño crít del atributo contaminante y de Viento (escala con su Prob. crít, tope 25%; a los Armeros +11,5% de Laceración) durante 50 s. Habilidad adicional (con Atacante, Disruptivo o Armero): +30% multiplicador de daño de aturdimiento, +2 s de aturdimiento, +8% de daño a enemigos bajo Ventisca, 40 de energía al entrar y Ventisca 20 s más larga. Su núcleo convierte la Regeneración de energía sobre 1,2 en ATQ e Impacto, así que ranura VI de regen. y motores con regen. son la base. Encaja de maravilla con <b>Claret</b> (cada una activa la habilidad adicional de la otra y la Contaminación eléctrica le da 300 decibelios). Prioridad por confirmar; previsiblemente Especial EX &gt; Núcleo &gt; Cadena."
-  },
+    "consejo": "Aturdidora <b>Aérea</b> de la familia Flint (casa Roscaelifer en genshin-builds), la segunda agente de Viento tras Velina. Manteniendo el EX entra en <b>Torbellino</b>: un tornado dirigible que consume energía continuamente y le da 1 <b>energía de viento</b> por cada 25 de energía gastada (máx. 3); al soltar dispara el cañón de viento y deja tantos <b>Ojos del huracán</b> como energía de viento tenía. Con 3 Ojos en el campo lanza automáticamente el Especial que los detona y genera una gran tormenta; si golpea a un enemigo con anomalía aérea provoca <b>Purificación</b> (Cleanse), que devuelve la Contaminación a su estado original. Cada Contaminación, Purificación o reaplicación de Ventisca (Windswept) en el equipo da a todos +Daño crít del atributo contaminante y de Viento (escala con su Prob. crít, tope 25%; a los Armeros +11,5% de Laceración) durante 50 s. Su núcleo convierte la Regeneración de energía sobre 1,2 en ATQ e Impacto, así que la ranura VI va en regen. y los motores y discos de su build suman regen. Prioridad de habilidades (genshin-builds): Núcleo y Especial EX arriba del todo, luego Asistencia y Ataque en cadena, y Ataque básico y Esquiva al final. Con el Mindscape 1 su EX baja 15% la RES de todos los atributos 50 s y gana +40% de Daño crít (genshin.gg). Encaja de maravilla con <b>Claret</b> (cada una activa la habilidad adicional de la otra y la Contaminación eléctrica le da 300 decibelios) y con <b>Sunbringer</b>, a la que le sube el daño de Laceración. Builds de genshin-builds (v3.4) y genshin.gg."
+  },
   {
     "id": "phoenix-reffaella",
     "nombre": "Phoenix",
@@ -5646,56 +5668,95 @@ const CHARACTERS = [
     "atributo": "Ígneo",
     "especialidad": "Anómalo",
     "version": "3.3",
-    "estado": "parcial",
+    "estado": "ok",
     "ranura4": {
-      "principal": "Prob. de crítico",
-      "alt": "Daño crítico (por confirmar)"
+      "principal": "Competencia de anomalía",
+      "alt": "—"
     },
     "ranura5": {
       "principal": "Daño ígneo %",
-      "alt": "ATQ%"
+      "alt": "Tasa de perforación o ATQ% (genshin-builds los acepta)"
     },
     "ranura6": {
-      "principal": "Maestría de anomalía % (por confirmar)",
-      "alt": "ATQ%"
+      "principal": "Dominio de anomalía",
+      "alt": "—"
     },
     "substats": [
-      "Maestría de anomalía",
-      "Prob. de crítico",
-      "Daño crítico",
-      "ATQ%"
+      "Competencia de anomalía",
+      "ATQ%",
+      "PEN"
     ],
     "motoresW": [
       {
-        "es": "Plume of Rebirth (nombre ES por confirmar)",
+        "es": "Pluma del renacimiento",
         "en": "Plume of Rebirth",
-        "nota": "Motor W exclusivo (insignia) de Phoenix; efecto y stats por confirmar",
+        "nota": "Insignia (S) · Dominio de anomalía de stat secundaria; +90 de Competencia de anomalía y, cuando el daño de anomalía de cualquier miembro del escuadrón da crítico, +40% de daño ígneo 20 s · primera opción de las dos fuentes",
         "best": true
+      },
+      {
+        "es": "Llanto mielgo",
+        "en": "Weeping Gemini",
+        "nota": "Rango A · +30 de Competencia de anomalía cada vez que un miembro del escuadrón causa una anomalía de atributo, hasta 4 acumulaciones; ATQ% de stat secundaria · segunda opción de genshin.gg",
+        "best": false
+      },
+      {
+        "es": "El ángel en la carcasa",
+        "en": "Angel in the Shell",
+        "nota": "S · Dominio de anomalía de stat secundaria y +90 de Competencia de anomalía; su bono extra es solo para agentes Etéreos, así que con Phoenix aporta solo eso · segunda opción de genshin-builds",
+        "best": false
+      },
+      {
+        "es": "Compilador quimérico",
+        "en": "Fusion Compiler",
+        "nota": "+12% de ATQ y +25 de Competencia de anomalía con cada Especial o EX (hasta 3 acumulaciones, 8 s); Tasa de perforación de stat secundaria · cuarta opción de las dos fuentes",
+        "best": false
       }
     ],
     "discos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin guía de discos verificada al 11-dic-2026; elige según el rol del agente",
+        "es": "Blues libre ×4",
+        "en": "Freedom Blues",
+        "nota": "Mejor set de genshin-builds: 2pz +30 de Competencia de anomalía; 4pz, cuando un EX alcanza al enemigo, baja 20% su RES a la acumulación de anomalía de su atributo 8 s (no se acumula con otros del mismo atributo). genshin.gg lo recomienda solo ×2",
         "best": true
+      },
+      {
+        "es": "Melodía de Faetón ×2",
+        "en": "Phaethon's Melody",
+        "nota": "Pareja de ambas fuentes: +8% de Dominio de anomalía",
+        "best": false
+      },
+      {
+        "es": "Jazz caótico ×2",
+        "en": "Chaos Jazz",
+        "nota": "Alternativa de genshin.gg junto a Melodía de Faetón ×2: +30 de Competencia de anomalía",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Anomalía (preliminar)",
-        "agentes": "Phoenix · Yixuan · Astra Yao",
+        "nombre": "Anomalía completa",
+        "agentes": "Phoenix · Velina · Remielle",
         "best": true
       }
     ],
     "bangbus": [
       {
-        "es": "Por confirmar",
-        "nota": "Sin comparativa de Bangbús verificada",
+        "es": "Ariel",
+        "nota": "Bangbú firma de Remielle: con ella en el equipo activa su habilidad adicional · primera opción de genshin-builds",
         "best": true
+      },
+      {
+        "es": "Birkblick",
+        "nota": "Con 2+ agentes de Krampus · +aturdimiento y +daño",
+        "best": false
+      },
+      {
+        "es": "Ultra Jake",
+        "nota": "Con 1+ agente de su facción · da energía al equipo",
+        "best": false
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR (v3.3, 21-oct-2026). Agente S Ígnea de Anomalía, Jueza de la Autoridad de Cumplimiento Krampus (TOPS). Sus golpes 3º y 4º del Ataque básico y varias habilidades son <b>Ataques de Combustión</b>, que dan <b>Pira</b> (máx. 120). Con 90 de Pira, mantén el básico para lanzar «Llama purificadora»: daño ígneo masivo que, si el enemigo sufre una anomalía, desencadena un <b>Abloom</b> del atributo correspondiente (con +40% Daño crít extra). Build, discos y equipos por confirmar."
+    "consejo": "Agente S Ígnea de Anomalía, Jueza de la Autoridad de Cumplimiento Krampus (TOPS). Sus golpes 3º y 4º del Ataque básico y varias habilidades son <b>Ataques de Combustión</b>, que dan <b>Pira</b> (máx. 120). Con 90 de Pira, mantén el básico para lanzar «Llama purificadora»: daño ígneo masivo que, si el enemigo sufre una anomalía, desencadena un <b>Abloom</b> del atributo correspondiente (con +40% Daño crít extra). Su build apunta a <b>Dominio de anomalía</b> y <b>Competencia de anomalía</b>: al llegar a 255 de Dominio, todo el escuadrón logra 100% de Prob. crít en el daño de anomalía (genshin-builds), por eso la ranura VI va en Dominio. Funciona de principal en equipos de pura Anomalía con <b>Velina</b> (daño desde fuera de campo) y <b>Remielle</b> (ráfaga enorme). Builds de genshin-builds y genshin.gg (v3.4); todavía no hay un equipo F2P publicado."
   },
   {
     "id": "severian-lowell",
@@ -5704,56 +5765,131 @@ const CHARACTERS = [
     "atributo": "Aéreo",
     "especialidad": "Atacante",
     "version": "3.3",
-    "estado": "parcial",
+    "estado": "ok",
     "ranura4": {
       "principal": "Prob. de crítico",
-      "alt": "Daño crítico"
+      "alt": "Daño crítico (genshin.gg acepta cualquiera de los dos)"
     },
     "ranura5": {
-      "principal": "Daño aéreo %",
-      "alt": "ATQ%"
+      "principal": "Tasa de perforación",
+      "alt": "Daño aéreo % (genshin-builds lo acepta)"
     },
     "ranura6": {
       "principal": "ATQ%",
-      "alt": "Impacto (por confirmar)"
+      "alt": "—"
     },
     "substats": [
       "Prob. de crítico",
       "Daño crítico",
       "ATQ%",
-      "PEN"
+      "PEN",
+      "ATQ fijo"
     ],
     "motoresW": [
       {
-        "es": "Incarcerating Grip (nombre ES por confirmar)",
+        "es": "Agarre de encarcelación",
         "en": "Incarcerating Grip",
-        "nota": "Motor W exclusivo (insignia) de Severian; efecto y stats por confirmar",
+        "nota": "Insignia (S) · Prob. de crítico de stat secundaria; a P1 da +20% Prob. crít y, al golpear con el Ataque básico, +10% de ATQ e ignora 15% de la RES aérea 16 s · primera opción de las dos fuentes",
         "best": true
+      },
+      {
+        "es": "Sol exuvia",
+        "en": "Sol Exuvia",
+        "nota": "S · ATQ% de stat secundaria y +20% Prob. crít; su bono de ignorar RES etérea no le aplica a un agente de Viento · segunda de genshin-builds",
+        "best": false
+      },
+      {
+        "es": "Cordis germina",
+        "en": "Cordis Germina",
+        "nota": "S · +15% Prob. crít y, con 2 acumulaciones (Ataque básico o EX), su básico y su Definitiva ignoran 20% de la DEF; el bono de daño eléctrico no le aplica · segunda de genshin.gg",
+        "best": false
+      },
+      {
+        "es": "Acordes del corazón nocturno",
+        "en": "Heartstring Nocturne",
+        "nota": "S · +50% Daño crít; ignorar RES ígnea no le aplica · tercera de genshin.gg",
+        "best": false
+      },
+      {
+        "es": "Petrazufre",
+        "en": "The Brimstone",
+        "nota": "+3,5% de ATQ por cada golpe de básico, ataque de carrera o contraataque de esquiva (8 s, hasta 8 acumulaciones); ATQ% de stat secundaria · encaja con su juego de básicos",
+        "best": false
+      },
+      {
+        "es": "Anhelo marcato",
+        "en": "Marcato Desire",
+        "nota": "Rango A · +6% de ATQ 8 s al golpear con EX o Ataque en cadena, y +6% más si el objetivo sufre una anomalía; Prob. de crítico de stat secundaria",
+        "best": false
+      },
+      {
+        "es": "Motor estelar",
+        "en": "Starlight Engine",
+        "nota": "Rango A · +12% de ATQ 12 s tras un contraataque de esquiva o una Asistencia rápida · opción accesible que ambas fuentes listan",
+        "best": false
+      },
+      {
+        "es": "Rotor de cañón",
+        "en": "Cannon Rotor",
+        "nota": "Rango A · +7,5% de ATQ y, al dar crítico, 200% de ATQ de daño extra (una vez cada 8 s); Prob. de crítico de stat secundaria",
+        "best": false
       }
     ],
     "discos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin guía de discos verificada al 11-dic-2026; elige según el rol del agente",
+        "es": "Floración del alba ×4",
+        "en": "Dawn's Bloom",
+        "nota": "Mejor set de genshin-builds: 2pz +15% de daño del Ataque básico; 4pz +20% más y, siendo Atacante, otro +20% 25 s tras un EX o la Definitiva",
         "best": true
+      },
+      {
+        "es": "Tecno pícido ×2",
+        "en": "Woodpecker Electro",
+        "nota": "Pareja de genshin-builds: +8% Prob. de crítico",
+        "best": false
+      },
+      {
+        "es": "Tecno tetraodóntido ×2",
+        "en": "Puffer Electro",
+        "nota": "Pareja de genshin.gg junto a Floración del alba ×2: +8% Tasa de perforación",
+        "best": false
+      },
+      {
+        "es": "Balada de la rama y la espada ×2",
+        "en": "Branch & Blade Song",
+        "nota": "Otra combinación de genshin.gg (con Floración del alba ×2): +16% Daño crítico",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Ataque Aéreo (preliminar)",
-        "agentes": "Severian · Velina Airgid · Roxy",
+        "nombre": "Premium",
+        "agentes": "Severian · Norma · Astra Yao",
         "best": true
+      },
+      {
+        "nombre": "Con Rina",
+        "agentes": "Severian · Norma · Rina"
+      },
+      {
+        "nombre": "F2P",
+        "agentes": "Severian · Anby · Nicole"
       }
     ],
     "bangbus": [
       {
-        "es": "Por confirmar",
-        "nota": "Sin comparativa de Bangbús verificada",
+        "es": "Ultra Jake",
+        "nota": "Primera opción de genshin-builds para el equipo premium",
         "best": true
+      },
+      {
+        "es": "Valvulabú",
+        "en": "Booressure",
+        "nota": "Opción A · regenera energía · lista del equipo F2P de genshin-builds",
+        "best": false
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR (v3.3, 11-nov-2026). Agente S Aérea de Ataque, Comisionado Superior de la División de Orden Metropolitano (Seguridad Pública de Nueva Eridu), thiren lince felino. Según la wiki usa <b>Flujo</b> y acumula <b>Windborne</b> con «Ataque básico: Sombra cazadora del viento azul»; sus mindscapes dan PEN y reducción de RES al Aire. Stats principales sencillos de un atacante de crítico; discos y equipos por confirmar."
+    "consejo": "Agente S Aérea de Ataque, Comisionado Superior de la División de Orden Metropolitano (Seguridad Pública de Nueva Eridu), thiren lince felino. Su daño sale del <b>Ataque básico</b>: el 4º golpe acumula 20 de <b>Flujo</b> y puede esquivar un ataque enemigo; si lo logra, el básico sube a los multiplicadores de «Raging Whirlwind» y suma 15 de Flujo extra. Con «Sombra cazadora del viento azul» acumula <b>Windborne</b>. Su habilidad principal da Daño crít y bonos de daño permanentes (genshin-builds), así que la prioridad de habilidades es Núcleo y Ataque básico, luego Especial y Ataque en cadena, y Asistencia al final. Sus mindscapes dan PEN y RES aérea ignorada (M1: sus ataques ignoran 15% de la RES aérea; M2: +20% de PEN 25 s tras una Esquiva perfecta o con «Sombra cazadora del viento azul»). En el equipo premium, Norma y Astra Yao lo apoyan fuera de campo: la Contaminación y el Vórtice aprovechan la Ventisca que causa Severian, Norma mete aturdimiento y Astra le suma ATQ y Daño crít. Builds de genshin-builds y genshin.gg (v3.4)."
   },
   {
     "id": "sunbringer",
@@ -5762,56 +5898,119 @@ const CHARACTERS = [
     "atributo": "Genesis Flare",
     "especialidad": "Armero",
     "version": "3.4",
-    "estado": "parcial",
+    "estado": "ok",
     "ranura4": {
       "principal": "Prob. de crítico",
-      "alt": "Daño crítico"
+      "alt": "—"
     },
     "ranura5": {
-      "principal": "ATQ% (por confirmar)",
-      "alt": "Daño ígneo %"
+      "principal": "Daño ígneo %",
+      "alt": "DEF% o Tasa de perforación (genshin-builds). Según la wiki, Genesis Flare cuenta como Ígneo y le valen los bonos de Daño ígneo"
     },
     "ranura6": {
-      "principal": "ATQ%",
-      "alt": "Por confirmar"
+      "principal": "DEF %",
+      "alt": "Sin alternativa: sus multiplicadores escalan con DEF"
     },
     "substats": [
       "Prob. de crítico",
-      "Daño crítico",
-      "ATQ%",
-      "PEN"
+      "DEF %",
+      "DEF fija"
     ],
     "motoresW": [
       {
-        "es": "Dragonfire Mirage (nombre ES por confirmar)",
+        "es": "Miraje draconiano",
         "en": "Dragonfire Mirage",
-        "nota": "Motor W exclusivo (insignia) de Sunbringer; efecto y stats por confirmar",
+        "nota": "Insignia (S) · DEF% de stat secundaria (19,2%-48%); a P1 da +20% Prob. crít y, al usar un EX o entrar en combate, +20% de daño ígneo y +10% de daño de Filo ígneo durante 25 s",
         "best": true
+      },
+      {
+        "es": "Sed escarlata",
+        "en": "Crimson Thirst",
+        "nota": "Insignia de Claret · DEF% de stat secundaria y +25% Prob. crít; sus bonos de daño eléctrico no le aplican a Sunbringer",
+        "best": false
+      },
+      {
+        "es": "Arca de médula ósea",
+        "en": "Bloodmarrow Coffer",
+        "nota": "Rango A · recompensa del Fondo Urbano de Nueva Eridu (Certificado del Gran Constructor): Prob. crít en stat secundaria y +0,48-0,8% de daño por cada 1% de Prob. crít sobre 100% (tope 24-40%)",
+        "best": false
+      },
+      {
+        "es": "Fortuna felina",
+        "en": "Catty Luck",
+        "nota": "Rango A · gachapón estándar (gratis): DEF% en stat secundaria, +8-12% DEF y otro tanto durante 40 s tras un EX",
+        "best": false
       }
     ],
     "discos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin guía de discos verificada al 11-dic-2026; elige según el rol del agente",
+        "es": "Monumento de la estrella ×4",
+        "en": "Monument of the Star",
+        "nota": "Set de la 3.4 que recomienda genshin-builds: 2pz +16% DEF; 4pz +12% Prob. crít y, al infligir daño de Filo ígneo, ignora 20% de la DEF del enemigo",
         "best": true
+      },
+      {
+        "es": "Tecno pícido ×2",
+        "en": "Woodpecker Electro",
+        "nota": "Pareja de genshin-builds: +8% Prob. de crítico",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Por confirmar",
-        "agentes": "Sunbringer · agentes por confirmar",
+        "nombre": "Premium",
+        "agentes": "Sunbringer · Roxy · Robin",
         "best": true
+      },
+      {
+        "nombre": "Con Norma",
+        "agentes": "Sunbringer · Norma · Robin"
+      },
+      {
+        "nombre": "Doble soporte",
+        "agentes": "Sunbringer · Robin · Rina"
+      },
+      {
+        "nombre": "F2P",
+        "agentes": "Sunbringer · Anby · Nicole"
       }
     ],
     "bangbus": [
       {
-        "es": "Por confirmar",
-        "nota": "Sin comparativa de Bangbús verificada",
+        "es": "Sonambulabú",
+        "en": "Sleepwalkerboo",
+        "nota": "Primera opción de genshin-builds para el equipo premium",
         "best": true
+      },
+      {
+        "es": "Sumobú",
+        "en": "Sumoboo",
+        "nota": "Opción A (gratis) · impacto/aturdimiento · en las listas premium y F2P",
+        "best": false
+      },
+      {
+        "es": "Ultra Jake",
+        "nota": "Con 1+ agente de Roscaelifer (Sunbringer cuenta): energía al equipo",
+        "best": false
+      },
+      {
+        "es": "Pom-Pom",
+        "nota": "En la lista del equipo premium de genshin-builds",
+        "best": false
+      },
+      {
+        "es": "Valvulabú",
+        "en": "Booressure",
+        "nota": "Opción A · regenera energía · lista del equipo F2P",
+        "best": false
+      },
+      {
+        "es": "Amillion",
+        "nota": "Con 2+ Liebres Astutas (Anby y Nicole) · lista del equipo F2P",
+        "best": false
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR (v3.4, 2-dic-2026). Agente S del nuevo atributo <b>Genesis Flare</b> y especialidad Armero; son tres hermanos (Eldreda, Lindverne y Dracaene) que forman una sola agente y lideran Roscaelifer como «Cazadores del Vacío: Génesis verdadera». Según la wiki acumula <b>Marca de brasa</b> (Embermark) sobre el enemigo con su daño Filo y ayuda a los agentes que infligen Daño de mutilación. Build, discos y equipos por confirmar."
+    "consejo": "Agente S del nuevo atributo <b>Genesis Flare</b> y especialidad Armero; son tres hermanos (Eldreda, Lindverne y Dracaene) que forman una sola agente y lideran Roscaelifer como «Cazadores del Vacío: Génesis verdadera». Todo su daño es <b>daño de Filo</b> y sus multiplicadores escalan con <b>DEF</b>: el Filo acumula <b>Gash</b> (hasta 3 cargas) y cada carga que consume un golpe fuerte provoca un <b>Maim</b> de daño en área; cuando cualquier agente del escuadrón causa Maim, ella gana <b>Wishfire</b>. Su habilidad adicional pone a los Armeros del escuadrón en «All Wishes United», que sube el daño de Laceración. Según la wiki, Genesis Flare cuenta como Ígneo: le valen el Daño ígneo %, la RES ígnea y las habilidades adicionales de Fuego. Build: DEF y Prob. crít para que Laceración y Maim peguen siempre; prioridad de habilidades: Núcleo y Ataque en cadena, luego Básico y Especial, y Esquiva y Asistencia al final. Con Anby en el equipo cumple el requisito de su habilidad adicional. El equipo premium es Roxy (más Laceración) y Robin (buffs desde fuera de campo). Datos de genshin-builds, de la wiki y de la guía de Robin de buffbuff; genshin.gg todavía no tiene su página, así que su build sale de una sola fuente directa."
   },
   {
     "id": "robin",
@@ -5820,55 +6019,108 @@ const CHARACTERS = [
     "atributo": "Etéreo",
     "especialidad": "Defensivo",
     "version": "3.4",
-    "estado": "parcial",
+    "estado": "ok",
     "ranura4": {
-      "principal": "PV% / ATQ% (por confirmar)",
-      "alt": "Por confirmar"
+      "principal": "PV%",
+      "alt": "Prob. de crítico"
     },
     "ranura5": {
-      "principal": "Daño etéreo %",
-      "alt": "ATQ%"
+      "principal": "PV%",
+      "alt": "Daño etéreo %"
     },
     "ranura6": {
-      "principal": "Regeneración de energía (por confirmar)",
-      "alt": "PV%"
+      "principal": "PV%",
+      "alt": "Regeneración de energía, cuando ya llegues al umbral de PV"
     },
     "substats": [
-      "Regeneración de energía",
       "PV%",
-      "ATQ%",
+      "PV",
+      "Prob. de crítico",
       "Daño crítico"
     ],
     "motoresW": [
       {
-        "es": "Iridescent Starsong (nombre ES por confirmar)",
+        "es": "Astraria iridiscente",
         "en": "Iridescent Starsong",
-        "nota": "Motor W exclusivo (insignia) de Robin; efecto y stats por confirmar",
+        "nota": "Insignia (S) · PV% de stat secundaria (12%-30%); +15% a los escudos que otorga y, al dar un escudo, +15% de daño de Laceración al equipo 20 s (hasta 30 s; una instancia por escuadrón); al lanzar un Aftershock, +8,5% de daño a todo el escuadrón 20 s (2 acumulaciones)",
         "best": true
+      },
+      {
+        "es": "Conejita semiazucarada",
+        "en": "Half-Sugar Bunny",
+        "nota": "S · PV% de stat secundaria; +0,46/s de regen. de energía y +10% de ATQ y +10% de PV máx. a todo el escuadrón (una instancia por escuadrón); el +30% de Daño crít de equipo exige activar un Ether Veil",
+        "best": false
+      },
+      {
+        "es": "Transmorfer original",
+        "en": "Original Transmorpher",
+        "nota": "Rango A · la mejor opción F2P: PV% de stat secundaria (10%-25%) y +8% de PV máx.; su bono de Impacto aporta poco en su rotación fuera de campo",
+        "best": false
       }
     ],
     "discos": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Sin guía de discos verificada al 11-dic-2026; elige según el rol del agente",
+        "es": "Conejo en el país de las maravillas ×4",
+        "en": "Bunny in Wonderland",
+        "nota": "Mejor set de buffbuff: 2pz +10% PV; 4pz, siendo Defensiva, al usar un EX o si cualquiera activa una Asistencia defensiva o evasiva, +6% de daño a todo el escuadrón 25 s, hasta 3 acumulaciones",
         "best": true
+      },
+      {
+        "es": "Fábula Yunkui ×2",
+        "en": "Yunkui Tales",
+        "nota": "Pareja del 4pz anterior: +10% PV (suman 20% de PV con el set de conejo)",
+        "best": false
+      },
+      {
+        "es": "Jazz oscilante ×4",
+        "en": "Swing Jazz",
+        "nota": "Opción temporal mientras no tengas el set de conejo: 2pz +20% Regen. de energía; 4pz +15% de daño a todo el escuadrón 12 s tras un Ataque en cadena o una Definitiva",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Soporte (preliminar)",
-        "agentes": "Alice Thymefield · Robin · Astra Yao",
+        "nombre": "Hipercarry Sunbringer",
+        "agentes": "Sunbringer · Roxy · Robin",
         "best": true
+      },
+      {
+        "nombre": "Con Norma",
+        "agentes": "Sunbringer · Norma · Robin"
+      },
+      {
+        "nombre": "Doble soporte",
+        "agentes": "Sunbringer · Robin · Rina"
+      },
+      {
+        "nombre": "Con Claret",
+        "agentes": "Claret · Robin · Roxy"
       }
     ],
     "bangbus": [
       {
-        "es": "Por confirmar",
-        "nota": "Sin comparativa de Bangbús verificada",
+        "es": "Sonambulabú",
+        "en": "Sleepwalkerboo",
+        "nota": "Primera opción de genshin-builds para el equipo Sunbringer · Roxy · Robin",
         "best": true
+      },
+      {
+        "es": "Ultra Jake",
+        "nota": "Con 1+ agente de Roscaelifer (Sunbringer y Roxy cuentan): energía al equipo",
+        "best": false
+      },
+      {
+        "es": "Sumobú",
+        "en": "Sumoboo",
+        "nota": "Opción A (gratis) · impacto/aturdimiento",
+        "best": false
+      },
+      {
+        "es": "Pom-Pom",
+        "nota": "En la lista de genshin-builds para ese equipo",
+        "best": false
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR (v3.4, 2-dic-2026; personaje del crossover con Honkai: Star Rail). Agente S Etérea de Defensa, de la facción Reino Desconocido. Según la wiki da <b>Escudo armónico</b> al equipo (con <b>Protección armónica</b> otorga un escudo especial que bloquea un golpe superior al escudo actual) y, al consumir <b>Accent Beat</b>, todo el equipo ignora un 20% de la DEF del objetivo durante 80 s; sus mindscapes añaden reducción de RES por <b>Aftershock</b>. Perfil de soporte; build y equipos por confirmar."
+    "consejo": "Agente S Etérea de Defensa del crossover con Honkai: Star Rail (v3.4), de la facción Reino Desconocido; según buffbuff se reclama gratis en el evento de inicio de sesión del crossover. Soporte fuera de campo que escala con <b>PV</b>: da <b>Escudo armónico</b> (hasta 12% de su PV inicial máx., 60 s) y quien lo recibe gana +20% de daño 20 s (Rousing Aria). Al salir del campo tras su Especial entra en <b>Backstage Concerto</b> (80 s): los ataques del resto activan sus Aftershocks, acumula <b>Starglow</b> (tope 160) y con 120 vuelve con «Moment of Starglow», que renueva los escudos y genera otro <b>Accent Beat</b>. Cada Accent Beat consumido hace que todo el escuadrón ignore 20% de la DEF del objetivo 80 s y sube el bono de DEF del Guardian Aria; ese bono empieza con más de 16.000 PV iniciales y llega al máximo con 26.000 (genshin-builds), por eso lleva PV% en las tres ranuras. Recupera 15 de energía cada vez que se causa Maim, así que brilla con Armeros (Sunbringer, Claret). Con otro Armero o Aturdidor en el equipo empieza con 3.000 decibelios y da hasta 800 de ATQ a los Aturdidores aliados. Rotación (buffbuff): abre con la Definitiva para obtener un Accent Beat, pasa al carry con una Asistencia rápida y vuelve a entrar cuando llegue a 120 de Starglow. Builds de buffbuff (27-nov-2026) y datos del kit de genshin-builds y la wiki; genshin-builds y genshin.gg todavía no publican recomendaciones de build para ella."
   }
 ];

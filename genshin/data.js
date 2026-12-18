@@ -1,6 +1,6 @@
 // ============================================================
-//  Genshin Guía rápida — datos de personajes (Genshin Impact 7.2)
-//  129 personajes (Viajero ×7 variantes). Actualizado 11-dic-2026: v7.2 Mitya y Valeri (fichas parciales). Vesna y Vodyanitsa (v7.1) siguen parciales.
+//  Genshin Guía rápida — datos de personajes (Genshin Impact 7.3)
+//  131 personajes (Viajero ×7 variantes). Actualizado 18-dic-2026: v7.3 con Anastasia (la Zarina) y Dánica, builds de lanzamiento (buffbuff y guías de prensa). Mitya, Valeri, Vesna y Vodyanitsa ya con build completa.
 // ============================================================
 const CHARACTERS = [
   {
@@ -11540,79 +11540,96 @@ const CHARACTERS = [
   },
   {
     "id": "vesna",
-    "estado": "parcial",
+    "estado": "completo",
     "arena": {
-      "principal": "ATQ% (por confirmar)",
+      "principal": "ATQ%",
       "alt": "Maestría Elemental"
     },
     "caliz": {
-      "principal": "Bonificación de Daño Anemo (por confirmar)",
-      "alt": "ATQ%"
+      "principal": "ATQ%",
+      "alt": "Bonificación de Daño Anemo"
     },
     "tiara": {
-      "principal": "Daño CRIT / Prob. CRIT (por confirmar)",
+      "principal": "Prob. CRIT / Daño CRIT",
       "alt": "ATQ%"
     },
     "substats": [
       "Prob. CRIT",
       "Daño CRIT",
       "ATQ%",
+      "Recarga de Energía",
       "Maestría Elemental"
     ],
-    "setPrincipal": "Por confirmar",
+    "setPrincipal": "Testimonio Escarlata",
     "sets": [
       {
-        "es": "Por confirmar",
-        "en": "TBD (set 7.1 / Stellar Swirl)",
-        "nota": "El kit no está publicado en la wiki ni en genshin-builds/KQM al 17-sep-2026; su arma insignia potencia el daño de Torbellino Estelar, así que el set BiS será uno orientado a Fulgor Estelar/Anemo (por confirmar)",
+        "es": "Testimonio Escarlata",
+        "en": "Scarlet Proof",
+        "nota": "BiS 4 piezas (genshin-builds y genshin.gg): 2 piezas ATQ +18%; 4 piezas: tras provocar Torbellino Estelar, +16% de Prob. CRIT y +40% de daño de esa reacción 10 s",
         "best": true
+      },
+      {
+        "es": "Día de los Vientos Alzantes",
+        "en": "A Day Carved From Rising Winds",
+        "nota": "Segunda en genshin.gg: +18% de ATQ con 2 piezas y +25% de ATQ 6 s con 4 piezas (más Prob. CRIT con la Tarea de la Bruja completada)",
+        "best": false
       },
       {
         "es": "Sombra Verde Esmeralda",
         "en": "Viridescent Venerer",
-        "nota": "Opción de respaldo típica de Anemo (baja la RES elemental con Torbellino); pendiente de confirmar si le conviene como DPS",
-        "best": false
-      },
-      {
-        "es": "Corazón Forjado",
-        "en": "Heart of the Furnace",
-        "nota": "Candidato si su daño principal es de Fulgor Estelar (Torbellino Estelar); por confirmar",
+        "nota": "Cuando el equipo carece de reducción de RES: sube el daño de Torbellino y Torbellino Estelar y baja un 40% la RES Cryo enemiga",
         "best": false
       }
     ],
     "armas": [
       {
-        "es": "Beyond the Chrysalis (nombre ES por confirmar)",
+        "es": "Allende la Crisálida",
         "en": "Beyond the Chrysalis",
-        "nota": "Arma insignia 5★ (Espada, Daño CRIT, sale el 23-sep-2026): al usar Habilidad/Estallido alterna +56% Daño CRIT, +36% daño de Torbellino Estelar y recarga de Energía; se reinicia al salir del campo (indica DPS en campo)",
+        "nota": "Arma insignia (Espada 5★, Daño CRIT 44,1%): ciclo de efectos al usar Habilidad o Estallido (+56% de Daño CRIT, +36% de daño de Torbellino Estelar o 5 de Energía). Primera en ambas guías",
         "best": true
       },
       {
-        "es": "Juramento por la Libertad",
-        "en": "Freedom-Sworn",
-        "nota": "Alternativa 5★ Anemo-friendly (Maestría, buff de equipo al reaccionar); pendiente de confirmar sus escalados",
+        "es": "Pluma Invernal Lagoblanco",
+        "en": "Whitelake Frostfeather",
+        "nota": "Arma de Odette y segunda en ambas guías: ATQ acumulable con la Habilidad y, con 3 cargas, +50% de Daño CRIT de Fulgor Estelar y 4 de Energía",
         "best": false
       },
       {
-        "es": "New Bough (nombre ES por confirmar)",
-        "en": "New Bough",
-        "nota": "4★ nueva del gachapón 7.1 (Daño CRIT): ATQ y Maestría tras la Habilidad, y en estado Fulgor Estelar +8% daño de Fulgor Estelar. Como F2P, Espina de Hierro (Iron Sting) es la forjable de respaldo; por confirmar",
+        "es": "Fulgor Cerúleo",
+        "en": "Azurelight",
+        "nota": "Alternativa 5★ con Prob. CRIT y mucho ATQ tras la Habilidad (+24%, más +24% y +40% de Daño CRIT a 0 de Energía)",
+        "best": false
+      },
+      {
+        "es": "Fuente de Ignición",
+        "en": "Emberwell",
+        "nota": "Mejor opción F2P forjable (Maestría Elemental): las reacciones dan +16% de ATQ y +16% de daño de Fulgor Estelar, incluso fuera de campo",
         "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Torbellino Estelar (preliminar)",
+        "nombre": "Torbellino Estelar (hypercarry)",
         "agentes": [
           "Vesna",
           "Odette",
-          "Viajero (Cryo)",
-          "Faruzan"
+          "Vodyanitsa",
+          "Viajero (Cryo)"
         ],
         "best": true
+      },
+      {
+        "nombre": "Torbellino Estelar con Qiqi",
+        "agentes": [
+          "Vesna",
+          "Odette",
+          "Vodyanitsa",
+          "Qiqi"
+        ],
+        "best": false
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR: sale en la versión 7.1 (23 sep 2026), Fase 1, gachapón 'When Warm Winds Cavort'. 5★ Anemo de Espada, comandante de la Druzhna. Su kit oficial aún no está publicado en las fuentes consultadas; lo que se sabe por su arma insignia es que gana Daño CRIT y daño de Torbellino Estelar al usar Habilidad/Estallido y pierde el efecto al salir del campo, lo que apunta a DPS Anemo en campo con Odette como habilitadora de Torbellino Estelar. Stats, sets y prioridad de talentos por confirmar.",
+    "consejo": "Lanzada en la versión 7.1 (23 sep 2026), Fase 1. 5★ Anemo de Espada, DPS principal de Torbellino Estelar. Su Habilidad la pone en modo «Armada para la acción» (Armed for Action): con ataques normales, cargados y descendentes invoca Plumas de Tormenta y recupera Esencia de Espada (Sword Essence), que gasta en la Habilidad especial «Espada del Viento» (Windborne Sword) (sube de nivel 1 a 3 en cada uso y a partir del nivel 2 invoca Hojas Espirituales; con Torbellino Estelar activo, esas Hojas cuentan como daño de Torbellino Estelar). Su Estallido también da Esencia. Solo encaja en equipos de Torbellino Estelar: necesita a Odette (o al Viajero Cryo) para convertir el Torbellino Cryo, y brilla con Vodyanitsa. Metas (genshin-builds): 2.000–3.000 de ATQ, ~100–135% de Recarga de Energía, 50–60% de Prob. CRIT y 180%+ de Daño CRIT; ATQ% en arena y cáliz (mejor que Daño Anemo). Talentos: Habilidad > Estallido > Ataque normal. Fuentes: genshin-builds y genshin.gg.",
     "ficha": {
       "nombreCompleto": "Vesna Strivozha",
       "faccion": "Druzhna (Snezhnaya)",
@@ -11628,79 +11645,111 @@ const CHARACTERS = [
   },
   {
     "id": "vodyanitsa",
-    "estado": "parcial",
+    "estado": "completo",
     "arena": {
-      "principal": "PV% (por confirmar)",
-      "alt": "Recarga de Energía"
+      "principal": "PV%",
+      "alt": "Recarga de Energía (solo si usas el Estallido)"
     },
     "caliz": {
-      "principal": "PV% (por confirmar)",
+      "principal": "PV%",
       "alt": "Bonificación de Daño Hydro"
     },
     "tiara": {
-      "principal": "Bonificación de Curación / PV% (por confirmar)",
-      "alt": "Prob. CRIT"
+      "principal": "PV%",
+      "alt": "Bonificación de Curación"
     },
     "substats": [
       "PV%",
-      "Recarga de Energía",
       "PV",
+      "Recarga de Energía",
       "Prob. CRIT"
     ],
-    "setPrincipal": "Por confirmar",
+    "setPrincipal": "Tenacidad de la Geoarmada",
     "sets": [
-      {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "El kit no está publicado en la wiki ni en genshin-builds/KQM al 17-sep-2026; su arma insignia escala con PV máx. y curación, así que el BiS será un set de soporte/sanador (por confirmar)",
-        "best": true
-      },
       {
         "es": "Tenacidad de la Geoarmada",
         "en": "Tenacity of the Millelith",
-        "nota": "Candidato de soporte (PV% 2pz, +20% ATQ al equipo si su Habilidad golpea); por confirmar",
+        "nota": "Mejor set de soporte en equipos que escalan con ATQ (KQM y genshin-builds): 2 piezas PV +20% (ayuda a su A4 y C1) y 4 piezas +20% de ATQ al equipo cuando la Habilidad golpea, incluso fuera de campo",
+        "best": true
+      },
+      {
+        "es": "Fulgor de Vurukasha",
+        "en": "Vourukasha's Glow",
+        "nota": "2 piezas de Tenacidad de la Geoarmada + 2 de Fulgor de Vurukasha: sacrifica el +20% de ATQ por más PV propio; preferible en equipos cuyo DPS no escala con ATQ (Neuvillette, Mizuki)",
         "best": false
       },
       {
-        "es": "Corazón Forjado",
-        "en": "Heart of the Furnace",
-        "nota": "Candidato si participa en equipos de Fulgor Estelar (su arma menciona Congelación y Torbellino Estelar); por confirmar",
+        "es": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "en": "Scroll of the Hero of Cinder City",
+        "nota": "4 piezas alternativas (KQM) si otro compañero ya lleva Tenacidad de la Geoarmada; activa su pasiva con Congelación",
+        "best": false
+      },
+      {
+        "es": "Petra Arcaica",
+        "en": "Archaic Petra",
+        "nota": "En equipos con Geo, 4 piezas de Petra Arcaica y recoger fragmentos de Cristalización dan un bono de daño al equipo; puede ser su mejor set en esos equipos",
         "best": false
       }
     ],
     "armas": [
       {
-        "es": "Hymn of the Maelstrom (nombre ES por confirmar)",
+        "es": "Himno del Vórtice",
         "en": "Hymn of the Maelstrom",
-        "nota": "Arma insignia 5★ (Catalizador, PV%, sale el 23-sep-2026): +Bonif. de Curación, y al curar sube su PV máx. y da ATQ al personaje activo según su PV sobre 40.000 (hasta +8%, 3 cargas); el buff crece +75% tras Congelación o Torbellino Estelar. Funciona off-field",
+        "nota": "Arma insignia y BiS por poco margen (Catalizador 5★, PV% 66,2%): al curar, +4% de PV máx. y +0,4% de ATQ al personaje activo por cada 1.000 de PV sobre 40.000 (hasta 8% por carga, 3 cargas); ×1,75 tras Congelación o Torbellino Estelar, hasta 42% de ATQ con ~60.000 PV",
         "best": true
       },
       {
-        "es": "Pergamino Celestial",
-        "en": "Skyward Atlas",
-        "nota": "Alternativa 5★ genérica (ATQ%) hasta conocer sus escalados; si escala con PV, Cuentos de Cazadores de Dragones (4★) puede ser mejor. Por confirmar",
+        "es": "Emocionantes Cuentos de Cazadragones",
+        "en": "Thrilling Tales of Dragon Slayers",
+        "nota": "Opción F2P por defecto (3★, PV%): +24% de ATQ al siguiente personaje que entra (1 vez cada 20 s); con rotaciones de 20 s o más rivaliza con el arma insignia si el DPS escala con ATQ",
         "best": false
       },
       {
         "es": "Prototipo Ámbar",
         "en": "Prototype Amber",
-        "nota": "Mejor 4★ F2P probable si es sanadora (forjable: PV%, cura y regenera Energía tras el Estallido). Winter's Heavy Heart (4★ nueva 7.1, nombre ES por confirmar) da Maestría/ATQ por aliados Cryo/Electro. Por confirmar",
+        "nota": "4★ forjable: más PV para su A4 y curación al equipo tras el Estallido; sirve cuando quieres usar el Estallido en cada rotación en equipos Hydro",
+        "best": false
+      },
+      {
+        "es": "Cuerno Veteazulado",
+        "en": "Ash-Graven Drinking Horn",
+        "nota": "4★ de evento (PV%): un golpe de daño Físico igual al 40% de su PV máx.; útil para daño extra cuando la pasiva del Prototipo Ámbar no aporta",
         "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Soporte Hydro Estelar (preliminar)",
+        "nombre": "Torbellino Estelar (Vesna)",
         "agentes": [
-          "Vodyanitsa",
-          "Odette",
           "Vesna",
-          "Faruzan"
+          "Odette",
+          "Vodyanitsa",
+          "Viajero (Cryo)"
         ],
         "best": true
+      },
+      {
+        "nombre": "Congelación pura (Skirk)",
+        "agentes": [
+          "Skirk",
+          "Escoffier",
+          "Furina",
+          "Vodyanitsa"
+        ],
+        "best": false
+      },
+      {
+        "nombre": "Fulgor Estelar (Sandrone)",
+        "agentes": [
+          "Sandrone",
+          "Odette",
+          "Aliosha",
+          "Vodyanitsa"
+        ],
+        "best": false
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR: sale en la versión 7.1 (23 sep 2026), Fase 1, gachapón 'Surging Ballad'. 5★ Hydro de Catalizador, prima donna de la Compañía Korolevskiy. Su kit oficial aún no está publicado en las fuentes consultadas; su arma insignia (PV%, Bonif. de Curación, buff de ATQ al activo por PV máx. y sinergia con Congelación/Torbellino Estelar) apunta a sanadora/buffer que escala con PV. Stats, sets, equipos y prioridad de talentos por confirmar.",
+    "consejo": "Lanzada en la versión 7.1 (23 sep 2026), Fase 1. 5★ Hydro de Catalizador: sanadora y soporte que reúne todo su apoyo en la Habilidad (Rechitativ: Sonorous Dawn): invoca el Cuerno del Llamado de la Primavera (Horn of Spring’s Call), que ataca cada 3 s, baja la RES Hydro y Cryo, da resistencia a interrupción y cura al activo cada 1,5 s; además suma cargas de «Voz Principal» (Lead Vocal) y «Coro» (Chorus) que suben el daño Hydro, Cryo y de Torbellino Estelar del equipo, y con el Torbellino Estelar baja la RES Anemo. Todo su kit escala con PV, así que PV% en los tres atributos y acumula PV hacia ~65.000 para maximizar su A4. El Estallido es opcional (KQM suele omitirlo salvo en equipos Hydro): construye Recarga de Energía solo si lo vas a usar. Talentos: Habilidad > Estallido > Ataque normal. Fuentes: KQM (guía rápida actualizada a la 7.1), genshin-builds y la wiki oficial.",
     "ficha": {
       "nombreCompleto": "Vodyanitsa",
       "faccion": "Compañía Korolevskiy / Rókot (Snezhnaya)",
@@ -11713,58 +11762,108 @@ const CHARACTERS = [
     "rareza": "5",
     "faccion": "Snezhnaya",
     "version": "7.1"
-  },
+  },
   {
     "id": "mitya",
-    "estado": "parcial",
+    "estado": "completo",
     "arena": {
-      "principal": "Maestría Elemental (por confirmar)",
-      "alt": "ATQ%"
+      "principal": "Maestría Elemental",
+      "alt": "Recarga de Energía (si no tienes C1)"
     },
     "caliz": {
-      "principal": "Maestría Elemental (por confirmar)",
+      "principal": "Maestría Elemental",
       "alt": "Bonificación de Daño Electro"
     },
     "tiara": {
-      "principal": "Prob. CRIT / Daño CRIT (por confirmar)",
-      "alt": "Maestría Elemental"
+      "principal": "Prob. CRIT / Daño CRIT",
+      "alt": "—"
     },
     "substats": [
-      "Maestría Elemental",
-      "Recarga de Energía",
       "Prob. CRIT",
-      "Daño CRIT"
+      "Daño CRIT",
+      "Maestría Elemental",
+      "Recarga de Energía"
     ],
-    "setPrincipal": "Por confirmar",
+    "setPrincipal": "Desilusión Congelada en las Sombras",
     "sets": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Kit publicado en la wiki el 4-nov-2026 (v7.2) pero sin guía de build verificada; su Habilidad sube la Maestría Elemental de todo el equipo según sus Balizas de Gradiente, así que la Maestría Elemental parece clave. Set por confirmar",
+        "es": "Desilusión Congelada en las Sombras",
+        "en": "Disenchantment in Deep Shadow",
+        "nota": "4 piezas: +40% de daño de Conducción Estelar (+80% de Superconducción) y +16% de Prob. CRIT contra enemigos con esos estados; 2 piezas: ATQ +18%. La pone primera genshin.gg y la llevan los equipos de Conducción Estelar de genshin-builds",
         "best": true
+      },
+      {
+        "es": "Sueños Áureos",
+        "en": "Gilded Dreams",
+        "nota": "Primera opción de genshin-builds: 2 piezas +80 de Maestría; 4 piezas, tras una reacción, +50 de Maestría por cada aliado de otro elemento y +14% de ATQ por cada aliado del mismo (máx. 3 de cada). Mejor si quieres más Maestría que bono de Conducción Estelar",
+        "best": false
+      },
+      {
+        "es": "Farándula del Errante",
+        "en": "Wanderer's Troupe",
+        "nota": "Solución temporal: 2 piezas de Farándula del Errante + 2 de Sueños Áureos (+160 de Maestría en total) hasta completar un 4 piezas",
+        "best": false
       }
     ],
     "armas": [
       {
-        "es": "Arma insignia por confirmar",
-        "en": "Signature weapon (TBA)",
-        "nota": "Catalizador 5★ de su banner; no verificada en la wiki al 11-dic-2026",
+        "es": "Edicto Selloastral",
+        "en": "Starsealed Edict",
+        "nota": "Arma insignia (Catalizador 5★, Daño CRIT 88,2% a nivel 90): +24% de Daño CRIT; al usar la Habilidad da +48 de Maestría 20 s y hasta 3 cargas de +24 más cuando un aliado provoca reacciones; las cargas también suben su Daño CRIT de Conducción Estelar. Primera en genshin-builds y genshin.gg",
         "best": true
+      },
+      {
+        "es": "Relicario de la Verdad",
+        "en": "Reliquary of Truth",
+        "nota": "Segunda en ambas guías (5★ gacha): +8% de Prob. CRIT y +80 de Maestría tras la Habilidad. Su bono de Daño CRIT depende de daño de Floración Lunar, que Mitya no hace, así que rinde sobre todo por sus estadísticas",
+        "best": false
+      },
+      {
+        "es": "Corazón del Invierno",
+        "en": "Winter's Heavy Heart",
+        "nota": "Opción 4★ fuerte para este equipo (Catalizador, Daño CRIT): +24 de Maestría por cada aliado Cryo y +4,8% de ATQ por cada aliado Electro, justo lo que lleva un equipo de Conducción Estelar",
+        "best": false
+      },
+      {
+        "es": "Laúd de la Luz Celestial",
+        "en": "Etherlight Spindlelute",
+        "nota": "Opción accesible (4★ forjable en evento, Recarga de Energía; la recomienda genshin-builds): +100 de Maestría 20 s tras la Habilidad a R1; resuelve la Recarga de Energía antes de C1",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Conducción Estelar (preliminar)",
+        "nombre": "Conducción Estelar (Sandrone)",
         "agentes": [
-          "Mitya",
-          "Nahida",
           "Sandrone",
-          "Faruzan"
+          "Mitya",
+          "Odette",
+          "Aliosha"
         ],
         "best": true
+      },
+      {
+        "nombre": "Conducción Estelar (Cyno)",
+        "agentes": [
+          "Cyno",
+          "Mitya",
+          "Odette",
+          "Aliosha"
+        ],
+        "best": false
+      },
+      {
+        "nombre": "Con Valeri como soporte",
+        "agentes": [
+          "Cyno",
+          "Mitya",
+          "Odette",
+          "Valeri"
+        ],
+        "best": false
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR (v7.2, 4-nov-2026, banner «Myriad Patterns Unfold»). 5★ Electro de Catalizador, científico de la Comisión Energética Real de Snezhnaya. Según la wiki: hace que las reacciones de Superconducción del equipo pasen a ser Conducción Estelar y, en vez de Prismas Estelares, crea Balizas de Gradiente que él recoge para transformar un área mayor en Campo de Polar. Su Habilidad invoca un Núcleo de Estado Estable que da daño Electro continuo y sube la Maestría Elemental del equipo según sus Balizas; con la Habilidad mantenida lanza un Ataque Cargado especial consumiendo Balizas. Stats, sets y equipos por confirmar con guías verificadas.",
+    "consejo": "Lanzado en la versión 7.2 (4 nov 2026). 5★ Electro de Catalizador con dos formas de jugarlo: DPS principal en campo o sub-DPS fuera de campo estilo Yae Miko. Con él en el equipo, Superconducción pasa a ser Conducción Estelar y sus Balizas de Gradiente (Gradient Beacons) amplían el Campo de Polar; además suma +0,028% de daño base de Conducción Estelar al equipo por punto de Maestría (máx. +14%). Habilidad tocada: Núcleo de Estado Estable (daño Electro continuo y +30 de Maestría al equipo por Baliza); mantenida: Núcleo Sobrecargado y Ataque Cargado especial que gasta Balizas. Metas (genshin-builds): 400–500 de Maestría, 60–70% de Prob. CRIT y 200%+ de Daño CRIT. Talentos: Ataque normal > Estallido > Habilidad como DPS en campo; si lo usas fuera de campo, la Habilidad pasa a ser su daño principal. C1 elimina casi toda la necesidad de Recarga de Energía (+10 de Energía al crear una Baliza, 1 vez cada 8 s) y suma +40% de Daño CRIT al personaje activo; C2 baja 20% la RES Cryo y Electro del enemigo y da Maestría al equipo. Fuentes: genshin-builds, genshin.gg y la wiki oficial.",
     "ficha": {
       "nombreCompleto": "Mitya",
       "faccion": "Comisión Energética Real de Snezhnaya",
@@ -11780,53 +11879,84 @@ const CHARACTERS = [
   },
   {
     "id": "valeri",
-    "estado": "parcial",
+    "estado": "completo",
     "arena": {
-      "principal": "ATQ% (por confirmar)",
+      "principal": "ATQ%",
       "alt": "Recarga de Energía"
     },
     "caliz": {
-      "principal": "ATQ% / PV% (por confirmar)",
+      "principal": "ATQ%",
       "alt": "Bonificación de Daño Electro"
     },
     "tiara": {
-      "principal": "Prob. CRIT (por confirmar)",
-      "alt": "ATQ%"
+      "principal": "ATQ%",
+      "alt": "Prob. CRIT"
     },
     "substats": [
-      "Recarga de Energía",
       "ATQ%",
-      "Prob. CRIT",
-      "Daño CRIT"
+      "ATQ",
+      "Recarga de Energía"
     ],
-    "setPrincipal": "Por confirmar",
+    "setPrincipal": "Día de los Vientos Alzantes",
     "sets": [
       {
-        "es": "Por confirmar",
-        "en": "TBD",
-        "nota": "Soporte Electro con escudo; la wiki no publica aún guía de build. Set por confirmar",
+        "es": "Día de los Vientos Alzantes",
+        "en": "A Day Carved From Rising Winds",
+        "nota": "BiS 4 piezas (genshin-builds): 2 piezas ATQ +18%; 4 piezas: tras golpear con ataque normal, cargado, Habilidad o Estallido, +25% de ATQ 6 s (también fuera de campo). Su escudo y su daño escalan con ATQ",
         "best": true
+      },
+      {
+        "es": "Corazón Forjado",
+        "en": "Heart of the Furnace",
+        "nota": "Alternativa 4 piezas en equipos de Conducción Estelar cuando no hay un soporte Estelar (Odette) que ya la lleve: da bono de daño de Fulgor Estelar al equipo",
+        "best": false
+      },
+      {
+        "es": "Final del Gladiador",
+        "en": "Gladiator's Finale",
+        "nota": "2 piezas de Final del Gladiador + 2 de Reminiscencia de Shimenawa = +36% de ATQ; combinación sencilla para empezar o sin set de 4 piezas",
+        "best": false
       }
     ],
     "armas": [
       {
-        "es": "Por confirmar",
-        "en": "TBA",
-        "nota": "Espada 4★; arma recomendada por confirmar",
+        "es": "Rompemontañas",
+        "en": "Summit Shaper",
+        "nota": "Mejor opción (5★ gacha, ATQ%): +20% de Fuerza de Escudo y +4% de ATQ por golpe (máx. 5 cargas), que se duplica mientras está protegido por un escudo; encaja con su Escudo Sobrecargado",
         "best": true
+      },
+      {
+        "es": "Aquila Favonia",
+        "en": "Aquila Favonia",
+        "nota": "Alternativa 5★ de stats puros (ATQ base alto y Bonif. de Daño Físico), la más equipada por la comunidad según genshin-builds",
+        "best": false
+      },
+      {
+        "es": "Calamidad de Eshu",
+        "en": "Calamity of Eshu",
+        "nota": "Opción 4★ de ATQ%: con un escudo activo, +20% de daño de ataque normal/cargado y +8% de Prob. CRIT; sube el daño de su Ataque Cargado especial",
+        "best": false
+      },
+      {
+        "es": "Réquiem Abisal",
+        "en": "Finale of the Deep",
+        "nota": "4★ forjable (F2P), ATQ%: +12% de ATQ tras la Habilidad y un Vínculo de Vida que puede dar hasta 150 de ATQ plano",
+        "best": false
       }
     ],
     "equipos": [
       {
-        "nombre": "Soporte Electro (preliminar)",
+        "nombre": "Conducción Estelar (Cyno)",
         "agentes": [
-          "Valeri",
-          "Mitya"
+          "Cyno",
+          "Mitya",
+          "Odette",
+          "Valeri"
         ],
         "best": true
       }
     ],
-    "consejo": "ENTRADA PRELIMINAR (v7.2, 4-nov-2026). 4★ Electro de Espada, comandante del Batallón de Asignaciones Especiales (Fatui) encargado de cuidar a Mitya. Según la wiki es soporte: su Habilidad lo lanza hacia delante, despliega un Escudo Supercargado y le da Impulso de Impacto; con él lanza un Ataque Cargado especial que da bonificaciones relacionadas con Electro al equipo, consumibles para subir el daño del personaje activo. Build por confirmar.",
+    "consejo": "Lanzado en la versión 7.2 (4 nov 2026). 4★ Electro de Espada, soporte con escudo: su Habilidad lo lanza al frente, despliega un Escudo Sobrecargado (su absorción escala con ATQ y tiene 250% de eficacia contra daño Electro) y le da Impulso de Impacto; con 40 o más puede gastarlo en un Ataque Cargado especial que da bonificaciones Electro al equipo y que el personaje activo consume para subir su daño. Su pasiva A4 convierte cada punto de Impulso gastado en +0,9% de su ATQ de daño dentro del Campo de Polar (+0,3% fuera). Todo escala con ATQ, así que ATQ% en los tres atributos y 2.800+ de ATQ (genshin-builds). La Recarga de Energía solo si quieres lanzar el Estallido en cada rotación (160–180%). Talentos: Ataque normal > Habilidad > Estallido (el Ataque Cargado especial se sube con el ataque normal). Fuente de los datos: genshin-builds y genshin.gg (kit); no hay guía de KQM todavía.",
     "ficha": {
       "nombreCompleto": "Valeriy Ivanovich Denisov",
       "faccion": "Fatui · Batallón de Asignaciones Especiales",
@@ -11839,5 +11969,304 @@ const CHARACTERS = [
     "rareza": "4",
     "faccion": "Snezhnaya",
     "version": "7.2"
+  },
+  {
+    "id": "danica",
+    "nombre": "Dánica",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Mandoble",
+    "version": "7.3",
+    "estado": "completo",
+    "arena": {
+      "principal": "ATQ%",
+      "alt": "Recarga de Energía (de apoyo, si no llegas a 160%+)"
+    },
+    "caliz": {
+      "principal": "ATQ%",
+      "alt": "—"
+    },
+    "tiara": {
+      "principal": "ATQ%",
+      "alt": "Prob. CRIT / Daño CRIT (si la juegas de DPS)"
+    },
+    "substats": [
+      "Recarga de Energía",
+      "ATQ%",
+      "Prob. CRIT",
+      "Daño CRIT"
+    ],
+    "setPrincipal": "Corazón Forjado",
+    "sets": [
+      {
+        "es": "Corazón Forjado",
+        "en": "Heart of the Furnace",
+        "nota": "Mejor set de apoyo si ningún compañero lo lleva: 2 piezas ATQ +18%; 4 piezas, al provocar o infligir daño de reacción Estelar, +12% de ATQ 12 s al portador y +50% de daño de reacción Estelar al equipo (funciona fuera de campo; los bonos iguales no se acumulan)",
+        "best": true
+      },
+      {
+        "es": "Tenacidad de la Geoarmada",
+        "en": "Tenacity of the Millelith",
+        "nota": "Mejor set de escudo: 4 piezas, los golpes de Habilidad dan al equipo +20% de ATQ y +30% de Fuerza de Escudo 3 s (cada 0,5 s, también fuera de campo); su Ancla de Tormenta mantiene el efecto",
+        "best": false
+      },
+      {
+        "es": "Ritual Antiguo de la Nobleza",
+        "en": "Noblesse Oblige",
+        "nota": "Alternativa de apoyo si otro lleva Corazón Forjado: +20% de ATQ al equipo 12 s tras el Estallido",
+        "best": false
+      },
+      {
+        "es": "Desilusión Congelada en las Sombras",
+        "en": "Disenchantment in Deep Shadow",
+        "nota": "Mejor set para jugarla de DPS en campo (forma Cleaner): +18% de ATQ, +40% de daño de Conducción Estelar y +16% de Prob. CRIT contra enemigos con Superconducción o Conducción Estelar",
+        "best": false
+      }
+    ],
+    "armas": [
+      {
+        "es": "Marea de la Primavera",
+        "en": "Torrents of Spring",
+        "nota": "Arma insignia (Mandoble 5★, ATQ 16,5%): +16% de ATQ y +20% de daño de reacción de Conducción Estelar 15 s al personaje activo; con la reacción, otro +16% de ATQ y +20% más (32% de ATQ y 40% de daño en total). Funciona fuera de campo. La mejor para ambos roles",
+        "best": true
+      },
+      {
+        "es": "Superespada Mágica Suprema",
+        "en": "Ultimate Overlord's Mega Magic Sword",
+        "nota": "Alternativa 4★ de apoyo (Recarga de Energía 30,6%): hasta 48% de ATQ a R5 tras las misiones de Melusina",
+        "best": false
+      },
+      {
+        "es": "Blazing Lionfang",
+        "en": "Blazing Lionfang",
+        "nota": "Opción gratis del evento 7.3 (4★, Recarga de Energía 45,9%): hasta 40% de ATQ a R5 tras 5 s fuera de campo, justo lo que hace en su rotación de apoyo",
+        "best": false
+      },
+      {
+        "es": "Gran Espada de Favonius",
+        "en": "Favonius Greatsword",
+        "nota": "Alternativa 4★ para cargar Energía (Recarga 61,3%) a costa de menos ATQ base y por tanto menos escudo",
+        "best": false
+      },
+      {
+        "es": "Lápida del Lobo",
+        "en": "Wolf's Gravestone",
+        "nota": "Alternativa 5★ de apoyo (ATQ 49,6%): +20% de ATQ a R1 y +40% de ATQ al equipo al golpear enemigos bajo 30% de PV",
+        "best": false
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Conducción Estelar (Anastasia)",
+        "agentes": [
+          "Anastasia",
+          "Dánica",
+          "Yae Miko",
+          "Odette"
+        ],
+        "best": true
+      },
+      {
+        "nombre": "Con Mitya",
+        "agentes": [
+          "Anastasia",
+          "Dánica",
+          "Mitya",
+          "Odette"
+        ],
+        "best": false
+      },
+      {
+        "nombre": "Conducción Estelar (Sandrone)",
+        "agentes": [
+          "Sandrone",
+          "Dánica",
+          "Yae Miko",
+          "Odette"
+        ],
+        "best": false
+      },
+      {
+        "nombre": "Conducción Estelar (Cyno)",
+        "agentes": [
+          "Cyno",
+          "Dánica",
+          "Yae Miko",
+          "Odette"
+        ],
+        "best": false
+      },
+      {
+        "nombre": "Accesible (Viajero Cryo)",
+        "agentes": [
+          "Viajero (Cryo)",
+          "Dánica",
+          "Aliosha",
+          "Diona"
+        ],
+        "best": false
+      }
+    ],
+    "consejo": "Lanzada en la versión 7.3 (16 dic 2026). 5★ Electro de Mandoble, jefa de las criadas del Palacio de Zapolyarny, con dos formas: apoyo con escudo (Royal Guard) o DPS en campo (Cleaner). Su Habilidad crea un Ancla de Tormenta que sigue al personaje activo y, fuera de campo, hace daño Electro de área cuando los aliados golpean con Electro o Cryo (cada 1,5 s); con ello llena «Will to Cleanse». Al volver a ella con el recurso lleno se activa «Will to Protect»: escudo Royal Aegis y buff de ATQ del Estallido. Reduce la RES Electro y Cryo del enemigo. De apoyo: Estallido > Habilidad, ATQ de 3.000–4.000 en combate y 160–250% de Recarga; de DPS: Habilidad > Estallido, ATQ de 2.300–2.400 y 120–130% de Recarga. Rotación de apoyo: Habilidad → ataques de los aliados → volver a ella (escudo) → Estallido → DPS. C1 es un buen punto de parada como apoyo. Datos de buffbuff y de las guías de lanzamiento; genshin-builds y KQM aún no la tienen.",
+    "ficha": {
+      "nombreCompleto": "Danica Postelnitskaya",
+      "faccion": "Palacio de Zapolyarny",
+      "desc": "«Sombra Asistente del Palacio Invernal»: jefa de las criadas de la corte del Palacio de Zapolyarny. Protege a sus compañeros desde fuera de campo o toma el mando con su enorme Ancla de Tormenta.",
+      "img": "../assets/genshin/Danica_Card.png"
+    }
+  },
+  {
+    "id": "anastasya",
+    "nombre": "Anastasia",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Arco",
+    "version": "7.3",
+    "estado": "completo",
+    "arena": {
+      "principal": "ATQ%",
+      "alt": "Recarga de Energía (de apoyo)"
+    },
+    "caliz": {
+      "principal": "ATQ%",
+      "alt": "—"
+    },
+    "tiara": {
+      "principal": "Prob. CRIT / Daño CRIT",
+      "alt": "—"
+    },
+    "substats": [
+      "Recarga de Energía",
+      "Prob. CRIT",
+      "Daño CRIT",
+      "ATQ%",
+      "Maestría Elemental"
+    ],
+    "setPrincipal": "Advenimiento de una Época",
+    "sets": [
+      {
+        "es": "Advenimiento de una Época",
+        "en": "Epochal Advent",
+        "nota": "Mejor set general de DPS (nuevo en 7.3): 2 piezas ATQ +18%; 4 piezas, ataques normales, Habilidad y Estallido generan Fulgores Estelares (máx. 2) que dan +20% de Prob. CRIT al daño Cryo y +20% más al daño de Fulgor Estelar; no se gastan fuera de campo",
+        "best": true
+      },
+      {
+        "es": "Corazón Forjado",
+        "en": "Heart of the Furnace",
+        "nota": "Mejor set de apoyo en modo Amor: +12% de ATQ y +50% de daño de Fulgor Estelar al equipo; si otro lo lleva, usa Tenacidad de la Geoarmada o Advenimiento de una Época",
+        "best": false
+      },
+      {
+        "es": "Desilusión Congelada en las Sombras",
+        "en": "Disenchantment in Deep Shadow",
+        "nota": "Alternativa de Conducción Estelar de DPS: +18% de ATQ, +40% de daño de Conducción Estelar y +16% de Prob. CRIT condicional; rinde a la par o algo mejor con más inversión",
+        "best": false
+      },
+      {
+        "es": "Tenacidad de la Geoarmada",
+        "en": "Tenacity of the Millelith",
+        "nota": "Opción de apoyo: sus golpes de Habilidad mantienen +20% de ATQ al equipo",
+        "best": false
+      }
+    ],
+    "armas": [
+      {
+        "es": "Alba Argéntea",
+        "en": "Silverdawn",
+        "nota": "Arma insignia (Arco 5★) y primera opción de varias guías para DPS en campo",
+        "best": true
+      },
+      {
+        "es": "El Amanecer de la Primera Gran Magia",
+        "en": "The First Great Magic",
+        "nota": "Alternativa 5★ (ATQ base 608, Daño CRIT 66,2%): ATQ adicional según el número de personajes Cryo",
+        "best": false
+      },
+      {
+        "es": "Estrella Polar",
+        "en": "Polar Star",
+        "nota": "Alternativa 5★ (Prob. CRIT 33,1%): hasta +48% de ATQ a R1 con cargas completas",
+        "best": false
+      },
+      {
+        "es": "Arpa Celestial",
+        "en": "Skyward Harp",
+        "nota": "Alternativa 5★ (ATQ base 674, Prob. CRIT 22,1%): +20% de Daño CRIT a R1",
+        "best": false
+      },
+      {
+        "es": "Visión de Jade",
+        "en": "Jade Vista",
+        "nota": "Mejor 4★ (Pase de Batalla, Prob. CRIT 27,6%): ATQ o Maestría según los elementos del equipo; a R5 supera a varias 5★",
+        "best": false
+      },
+      {
+        "es": "Rompecadenas",
+        "en": "Chain Breaker",
+        "nota": "Opción F2P forjable (4★, ATQ 27,6%): ATQ y Maestría condicional según el equipo",
+        "best": false
+      },
+      {
+        "es": "Estribillo del Viento",
+        "en": "Breezeborne Refrain",
+        "nota": "Mejor arma de apoyo en modo Amor (4★, Prob. CRIT 27,6%): 20–40% de Recarga de Energía y 24–48% de daño de Fulgor Estelar al equipo a R1–R5; puede rendir más en equipo que Alba Argéntea",
+        "best": false
+      },
+      {
+        "es": "Elegía del Fin",
+        "en": "Elegy for the End",
+        "nota": "Alternativa de apoyo 5★ (Recarga 55,1%): +100 de Maestría y +20% de ATQ al equipo a R1; alivia su gasto de Energía",
+        "best": false
+      }
+    ],
+    "equipos": [
+      {
+        "nombre": "Conducción Estelar DPS (Honor)",
+        "agentes": [
+          "Anastasia",
+          "Dánica",
+          "Yae Miko",
+          "Odette"
+        ],
+        "best": true
+      },
+      {
+        "nombre": "Con Mitya (Amor)",
+        "agentes": [
+          "Mitya",
+          "Anastasia",
+          "Dánica",
+          "Odette"
+        ],
+        "best": false
+      },
+      {
+        "nombre": "Con Sandrone (Amor)",
+        "agentes": [
+          "Sandrone",
+          "Anastasia",
+          "Dánica",
+          "Odette"
+        ],
+        "best": false
+      },
+      {
+        "nombre": "Torbellino Estelar (Amor)",
+        "agentes": [
+          "Vesna",
+          "Anastasia",
+          "Odette",
+          "Vodyanitsa"
+        ],
+        "best": false
+      }
+    ],
+    "consejo": "Lanzada en la versión 7.3 (16 dic 2026): la Zarina de Snezhnaya, 5★ Cryo de Arco, jugable como DPS en campo o sub-DPS/apoyo fuera de campo. Su Habilidad decide el modo: mantenida activa el modo Honor (lanza bendita 15 s con golpes Cryo que hacen daño de Fulgor Estelar) y pulsada el modo Amor (la Corona Palestar sigue al personaje activo y ataca 20 s). Su mecánica «Sealing» limita el cambio de personaje a cambio de buffs y ataques de seguimiento potentes. Habilita Conducción Estelar y Torbellino Estelar. Honor: prepara los buffs de los aliados, mantén la Habilidad, lanza el Estallido, haz 5 ataques normales y usa «Palestar Edict: Doom» 3 veces. Amor: pulsa Habilidad, lanza el Estallido y cambia a tu DPS; vuelve a ella tras el sello para el «Triumph» automático (con Vesna de DPS, siempre en modo Amor). DPS: Habilidad > Estallido, ATQ de 2.000–2.500, Prob. CRIT efectiva 75–100%, Daño CRIT 160–200%, Recarga 100–140%. Apoyo: Estallido > Habilidad, Recarga 130–180%. Cáliz de ATQ%, no de Daño Cryo: el bono elemental normal no sube el daño de Fulgor Estelar. Datos de buffbuff y guías de lanzamiento, que avisan de cifras de la beta; genshin-builds y KQM aún no la tienen.",
+    "ficha": {
+      "nombreCompleto": "Anastasia Feodorovna Snezhnaya",
+      "faccion": "Palacio de Zapolyarny · Los Siete",
+      "desc": "«Renacer de la Corona de Escarcha» y Zarina de toda Snezhnaya: arconte Cryo y líder de los Fatui. Cumpleaños el 22 de diciembre.",
+      "img": "../assets/genshin/Anastasya_Card.png"
+    }
   }
 ];
